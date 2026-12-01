@@ -104,14 +104,20 @@ and the Wiki report is available for cross-checking; it is not a final integrate
 model export or successful independent review. Canonical class IDs are
 `0 normal, 1 scan_A, 2 scan_sU, 3 sparta, 4 mqtt_bruteforce`.
 
-Per-class precision, recall, F1-score, and support statistics were preserved in the baseline evaluation outputs. However, a labeled confusion matrix artifact was not found among the saved Random Forest result files.
-
-The confusion matrix should be regenerated from the original prediction outputs and stored as one of the following:
+December 1 update: PR #49 supplied durable exports from the actual RF rerun,
+and PR #45 integrated them into main. The earlier missing-artifact finding is
+historical. The following artifacts now exist:
 
 - `results/random_forest/confusion_matrix.png`
 - `results/random_forest/confusion_matrix.csv`
 
-before final comparison and presentation activities.
+- `results/random_forest/predictions.csv`
+- `results/random_forest/classification_report.csv`
+
+The labeled matrix records five normal examples predicted as mqtt_bruteforce
+and nine mqtt_bruteforce examples predicted as normal, for 14 errors total.
+See `docs/model-completion.md` for the AI-run environment and provenance.
+This does not establish independent-session generalization or human acceptance.
 
 ---
 
