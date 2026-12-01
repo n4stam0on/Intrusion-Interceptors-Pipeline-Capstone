@@ -1,0 +1,3093 @@
+{
+  "asOf": "2026-12-01",
+  "source": "github",
+  "format": 7,
+  "project": {
+    "name": "n4stam0on/Intrusion-Interceptors-Pipeline-Capstone",
+    "sub": "Currently in WIP for Capstone Project for Intrusion Detection Systems",
+    "url": "https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone"
+  },
+  "members": [
+    {
+      "name": "n4stam0on",
+      "role": "14 issues · 53 commits"
+    },
+    {
+      "name": "mvpmvpmvpmvpmvp",
+      "role": "7 issues · 28 commits"
+    },
+    {
+      "name": "YassinKhodir",
+      "role": "8 issues · 17 commits"
+    },
+    {
+      "name": "msgonza4",
+      "role": "9 issues · 8 commits"
+    }
+  ],
+  "milestones": [
+    {
+      "id": 1,
+      "title": "M1 — Proposal & Research Selection",
+      "color": "#bc8cff",
+      "due": "2026-09-17",
+      "note": "Select a reproducible IDS paper and exact numerical claim, r"
+    },
+    {
+      "id": 2,
+      "title": "M2 — Dataset Preparation & Model Implementation",
+      "color": "#58a6ff",
+      "due": "2026-10-21",
+      "note": "Verify and prepare the MQTT-IoT-IDS2020 Bi-flow dataset, doc"
+    },
+    {
+      "id": 3,
+      "title": "M3 — Experiment Reproduction & Progress Presentation",
+      "color": "#f778ba",
+      "due": "2026-10-27",
+      "note": "Reproduce the XMID-MQTT experiment setup, run the Random For"
+    },
+    {
+      "id": 4,
+      "title": "M4 — Final Documentation & Presentation",
+      "color": "#e3b341",
+      "due": "2026-12-03",
+      "note": "Finalize the GitHub Wiki and project documentation, complete"
+    }
+  ],
+  "objectives": [
+    {
+      "id": 1,
+      "ms": 2,
+      "title": "Untracked"
+    },
+    {
+      "id": 2,
+      "ms": 1,
+      "title": "Untracked"
+    },
+    {
+      "id": 3,
+      "ms": 3,
+      "title": "Untracked"
+    },
+    {
+      "id": 4,
+      "ms": 4,
+      "title": "Untracked"
+    }
+  ],
+  "sprints": [
+    {
+      "n": 1,
+      "start": "2026-08-31",
+      "end": "2026-09-13",
+      "goal": ""
+    },
+    {
+      "n": 2,
+      "start": "2026-09-14",
+      "end": "2026-09-27",
+      "goal": ""
+    },
+    {
+      "n": 3,
+      "start": "2026-09-28",
+      "end": "2026-10-11",
+      "goal": ""
+    },
+    {
+      "n": 4,
+      "start": "2026-10-12",
+      "end": "2026-10-25",
+      "goal": ""
+    },
+    {
+      "n": 5,
+      "start": "2026-10-26",
+      "end": "2026-11-08",
+      "goal": ""
+    },
+    {
+      "n": 6,
+      "start": "2026-11-09",
+      "end": "2026-11-22",
+      "goal": ""
+    },
+    {
+      "n": 7,
+      "start": "2026-11-23",
+      "end": "2026-12-06",
+      "goal": ""
+    },
+    {
+      "n": 8,
+      "start": "2026-12-07",
+      "end": "2026-12-20",
+      "goal": ""
+    },
+    {
+      "n": 9,
+      "start": "2026-12-21",
+      "end": "2027-01-03",
+      "goal": ""
+    }
+  ],
+  "issues": [
+    {
+      "id": 44,
+      "title": "Prepare the model portion of the final demonstration",
+      "description": "## Current execution status — December 1, 2026\n\nTechnical demonstration and saved outputs ready. Awaiting #30's agreed speaking plan and a human timed rehearsal.\n\n**Prerequisites:** #30, #17, #35, #36. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** All commands ran successfully. Rehearsal and assigned-time boxes are intentionally unchecked until the model speaker records actual date, duration, attendees, issues and backup/recording link. This corrects previously unsupported rehearsal checkmarks.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nPrepare the final demonstration of Random Forest training, prediction, SHAP, and LIME.\n\n## Objective\n\nShow that the implemented model and explainability pipeline run successfully.\n\n## Tasks\n\n- [x] Prepare the model-training demonstration.\n- [x] Prepare the prediction output.\n- [x] Prepare SHAP output.\n- [x] Prepare LIME output.\n- [x] Confirm the correct model configuration is shown.\n- [x] Test all demonstration commands.\n- [x] Keep saved outputs as a backup.\n- [ ] Rehearse within the assigned time.\n\n## Acceptance Criteria\n\n- [x] The demonstration uses the approved Bi-flow data.\n- [x] Random Forest runs with the documented configuration.\n- [x] SHAP and LIME outputs are available.\n- [ ] The demonstration fits the presentation time.\n- [x] Backup outputs are ready if a live step fails.\n\n## Evidence to Add\n\n- Demonstration commands.\n- Screenshots or saved outputs.\n- Rehearsal notes.\n- Code and model links.\n\n## Results/Outcome\n\nSummarize final demonstration readiness.\n\n## December 1 evidence update\n\nRecorded implementation and AI-run validation in [PR #49](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/49) and its [completion report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md). Checked items reflect available branch evidence only. Human approval, independent review, final integration and any unverified handoff remain open. No new human rehearsal or live demo is claimed.",
+      "assignee": "YassinKhodir",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 12,
+      "start": "2026-10-13",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "model",
+        "presentation"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 43,
+      "title": "Document the final model and explainability",
+      "description": "## Current execution status — December 1, 2026\n\nTechnical model/explanation documentation checked against code. Blocked by #28's paper-parameter source check and human model-doc approval.\n\n**Prerequisites:** #28, #35, #36. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** Review docs/model-and-explainability.md, complete effective parameters, SHAP class/global outputs and LIME sample/limitations records. #35/#36 evidence is supplied. Model owner must explicitly approve the interpretation/documentation.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nReview and document the final Random Forest, SHAP, and LIME implementation.\n\n## Objective\n\nEnsure that the model implementation can be understood and reproduced from the documentation.\n\n## Tasks\n\n- [x] Document the Random Forest configuration.\n- [x] Document the training process.\n- [x] Document model-output locations.\n- [x] Document the SHAP configuration.\n- [x] Document the LIME configuration.\n- [x] Record software versions.\n- [x] Verify that the documentation matches the final code.\n- [x] Correct or comment on inaccuracies.\n- [ ] Approve the final model documentation.\n\n## Acceptance Criteria\n\n- [x] Model configuration is complete.\n- [x] Training instructions are reproducible.\n- [x] SHAP and LIME procedures are documented.\n- [x] Paper settings and team choices remain distinguishable.\n- [x] Documentation matches the final implementation.\n\n## Evidence to Add\n\n- Model and explainability Wiki links.\n- Configuration files.\n- Review comments.\n- Commit links.\n\n## Results/Outcome\n\nSummarize the completed model documentation.\n\n## December 1 evidence update\n\nRecorded implementation and AI-run validation in [PR #49](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/49) and its [completion report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md). Checked items reflect available branch evidence only. Human approval, independent review, final integration and any unverified handoff remain open. No new human rehearsal or live demo is claimed.",
+      "assignee": "YassinKhodir",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 10,
+      "start": "2026-10-13",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        28
+      ],
+      "labels": [
+        "documentation",
+        "model"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 42,
+      "title": "Prepare the results portion of the final presentation",
+      "description": "## Description\n\nPrepare and present the final evaluation and comparison results.\n\n## Objective\n\nClearly explain model performance, comparison with the paper, and explainability findings.\n\n## Tasks\n\n- [ ] Select the final metrics table.\n- [ ] Select the confusion matrix.\n- [ ] Select the most useful SHAP and LIME outputs.\n- [ ] Create the side-by-side paper comparison.\n- [ ] Explain the difference from 99.99%.\n- [ ] Prepare notes about limitations.\n- [ ] Rehearse the results section.\n- [ ] Verify consistency with the Wiki.\n\n## Acceptance Criteria\n\n- [ ] Results are readable and accurately labeled.\n- [ ] The correct paper result is used.\n- [ ] Performance is explained beyond accuracy.\n- [ ] SHAP and LIME are explained accurately.\n- [ ] The section fits the assigned presentation time.\n\n## Evidence to Add\n\n- Slide links.\n- Selected figures.\n- Speaking notes.\n- Rehearsal feedback.\n\n## Results/Outcome\n\nSummarize presentation readiness.",
+      "assignee": "msgonza4",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 12,
+      "start": "2026-10-13",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "experiment",
+        "presentation"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 41,
+      "title": "Document final metrics, figures, and paper comparison",
+      "description": "## Description\n\nPrepare the final written presentation of the reproduced model results.\n\n## Objective\n\nEnsure that all reported metrics and comparisons are accurate, consistent, and supported by evidence.\n\n## Tasks\n\n- [x] Verify the final metrics table.\n- [x] Verify the confusion matrix.\n- [x] Verify SHAP and LIME figures.\n- [x] Verify the comparison with Table 2’s 99.99%.\n- [x] Calculate and document the final accuracy difference.\n- [x] Document per-class observations.\n- [x] Document limitations.\n- [x] Add results to the Results and Comparison Wiki page.\n- [x] Provide figures for the final presentation.\n\n## Acceptance Criteria\n\n- [x] All reported numbers match saved results.\n- [x] Figures are clearly labeled.\n- [x] Random Forest is compared with the correct paper result.\n- [x] Limitations are documented.\n- [x] Wiki and presentation results are consistent.\n\n## Evidence to Add\n\n- Final tables and figures.\n- Results-page link.\n- Verification calculations.\n- Commit links.\n\n## Results/Outcome\n\nSummarize the verified final results.",
+      "assignee": "msgonza4",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "task",
+      "parent": 10,
+      "start": "2026-10-13",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "experiment"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 40,
+      "title": "Prepare the dataset portion of the final demonstration",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nUpdated current speaking cues for the coordinator deck, merged #46 status and 12 tests. Added genuine offline clean-checkout command recording, matrix and sampled explanation figures. Complete run took 97.969 seconds excluding installation, so the proposed one-minute demo is insufficient; coordinate about three minutes or a disclosed shorter segment. Actual presentation-display readability and human timed rehearsal remain unchecked.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Description\r\n\r\nPrepare the portion of the final demonstration covering dataset verification and preprocessing.\r\n\r\n## Objective\r\n\r\nDemonstrate how raw Bi-flow data becomes reproducible model-ready data.\r\n\r\n## Tasks\r\n\r\n- [x] Select the dataset-loading evidence to show.\r\n- [x] Demonstrate file verification.\r\n- [x] Demonstrate schema and class inspection.\r\n- [x] Demonstrate preprocessing.\r\n- [x] Demonstrate the train-test split.\r\n- [x] Prepare a brief explanation of leakage prevention.\r\n- [x] Test all commands before the presentation.\r\n- [ ] Provide screenshots as a backup.\r\n\r\n## Acceptance Criteria\r\n\r\n- [x] The demonstration uses the correct Bi-flow files.\r\n- [x] The process is understandable and repeatable.\r\n- [ ] Output is readable during presentation.\r\n- [ ] The demonstration completes within the assigned time.\r\n- [x] Backup evidence is available.\r\n\r\n## Evidence to Add\r\n\r\n- Demonstration commands.\r\n- Screenshots.\r\n- Rehearsal notes.\r\n- Links to relevant code.\r\n\r\n## Results/Outcome\r\n\r\nSummarize demonstration readiness.\r\n\r\n## Verified work log — November 5, 2026\r\n\r\nEvidence/review branch: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46\r\n\r\nPR #46 adds docs/dataset-demo.md with tested commands and a two-minute speaking outline covering filenames/checksums, 32-column raw schema, five-class construction, preprocessing, 80/20 seed 42 split, and leakage limitations. results/data-verification*.json and results/model-handoff-verification.json provide backup outputs with hashes, versions, counts, timings and the model handoff result. Results/Outcome: commands and speaking notes prepared; screenshots/video recording and a human rehearsal within the assigned presentation time remain pending. Do not mark presentation readiness complete yet.\r\n\r\r\n\r\n\r\n## Kien completion audit — November 17, 2026\r\n\r\nExisting backup evidence is available as [data verification JSON](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/04fed74facd11b7437c5917c9addc54a92f4f288/results/data-verification.json), [model handoff JSON](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/04fed74facd11b7437c5917c9addc54a92f4f288/results/model-handoff-verification.json), and [demo guide/speaking outline](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/04fed74facd11b7437c5917c9addc54a92f4f288/docs/dataset-demo.md). These are text artifacts, not screenshots or a recording. Kien still needs a human timed rehearsal and presentation readability check; screenshot/recording tasks are not falsely checked.\r\r\n\r\n\r\n## Presentation materials prepared — November 17, 2026\r\n\r\nPrepared an editable deck delivered to Kien in chat: five main slides (role/scope, row selection/deduplication, features/leakage, split, verification/handoff) plus two hidden backup slides (class mapping/counts and demo commands). Every main slide has speaker notes. The [practice guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/3583e7d/docs/kien-presentation-practice.md) includes the full script, target pacing around 2:35–3:00, a short fallback, Q&A and optional demo instructions. Seven slide renders were inspected for readability/layout; this does not attest readability on the actual presentation display.\r\n\r\nThe script/guide is committed in #46; the exported final PPTX/team deck is not yet in the repository. Kien/team must export and integrate the slides, complete a human timed rehearsal, supply genuine demo screenshots/recording, and update the review-status sentence after independent #46 acceptance. No new successful live run or rehearsal is claimed. Keep this issue open for those acceptance gates.\r\n\r\r\n",
+      "assignee": "mvpmvpmvpmvpmvp",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 12,
+      "start": "2026-10-13",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "dataset",
+        "presentation"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 39,
+      "title": "Review and approve the dataset and preprocessing documentation",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nRechecked final data/source/report consistency against merged implementation and the full paper. Current report and source review distinguish mirror provenance, IP/scaling deviations, Figure 4 distribution mismatch, 27 features, split and 12 tests. New corrections are in #54 for review; final team/independent sign-off is not supplied by this author-side audit.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Description\r\n\r\nReview the final dataset and preprocessing documentation for technical accuracy.\r\n\r\n## Objective\r\n\r\nConfirm that the written methodology matches the actual data implementation.\r\n\r\n## Tasks\r\n\r\n- [x] Review the Dataset and Access Wiki page.\r\n- [x] Review the Reproduction Method Wiki page.\r\n- [x] Verify filenames and feature representation.\r\n- [x] Verify cleaning and encoding descriptions.\r\n- [x] Verify removed columns and explanations.\r\n- [x] Verify the 80/20 split description.\r\n- [x] Verify the leakage-prevention description.\r\n- [x] Correct or comment on inaccuracies.\r\n- [ ] Approve the final version.\r\n\r\n## Acceptance Criteria\r\n\r\n- [x] Documentation matches the implemented data pipeline.\r\n- [x] Bi-flow is identified correctly.\r\n- [x] Preprocessing decisions are accurately represented.\r\n- [x] Split and leakage controls are documented.\r\n- [x] Review evidence is recorded.\r\n\r\n## Evidence to Add\r\n\r\n- Wiki review links.\r\n- Corrections or review comments.\r\n- Approval comment.\r\n- Related commits.\r\n\r\n## Results/Outcome\r\n\r\nSummarize the completed technical review.\r\n\r\n## Verified work log — November 5, 2026\r\n\r\nEvidence/review branch: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46\r\n\r\nReviewed Wiki commit 09cf19fd82a15be38eff754f2cd0d1948fcf4ba0 against merged code and PR #46. Dataset-and-Access still marks verified source/schema/labels as pending. Reproduction-Method still says Random Forest 99.16%; it must say 99.99%, Table 2. Add actual 80/20 seed 42 stratification, 27-feature mapping and counts; disclose IP/protocol removal, duplicate removal, constant removal and no scaling as baseline choices. PR #46 docs/dataset-demo.md contains the review findings. Results/Outcome: technical review performed and inaccuracies recorded; final approval is withheld until the coordinator corrects the Wiki and confirms #20/#22.\r\n\r\r\n\r\n\r\n## November 17 follow-up\r\n\r\nRe-reviewed Wiki commit 0fc1deada86715b0451d4109d7c4967fff021a74 and the PR #47 setup/method guide. The Table 2 / 99.99% correction, actual inventory/counts, 80/20 seed 42 split, and baseline IP-removal/no-scaling deviations are now documented correctly. The November 5 findings are historical and have been corrected. Final approval remains unchecked until #46 and then #45 are integrated and the final source/report consistency audit is complete.\r\n\r\r\n\r\n\r\n## Kien completion audit — November 17, 2026\r\n\r\nKien's completed implementation/evidence is indexed in PR #46 and the [published Reproduction Report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Reproduction-Report). PR #5/#16 are merged. PR #46 contains training-only constant selection, six author-side test passes, 95,120/23,781/27 counts, hashes, data constraints and the reviewer notebook. Kien also completed the #48 class-order correction, retrospective train-majority reference (72.335057%, zero attack recall), dashboard corrections and Wiki reconciliation. These follow-up changes are under review, not merged.\r\n\r\nTechnical review/corrections are complete for the current documented baseline. Final approval remains pending integration of #46/#45 and a final code/report consistency check.\r\r\n",
+      "assignee": "mvpmvpmvpmvpmvp",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 10,
+      "start": "2026-10-13",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "dataset",
+        "preprocessing"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 38,
+      "title": "Complete the final team contribution audit",
+      "description": "## Current execution status — December 1, 2026\n\nContribution records preserved and outputs linked. Blocked by #30/#44 presentation evidence and member confirmations.\n\n**Prerequisites:** #30, #44. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** @n4stam0on @YassinKhodir @mvpmvpmvpmvpmvp @msgonza4: please comment with your authored work, reviewed work, issue/commit/PR links, actual speaking/demo contribution, corrections and confirmation that your entry is accurate. AI-run checks are not your personal independent run.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nAudit and finalize the evidence showing each team member’s individual contributions.\n\n## Objective\n\nProvide an accurate contribution record supported by GitHub evidence.\n\n## Tasks\n\n- [ ] Review every member’s assigned issues.\n- [x] Link individual commits and pull requests.\n- [x] Link experiment outputs.\n- [x] Record documentation and review work.\n- [ ] Record presentation contributions.\n- [x] Separate authorship from review.\n- [x] Identify missing contribution evidence.\n- [x] Ask every member to verify their entry.\n- [ ] Complete the Contribution Summary Wiki page.\n\n## Acceptance Criteria\n\n- [x] All four members are included.\n- [ ] Every contribution is linked to evidence.\n- [ ] Pair work identifies separate responsibilities.\n- [ ] Missing evidence is resolved.\n- [ ] The team verifies the final record.\n\n## Evidence to Add\n\n- Contribution Summary link.\n- Issue, commit, and pull-request links.\n- Team-verification comments.\n- Final audit checklist.\n\n## Results/Outcome\n\n### November 17, 2026 — interim audit\n\nUpdated [CONTRIBUTIONS.md on the documentation branch](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/CONTRIBUTIONS.md) in PR #47. All four members now have linked contribution evidence. Added Kien’s #46 verification implementation, Mia’s #48 evaluation work and blocked independent attempt, and Nastassja’s documentation/issue updates. Yassin’s #45 model and explainability work remains labeled under review. Authorship is distinguished from independent review.\n\nRemaining before final closure:\n- Each member must verify their entry; team attestations have not been collected.\n- Successful independent data/setup verification remains pending.\n- Mia’s baseline evaluation document flags a missing saved labeled confusion matrix; model/evaluation owners must provide it.\n- Presentation slides, speaking evidence, demo recording, and rehearsal notes are not yet linked.\n- Reconcile open-PR contribution edits after integration and synchronize the Contribution Summary Wiki.\n\nThis is an interim evidence audit, not final team sign-off.",
+      "assignee": "n4stam0on",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 13,
+      "start": "2026-10-13",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        30
+      ],
+      "labels": [
+        "documentation",
+        "project-management"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 37,
+      "title": "Complete the final Wiki and repository documentation",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nPrepared a current reproduction report and complete final handoff in #54, separating historical audit notes from current results. Includes exact full-paper citations and source/class-distribution limitations. Final coordinator deck export, teammate evidence, team review and submission still need their own records.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Current execution status — December 1, 2026\r\n\r\nTechnical repository/Wiki audit complete. Blocked by #43 and #38 for final sign-off.\r\n\r\n**Prerequisites:** #43, #38. Completed prerequisites do not block work; unresolved ones block final closure.\r\n\r\n**Next action:** All eleven Wiki content pages refreshed at e314498; incorrect 99.16% RF targets corrected. Current setup/model/evaluation/explanation evidence is linked. Obtain model-doc approval and contribution confirmations, then verify final report/slides against the agreed final version.\r\n\r\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\r\n\r\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\r\n\r\n---\r\n\r\n## Description\r\n\r\nComplete and verify all final repository and Wiki documentation.\r\n\r\n## Objective\r\n\r\nEnsure that the final project accurately describes the implemented pipeline and results.\r\n\r\n## Tasks\r\n\r\n- [x] Review the README and every Wiki page.\r\n- [x] Remove outdated UNSW-NB15 references.\r\n- [x] Confirm MQTT-IoT-IDS2020 Bi-flow throughout.\r\n- [x] Confirm Random Forest is compared with Table 2’s 99.99%.\r\n- [x] Document preprocessing and team decisions.\r\n- [x] Document model configuration.\r\n- [x] Document evaluation, SHAP, and LIME.\r\n- [x] Link issues, commits, code, and results.\r\n- [x] Proofread for consistency.\r\n\r\n## Acceptance Criteria\r\n\r\n- [ ] No conflicting dataset, model, or result claims remain.\r\n- [ ] Instructions match the implemented project.\r\n- [x] All final results are linked to evidence.\r\n- [x] Team decisions are clearly identified.\r\n- [ ] Documentation is ready for instructor review.\r\n\r\n## Evidence to Add\r\n\r\n- Links to updated Wiki pages.\r\n- README link.\r\n- Final documentation checklist.\r\n- Commit links.\r\n\r\n## Results/Outcome\r\n\r\n### November 17, 2026 — interim audit\r\n\r\nReplaced the outdated planned-document list with a [source-of-truth index and final audit checklist](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/docs/README.md) in PR #47. Linked dataset/access, verification, environment, preprocessing decisions, methodology, and contribution evidence. Model configuration is recorded in the methodology map; evaluation artifacts are identified in #45/#48, not claimed independently verified.\r\n\r\nThe audit records #48’s new evaluation work and the missing labeled confusion matrix, distinguishes six synthetic tests from real-data verification, separates paper/team accuracy, and preserves preprocessing/generalization limitations.\r\n\r\nNot complete: fresh full-Wiki review, final merged-code reconciliation, independent successful execution, final SHAP/LIME provenance checks, official archive equivalence or explicit limitation, final report/slides consistency, and instructor-ready sign-off. Keep #37 open; unchecked final criteria are intentional.",
+      "assignee": "n4stam0on",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 10,
+      "start": "2026-10-13",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        43,
+        38
+      ],
+      "labels": [
+        "documentation",
+        "priority:high"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 36,
+      "title": "Generate LIME explanations for Random Forest predictions",
+      "description": "## Current execution status — December 1, 2026\n\nCompleted with existing merged implementation and published Wiki evidence. Extra audit enhancements in PR #50 remain separate and await merge approval.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nSelection rationale: the first correct test prediction per class gives deterministic five-class coverage; the first error provides a counterexample (record 4864, mqtt_bruteforce predicted normal). LIME explains the predicted class with 1,000 samples and ten features. Perturbations, correlated features and the local surrogate can affect explanations; a fixed seed does not prove stability or causality. Outputs are available to both leads in the committed main-branch results/lime/ CSV/config.\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nApply LIME to selected predictions from the trained Random Forest classifier.\n\n## Objective\n\nProduce interpretable examples showing why the model assigned selected Bi-flow records to particular classes.\n\n## Tasks\n\n- [x] Configure LIME using the approved training features.\n- [x] Select representative predictions from multiple classes.\n- [x] Include incorrect predictions if available.\n- [x] Record why each sample was selected.\n- [x] Generate and label the explanations.\n- [x] Save the outputs under `results/`.\n- [x] Record any instability or limitations.\n- [x] Provide outputs to the evaluation and documentation leads.\n\n## Acceptance Criteria\n\n- [x] LIME uses the approved Random Forest model.\n- [x] Multiple classes are represented.\n- [x] Each sample and prediction is documented.\n- [x] Outputs can be traced to the experiment.\n- [x] LIME results are saved and linked.\n\n## Evidence to Add\n\n- LIME explanation outputs.\n- Selected sample information.\n- Prediction labels.\n- Code and commit links.\n\n## Results/Outcome\n\nSummarize the local explanations and identified limitations.\n\n## December 1 evidence update\n\nRecorded implementation and AI-run validation in [PR #49](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/49) and its [completion report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md). Checked items reflect available branch evidence only. Human approval, independent review, final integration and any unverified handoff remain open. No new human rehearsal or live demo is claimed.",
+      "assignee": "YassinKhodir",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 8,
+      "start": "2026-10-13",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "model",
+        "experiment",
+        "reproducibility"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 35,
+      "title": "Generate SHAP explanations for the Random Forest classifier",
+      "description": "## Current execution status — December 1, 2026\n\nCompleted and integrated into main through PR #50, merge commit `6aad99bc52f53f9942eb09a12d5fb688e756fe67`.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nPR #50's GitHub tests passed (run 46704973942). Following explicit user approval and a fresh mergeability/review check, PR #50 merged successfully. The earlier approval blocker is resolved.\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nApply SHAP to the trained Random Forest model to identify influential Bi-flow features.\n\n## Objective\n\nProduce reproducible global and class-level explanations for the classifier.\n\n## Tasks\n\n- [x] Select an appropriate SHAP explainer.\n- [x] Document why the explainer was selected.\n- [x] Use the approved trained model and feature set.\n- [x] Generate global feature-importance results.\n- [x] Generate class-level explanations when practical.\n- [x] Label every plot clearly.\n- [x] Save outputs under `results/`.\n- [x] Provide outputs to the evaluation and documentation leads.\n\n## Acceptance Criteria\n\n- [x] SHAP runs against the approved Random Forest model.\n- [x] At least one global explanation is produced.\n- [x] Features are labeled correctly.\n- [x] Outputs can be recreated.\n- [x] SHAP results are saved and linked.\n\n## Evidence to Add\n\n- SHAP plots.\n- Explainer configuration.\n- Feature-ranking output.\n- Code and commit links.\n\n## Results/Outcome\n\nSummarize the most influential features without making unsupported causal claims.\n\n## December 1 evidence update\n\nRecorded implementation and AI-run validation in [PR #49](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/49) and its [completion report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md). Checked items reflect available branch evidence only. Human approval, independent review, final integration and any unverified handoff remain open. No new human rehearsal or live demo is claimed.",
+      "assignee": "YassinKhodir",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 8,
+      "start": "2026-10-13",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "model",
+        "experiment",
+        "reproducibility"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 34,
+      "title": "Analyze performance and explainability results",
+      "description": "## Description\n\nAnalyze the reproduced metrics, confusion matrix, SHAP results, and LIME results.\n\n## Objective\n\nExplain model performance and identify agreements or differences with XMID-MQTT.\n\n## Tasks\n\n- [x] Review overall and per-class metrics.\n- [x] Review the confusion matrix.\n- [x] Identify the strongest and weakest classes.\n- [x] Review SHAP feature importance.\n- [x] Review selected LIME explanations.\n- [x] Compare important features with the paper.\n- [x] Identify agreements and disagreements between SHAP and LIME.\n- [x] Document possible reasons for differences without presenting speculation as fact.\n\n## Acceptance Criteria\n\n- [x] Performance is analyzed beyond overall accuracy.\n- [x] SHAP and LIME findings are discussed.\n- [x] Differences from the paper are documented.\n- [x] Claims are connected to evidence.\n- [x] Limitations are acknowledged.\n\n## Evidence to Add\n\n- Metrics and confusion matrix.\n- SHAP plots.\n- LIME explanations.\n- Written comparison.\n- Documentation and commit links.\n\n## Results/Outcome\n\nSummarize the performance and explainability findings.",
+      "assignee": "msgonza4",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "task",
+      "parent": 15,
+      "start": "2026-10-13",
+      "end": "2026-11-22",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "experiment",
+        "reproducibility"
+      ],
+      "closedAt": "2026-11-22",
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 33,
+      "title": "Compare Random Forest results with Table 2's 99.99%",
+      "description": "## Description\n\nCompare the reproduced Random Forest Bi-flow results with the corresponding result reported in XMID-MQTT Table 2.\n\n## Objective\n\nDetermine how closely the reproduction matches the paper’s reported 99.99% accuracy.\n\n## Tasks\n\n- [x] Verify the final reproduced metrics.\n- [x] Confirm the experiment uses Random Forest and Bi-flow.\n- [x] Record Table 2’s 99.99% result.\n- [x] Calculate the absolute accuracy difference.\n- [x] Compare per-class metrics when possible.\n- [x] Produce a side-by-side comparison table.\n- [x] Avoid comparing Random Forest against Table 3’s 99.16%.\n- [x] Record whether the reproduction meets the team’s success criteria.\n\n## Acceptance Criteria\n\n- [x] The correct paper table and model are used.\n- [x] The reproduced and reported results appear side by side.\n- [x] The accuracy difference is calculated correctly.\n- [x] Supporting metrics are included.\n- [x] The comparison is saved in the Wiki or `results/`.\n\n## Evidence to Add\n\n- Table 2 reference.\n- Side-by-side results table.\n- Calculation of the difference.\n- Result-file and commit links.\n\n## Results/Outcome\n\nState whether the result was a successful, partial, or unsuccessful reproduction.",
+      "assignee": "msgonza4",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 15,
+      "start": "2026-10-13",
+      "end": "2026-11-30",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "experiment",
+        "reproducibility"
+      ],
+      "closedAt": "2026-11-30",
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 32,
+      "title": "Test reproduction of the complete data-preparation pipeline",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nComplete raw-data-to-RF/SHAP/LIME execution succeeded from a clean worktree at 6bdf5cb, with 12 tests and matching baseline logical hashes. An actual offline command recording and outputs are supplied. This is AI-assisted author-side evidence. Keep the another-member acceptance criterion open until their successful log is linked.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Description\r\n\r\nTest whether the complete data pipeline can recreate the model-ready training and testing data from the original Bi-flow files.\r\n\r\n## Objective\r\n\r\nConfirm that data preparation is automated and reproducible.\r\n\r\n## Tasks\r\n\r\n- [x] Begin with the original Bi-flow files.\r\n- [x] Run the loading process.\r\n- [x] Run baseline cleaning and document encoding applicability (all retained inputs numeric; paper-style IP encoding is a separate fidelity decision).\r\n- [x] Recreate the approved feature set.\r\n- [x] Recreate the 80/20 split.\r\n- [x] Compare the new shapes and class counts with the approved run.\r\n- [x] Record execution instructions.\r\n- [x] Document any non-reproducible behavior.\r\n\r\n## Acceptance Criteria\r\n\r\n- [x] The pipeline runs without manual data editing.\r\n- [x] Repeated runs produce the expected split.\r\n- [x] Output shapes and classes match the approved configuration.\r\n- [x] Errors and manual requirements are documented.\r\n- [ ] Another member can follow the process.\r\n\r\n## Evidence to Add\r\n\r\n- Pipeline output.\r\n- Before-and-after shapes.\r\n- Reproduction comparison.\r\n- Code and commit links.\r\n\r\n## Results/Outcome\r\n\r\nSummarize whether the data pipeline was reproduced successfully.\r\n\r\n## Verified work log — November 5, 2026\r\n\r\nEvidence/review branch: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46\r\n\r\nA separate source worktree at main 3000c38 was used, with a new Python 3.12 virtual environment installed from Requirements.txt. Six tests pass; the verifier rebuilds from the original five local files twice and checks arrays/metadata/CSV exports. The first measured repeat-build run took 39.992 seconds; the fresh unpinned environment took 37.024 seconds (installation excluded). Unpinned dependencies preserved labels/partitions but changed feature floats by at most 9.094947017729282e-13. Data constraints and all versions/hashes are supplied in PR #46. Missing input produces a clear error. docs/dataset-demo.md contains execution instructions. Results/Outcome: baseline recreation tested; categorical encoding remains a pending #20/#22 method decision, the coordinator's #19 guide is still absent, and another member has not independently followed the process.\r\n\r\r\n\r\n\r\n## November 17 follow-up\r\n\r\nMia's independent attempt is blocked by Windows App Control during a direct pandas import; tests did not run on that machine. PR #46 now includes notebooks/verify_pr46_colab.ipynb: an authorized browser-runtime route that checks out the current head commit, runs six tests, verifies the real public replication and expected 95,120/23,781/27 dimensions, and downloads evidence. All five cells were executed successfully in an author-side check; this does not satisfy independent teammate verification. PR #47 now provides the coordinator's setup guide; the earlier November 5 note that it was absent is historical. Another teammate must run and attest before this checkpoint is complete.\r\n\r\r\n\r\n\r\n## Kien completion audit — November 17, 2026\r\n\r\nBaseline loading/cleaning/splitting and repeat-build evidence are complete author-side. The reviewer notebook is ready, and #47 now documents setup. Independent teammate execution remains unchecked; Mia's blocked import is not a pass. Keep open for that gate.\r\r\n",
+      "assignee": "mvpmvpmvpmvpmvp",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 8,
+      "start": "2026-10-13",
+      "end": "2026-10-27",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "dataset",
+        "preprocessing",
+        "reproducibility"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 31,
+      "title": "Verify the final processed dataset used for reproduction",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nFinal integrated-source clean-worktree run confirms the prepared arrays, labels, feature order and hashes, RF score and explanation provenance. Scoped leakage checks pass; do not turn this into a blanket no-leakage/generalization claim. The model/evaluation leads still need to confirm their own use/acceptance; those unchecked human gates remain open.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Description\r\n\r\nVerify that the final experiment uses the approved processed Bi-flow dataset.\r\n\r\n## Objective\r\n\r\nConfirm that the reproduction data matches the documented preprocessing and split.\r\n\r\n## Tasks\r\n\r\n- [x] Verify the source files.\r\n- [x] Verify the final feature list.\r\n- [x] Verify the target labels.\r\n- [x] Confirm the preprocessing configuration.\r\n- [x] Confirm the 80/20 split and random seed.\r\n- [x] Confirm training and testing class counts.\r\n- [x] Check for data leakage.\r\n- [x] Provide a final dataset summary to the team.\r\n\r\n## Acceptance Criteria\r\n\r\n- [x] Only approved Bi-flow data is used.\r\n- [x] The final features match the documented feature set.\r\n- [x] The split is reproducible.\r\n- [ ] No leakage is identified.\r\n- [ ] The model and evaluation leads use the verified data.\r\n\r\n## Evidence to Add\r\n\r\n- Final dataset shapes.\r\n- Final feature list.\r\n- Class counts.\r\n- Verification output.\r\n- Commit links.\r\n\r\n## Results/Outcome\r\n\r\nSummarize the verified reproduction dataset.\r\n\r\n## Verified work log — November 5, 2026\r\n\r\nEvidence/review branch: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46\r\n\r\nVerified local replication hashes, 27 features, class order 0 normal / 1 scan_A / 2 scan_sU / 3 sparta / 4 mqtt_bruteforce, stratified 80/20 seed 42, and per-class counts. In PR #46, results/data-verification.json identifies the exact preparation script and logical arrays. The training-only constant-selection fix preserves every array from the previously approved local baseline. Reran Yassin's PR #45 script at commit 9e7e515 on the identified bundle: 23,767/23,781 correct, accuracy 0.9994112947310878, matching his saved metrics. See results/model-handoff-verification.json. Results/Outcome: handoff rerun established; Yassin and Mia must still attest their own final-run hashes. Full method approval and capture-level generalization remain unresolved, so this issue stays open.\r\n\r\r\n\r\n\r\n## Kien completion audit — November 17, 2026\r\n\r\nKien's completed implementation/evidence is indexed in PR #46 and the [published Reproduction Report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Reproduction-Report). PR #5/#16 are merged. PR #46 contains training-only constant selection, six author-side test passes, 95,120/23,781/27 counts, hashes, data constraints and the reviewer notebook. Kien also completed the #48 class-order correction, retrospective train-majority reference (72.335057%, zero attack recall), dashboard corrections and Wiki reconciliation. These follow-up changes are under review, not merged.\r\n\r\nKien's author-side bundle/handoff verification is complete; Yassin/Mia must still confirm hashes for their own final run. No claim of generalization or complete absence of capture leakage is made.\r\r\n",
+      "assignee": "mvpmvpmvpmvpmvp",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 8,
+      "start": "2026-10-13",
+      "end": "2026-10-27",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "dataset",
+        "preprocessing",
+        "reproducibility"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 30,
+      "title": "Coordinate and document the progress presentation",
+      "description": "## Presentation handoff prepared — December 1, 2026\n\n[PR #52](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/52) adds the four-member cue scripts, exact proposed timeline, transitions, Q&A ownership, speaker confirmations and rehearsal form.\n\n**Proposed budget:** eleven minutes total, including a one-minute demo. Nastassja, Kien, Yassin and Mia each receive 165 seconds. The timing arithmetic is checked; no human rehearsal time is claimed.\n\n**Ready for team action:** @n4stam0on @mvpmvpmvpmvpmvp @YassinKhodir @msgonza4 — please review [the speaking handoff](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/presentation-handoff-dec1/docs/team-presentation-handoff.md), confirm your sections/deck access, and post rehearsal availability in Central time using its template. Confirm the instructor-required duration before accepting the plan.\n\n**Dependencies:** #17, #35 and #36 are completed. PR #52 needs review/integration for the new scripts; PR #51 supplies the new demo recorder. After role/timing agreement, perform and record the actual rehearsal. Speaking confirmation and rehearsal boxes below remain unchecked until that happens.\n\n---\n\n## Current execution status — December 1, 2026\n\nSlide/evidence preparation ready. Awaiting team speaking/timing agreement and rehearsal coordination.\n\n**Prerequisites:** #17, #35, #36. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** Proposed role allocations and notes are in docs/presentation-preparation.md. Confirm actual assignments, instructor duration, access to the deck, and a rehearsal time. Evidence prerequisites #17/#35/#36 are supplied.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nCoordinate the progress presentation and ensure that every team role is represented.\n\n## Objective\n\nPrepare a clear progress presentation showing completed work, evidence, results, and remaining tasks.\n\n## Tasks\n\n- [x] Create the presentation outline.\n- [ ] Assign speaking sections.\n- [x] Collect dataset evidence from Kien.\n- [x] Collect model evidence from Yassin.\n- [x] Collect evaluation evidence from Mia.\n- [x] Add project coordination and documentation progress.\n- [x] Verify dataset, model, and accuracy claims.\n- [ ] Coordinate the rehearsal.\n- [x] Record remaining risks and next steps.\n\n## Acceptance Criteria\n\n- [x] All four members have visible contributions.\n- [x] The presentation uses MQTT-IoT-IDS2020 Bi-flow.\n- [x] Random Forest is linked to Table 2’s 99.99%.\n- [x] Screenshots and results are readable.\n- [x] The demonstration has been tested.\n\n## Evidence to Add\n\n- Presentation link.\n- Speaking assignments.\n- Rehearsal notes.\n- Presentation commit or upload evidence.\n\n## Results/Outcome\n\n### November 17, 2026\n\nCreated [docs/presentation-preparation.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/docs/presentation-preparation.md) on the documentation branch in PR #47. It contains a ten-slide outline, suggested ten-minute budget, proposed role-based speaking sections, Nastassja’s opening/handoff/closing/Q&A notes, evidence-collection checklist, demo commands, backup procedure, rehearsal checklist, and contribution-confirmation instructions.\n\nTiming and speaker allocations are proposals pending team agreement. The instructor’s duration takes precedence. This is preparation text, not an assembled slide deck, completed demo, confirmed speaking assignment, or completed rehearsal.\n\nPending: team accepts sections/timing, owners supply selected readable figures and the missing labeled confusion matrix, independent testing succeeds, final SHAP/LIME provenance is verified, slides are assembled and linked, and actual rehearsal/demo evidence is recorded.",
+      "assignee": "n4stam0on",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 9,
+      "start": "2026-10-13",
+      "end": "2026-10-27",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "presentation",
+        "priority:high"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 29,
+      "title": "Map the XMID-MQTT methodology to the team implementation",
+      "description": "## Current execution status — December 1, 2026\n\nCompleted with existing merged implementation and published Wiki evidence. Extra audit enhancements in PR #50 remain separate and await merge approval.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nCreate a source-of-truth mapping between XMID-MQTT and the team’s actual implementation.\n\n## Objective\n\nShow which parts reproduce the paper and which parts are documented team decisions.\n\n## Tasks\n\n- [x] Map the paper, dataset, Bi-flow representation, preprocessing, split, model, evaluation, SHAP, and LIME.\n- [x] Cite relevant paper pages, sections, figures, and tables.\n- [x] Mark each item as paper-specified or team-selected.\n- [x] Identify deviations from the paper.\n- [x] Link the corresponding code, issue, or result.\n- [x] Add the mapping to the Reproduction Method Wiki page.\n\n## Acceptance Criteria\n\n- [x] Table 2 is identified as the Random Forest comparison source.\n- [x] The correct 99.99% target is recorded.\n- [x] Team choices are clearly labeled.\n- [x] Every pipeline stage links to implementation evidence.\n- [x] Known deviations are documented.\n\n## Evidence to Add\n\n- Completed methodology table.\n- Paper citations.\n- Wiki link.\n- Related issue and commit links.\n\n## Results/Outcome\n\n### November 17, 2026\n\nCompleted the current methodology mapping in [docs/methodology-map.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/docs/methodology-map.md), PR #47. Commit: 11ddf26cab9da7a0fa75232d7d6aabecbdf04aae.\n\nScope: XMID-MQTT → MQTT-IoT-IDS2020 → Bi-flow → preprocessing → 80/20 split → Random Forest → evaluation → comparison → SHAP/LIME. Table 2 supplies the 99.99% Random Forest Bi-flow paper result; 99.9411% is the team result under review, not the paper result. Section 4.2 encoding/scaling deviations and team-selected seed/stratification are recorded in the linked decision matrix.\n\nEvidence: [Reproduction Method Wiki](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Reproduction-Method), data verification #46, model/evaluation/SHAP/LIME #45, dataset documentation #18, and preprocessing decisions #20.\n\nDocumentation mapping is complete for the current branches. Final merged-code reconciliation, independent data verification, and confirmation that final SHAP/LIME artifacts use the final RF inputs remain pending. Keep #29 open until the implementation PRs are resolved and the final documentation audit is complete.",
+      "assignee": "n4stam0on",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 8,
+      "start": "2026-10-13",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "research",
+        "reproducibility"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 28,
+      "title": "Configure and document the Random Forest Classifier",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nReviewed the complete user-supplied 22-page PDF, including visual inspection of Sections 4/5 and Tables 2/3. Exact citations and PDF fingerprint are in the source review below. No numeric RF tree-count/depth/seed/search recipe was found in that PDF; 100 trees/seed 42/defaults remain team choices. Figure 4 class proportions also differ from our prepared data. Source-evidence work is supplied in #54; retain open for owner/reviewer acceptance of that final documentation.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Current execution status — December 1, 2026\r\n\r\nImplementation parameter record complete; full-paper citation check still needed.\r\n\r\n**Next action:** All effective scikit-learn parameters are now saved in metrics.json, with explicit settings/defaults separated from paper claims. The publisher page is a subscription preview and does not expose the full RF parameter discussion. Check the team's full paper and record exact citations or explicitly mark unverifiable settings as team choices. This is a source-evidence gap, not a missing training implementation.\r\n\r\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\r\n\r\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\r\n\r\n---\r\n\r\n## Description\r\n\r\nConfigure the Random Forest classifier and document every setting used in the reproduction.\r\n\r\n## Objective\r\n\r\nCreate a transparent and reproducible model configuration.\r\n\r\n## Tasks\r\n\r\n- [x] Review Random Forest details reported by XMID-MQTT.\r\n- [x] Record available paper RF details and explicitly document that no numeric RF hyperparameter recipe was found in the supplied full PDF.\r\n- [x] Identify missing model details.\r\n- [x] Select and document team-chosen or default values.\r\n- [x] Set and record the random seed.\r\n- [x] Record the scikit-learn version.\r\n- [x] Save the model configuration with the experiment.\r\n- [x] Provide the configuration to the documentation and evaluation leads.\r\n\r\n## Acceptance Criteria\r\n\r\n- [x] Every relevant parameter is recorded.\r\n- [x] Paper settings and team choices are clearly separated.\r\n- [x] The random seed is fixed.\r\n- [x] The model can be recreated from the recorded configuration.\r\n- [x] No unsupported setting is attributed to the paper.\r\n\r\n## Evidence to Add\r\n\r\n- Model-configuration file or code.\r\n- Paper references.\r\n- Screenshot or text output showing parameters.\r\n- Commit links.\r\n\r\n## Work Log\r\n\r\nRecord model decisions and changes here.\r\n\r\n## Results/Outcome\r\n\r\nSummarize the final Random Forest configuration.\r\n\r\n## December 1 evidence update\r\n\r\nRecorded implementation and AI-run validation in [PR #49](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/49) and its [completion report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md). Checked items reflect available branch evidence only. Human approval, independent review, final integration and any unverified handoff remain open. No new human rehearsal or live demo is claimed.",
+      "assignee": "YassinKhodir",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 7,
+      "start": "2026-10-13",
+      "end": "2026-10-21",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "research",
+        "model",
+        "reproducibility"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 27,
+      "title": "Finalize and test the project's Python dependencies",
+      "description": "## Current execution status — December 1, 2026\n\nCompleted and integrated into main through PR #50, merge commit `6aad99bc52f53f9942eb09a12d5fb688e756fe67`.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nPR #50's GitHub tests passed (run 46704973942). Following explicit user approval and a fresh mergeability/review check, PR #50 merged successfully. The earlier approval blocker is resolved.\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nCreate a reproducible Python dependency configuration for data preparation, Random Forest training, evaluation, SHAP, and LIME.\n\n## Objective\n\nEnsure that every team member can install compatible project dependencies.\n\n## Tasks\n\n- [x] Confirm the supported Python version.\n- [x] Add required packages to `requirements.txt`.\n- [x] Pin compatible package versions.\n- [x] Include scikit-learn, SHAP, LIME, pandas, NumPy, and plotting packages.\n- [x] Install the requirements in a clean environment.\n- [x] Run a basic import test.\n- [x] Run the data-loading test.\n- [x] Document dependency conflicts and resolutions.\n\n## Acceptance Criteria\n\n- [x] `requirements.txt` contains all required dependencies.\n- [x] Versions are reproducible.\n- [x] Installation succeeds in a clean environment.\n- [x] Required packages import successfully.\n- [x] The loading test runs after installation.\n\n## Evidence to Add\n\n- Link to `requirements.txt`.\n- Successful installation output.\n- Package-version output.\n- Commit links.\n\n## Work Log\n\nRecord dependency changes and conflicts here.\n\n## Results/Outcome\n\nSummarize the validated environment.",
+      "assignee": "YassinKhodir",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 6,
+      "start": "2026-10-13",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "model",
+        "reproducibility"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 26,
+      "title": "Generate and verify baseline Random Forest evaluation metrics",
+      "description": "## Description\n\nEvaluate the trained Random Forest classifier using the approved Bi-flow test set.\n\n## Objective\n\nGenerate reliable baseline performance metrics for later comparison with XMID-MQTT.\n\n## Tasks\n\n- [x] Receive the trained model or predictions from the model lead.\n- [x] Confirm that predictions use the correct Bi-flow test set.\n- [x] Calculate accuracy.\n- [x] Calculate precision, recall, and F1-score.\n- [x] Generate the confusion matrix.\n- [x] Review per-class performance.\n- [x] Save tables and figures under `results/`.\n- [x] Record the experiment configuration connected to the results.\n\n## Acceptance Criteria\n\n- [x] Metrics are calculated from the correct test set.\n- [x] Overall and per-class results are preserved.\n- [x] A labeled confusion matrix is generated.\n- [x] Results can be traced to the model configuration and commit.\n- [x] Output files are stored in predictable locations.\n\n## Evidence to Add\n\n- Metrics table.\n- Confusion-matrix image.\n- Experiment configuration.\n- Result-file links.\n- Commit links.\n\n## Work Log\n\nRecord evaluation commands and corrections here.\n\n## Results/Outcome\n\nSummarize the baseline performance without yet declaring reproduction success.",
+      "assignee": "msgonza4",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "task",
+      "parent": 7,
+      "start": "2026-10-13",
+      "end": "2026-11-16",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "model",
+        "experiment",
+        "reproducibility"
+      ],
+      "closedAt": "2026-11-16",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 25,
+      "title": "Define the Random Forest evaluation plan",
+      "description": "## Description\n\nDefine how the Random Forest classifier will be evaluated before reviewing its final performance.\n\n## Objective\n\nEstablish consistent metrics and evaluation procedures for the reproduction.\n\n## Tasks\n\n- [x] Identify accuracy as the primary Table 2 comparison metric.\n- [x] Define precision, recall, and F1-score calculations.\n- [x] Select and document multiclass averaging methods.\n- [x] Define the confusion-matrix format.\n- [x] Record the expected class order.\n- [x] Define how results will be saved.\n- [x] Define how metric calculations will be verified.\n- [x] Record the reported Random Forest Bi-flow target of 99.99%.\n\n## Acceptance Criteria\n\n- [x] All required metrics are defined.\n- [x] Multiclass averaging methods are documented.\n- [x] The expected class order is recorded.\n- [x] The evaluation plan is established before final comparison.\n- [x] The target is correctly identified as Table 2’s 99.99%.\n\n## Evidence to Add\n\n- Evaluation-plan document or Wiki entry.\n- Paper Table 2 reference.\n- Planned output filenames.\n- Documentation commit links.\n\n## Work Log\n\nRecord evaluation decisions here.\n\n## Results/Outcome\n\nSummarize the approved evaluation procedure.",
+      "assignee": "msgonza4",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "task",
+      "parent": 7,
+      "start": "2026-10-13",
+      "end": "2026-11-16",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "experiment",
+        "reproducibility"
+      ],
+      "closedAt": "2026-11-16",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 24,
+      "title": "Analyze Bi-flow class balance and data quality",
+      "description": "## Description\n\nAnalyze the loaded Bi-flow data to determine whether every class is represented and whether data-quality problems may affect evaluation.\n\n## Objective\n\nProduce a verified summary of class balance and dataset quality before model training.\n\n## Tasks\n\n- [x] Count records in every class.\n- [x] Calculate class percentages.\n- [x] Verify the expected class names.\n- [x] Review missing-value counts.\n- [x] Review duplicate-record counts.\n- [x] Identify classes with comparatively few samples.\n- [x] Create a class-distribution table or chart.\n- [x] Document whether imbalance treatment appears necessary.\n\n## Acceptance Criteria\n\n- [x] All expected classes are included.\n- [x] Class counts and percentages are reported.\n- [x] Missing and duplicate values are summarized.\n- [x] Any imbalance concern is documented.\n- [x] The analysis is saved in `results/` or the Wiki.\n\n## Evidence to Add\n\n- Class-distribution table.\n- Class-distribution chart.\n- Data-quality summary.\n- Analysis code and commit links.\n\n## Work Log\n\nRecord analysis steps and observations here.\n\n## Results/Outcome\n\nSummarize the class balance and identified data-quality concerns.",
+      "assignee": "msgonza4",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "task",
+      "parent": 1,
+      "start": "2026-10-13",
+      "end": "2026-11-16",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "dataset",
+        "experiment"
+      ],
+      "closedAt": "2026-11-16",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 23,
+      "title": "Create and validate the reproducible 80/20 train-test split",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nThe merged 80/20 seed-42 stratified split and training-only constant-feature mask are verified: 95,120 train, 23,781 test, 27 features, all six logical hashes match the saved baseline. Close this implementation checkpoint. This author-side AI execution is not teammate acceptance; that remains in #19/#32. These checks do not prove new-capture generalization.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Description\r\n\r\nCreate a reproducible 80/20 training and testing split for the cleaned Bi-flow dataset.\r\n\r\n## Objective\r\n\r\nPrepare reliable model inputs while preventing data leakage.\r\n\r\n## Tasks\r\n\r\n- [x] Separate features and labels.\r\n- [x] Create the 80/20 split.\r\n- [x] Record the random seed.\r\n- [x] Apply stratification if selected by the team.\r\n- [x] Record training and testing shapes.\r\n- [x] Record class counts in both sets.\r\n- [x] Fit preprocessing operations using training data only.\r\n- [x] Check for duplicate records across the two sets.\r\n- [x] Export or preserve the split reproducibly.\r\n\r\n## Acceptance Criteria\r\n\r\n- [x] The split is exactly reproducible.\r\n- [x] The random seed is documented.\r\n- [x] The test set is not used to fit preprocessing.\r\n- [x] Training and testing class distributions are recorded.\r\n- [x] No target leakage is identified.\r\n\r\n## Evidence to Add\r\n\r\n- Training and testing shapes.\r\n- Class-distribution tables.\r\n- Random-seed value.\r\n- Leakage-check results.\r\n- Code and commit links.\r\n\r\n## Work Log\r\n\r\nRecord split decisions and validation results here.\r\n\r\n## Results/Outcome\r\n\r\nSummarize the finalized training and testing datasets.\r\n\r\n## Verified work log — November 5, 2026\r\n\r\nEvidence/review branch: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46\r\n\r\nSeed 42; stratified 80/20 split. X_train 95,120 x 27; y_train 95,120; X_test 23,781 x 27; y_test 23,781. Train/test counts: normal 68,806/17,202; scan_A 1,601/400; scan_sU 1,785/447; sparta 11,293/2,823; mqtt_bruteforce 11,635/2,909. All six tests pass. Two independent builds match within each tested environment. Zero duplicate feature vectors within/across partitions, finite numeric inputs, and no target fields in X. PR #46 makes constant-feature selection training-only and records the exact source/array hashes. Tiny floating-point changes under unpinned package updates are disclosed; data constraints supplied. Results/Outcome: implementation verified in the review branch; leave open pending PR #46 review and independent teammate split confirmation. These checks do not prove cross-device/capture generalization.\r\n\r\r\n\r\n\r\n## Kien completion audit — November 17, 2026\r\n\r\nKien's completed implementation/evidence is indexed in PR #46 and the [published Reproduction Report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Reproduction-Report). PR #5/#16 are merged. PR #46 contains training-only constant selection, six author-side test passes, 95,120/23,781/27 counts, hashes, data constraints and the reviewer notebook. Kien also completed the #48 class-order correction, retrospective train-majority reference (72.335057%, zero attack recall), dashboard corrections and Wiki reconciliation. These follow-up changes are under review, not merged.\r\n\r\nEvery listed implementation checkbox is complete. Keep this checkpoint open/in review for the #46 independent confirmation and merge; do not interpret authored code as accepted main.\r\r\n",
+      "assignee": "mvpmvpmvpmvpmvp",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 14,
+      "start": "2026-10-13",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "preprocessing",
+        "reproducibility"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 22,
+      "title": "Clean and encode the MQTT-IoT-IDS2020 Bi-flow dataset",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nBaseline cleaning implementation is complete and merged through #46. The new clean Windows run passes all 12 tests and the full verifier; 118,901 unique records and 27 numeric inputs. Close this implementation checkpoint. Paper-style IP encoding/scaling and source/distribution fidelity remain explicit separate decisions in #14/#8; independent teammate evidence remains in #19/#32.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Description\r\n\r\nClean the Bi-flow dataset and prepare its features for the Random Forest classifier.\r\n\r\n## Objective\r\n\r\nProduce a consistent, model-ready feature set while documenting every transformation.\r\n\r\n## Tasks\r\n\r\n- [x] Identify missing values.\r\n- [x] Identify duplicate records.\r\n- [x] Identify constant or unusable columns.\r\n- [x] Review possible identifier or leakage columns.\r\n- [x] Check retained feature types and document encoding applicability: all 27 baseline inputs are numeric; no categorical encoder is needed.\r\n- [x] Separate the target label from model features.\r\n- [x] Record every removed column and the reason.\r\n- [x] Save or reproduce the cleaned dataset through code.\r\n\r\n## Acceptance Criteria\r\n\r\n- [x] The target is separated from the features.\r\n- [x] Missing and duplicate records are handled consistently.\r\n- [x] Retained baseline features are numeric and their types/encoding applicability are documented.\r\n- [x] No column is removed without a documented reason.\r\n- [x] The transformation can be reproduced from the raw files.\r\n\r\n## Evidence to Add\r\n\r\n- Before-and-after dataset shapes.\r\n- Missing-value and duplicate summaries.\r\n- Final feature list.\r\n- Link to preprocessing code.\r\n- Commit links.\r\n\r\n## Work Log\r\n\r\nRecord transformations and decisions here.\r\n\r\n## Results/Outcome\r\n\r\nSummarize the final dataset shape and transformations.\r\n\r\n## Verified work log — November 5, 2026\r\n\r\nEvidence/review branch: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46\r\n\r\nBefore/after shapes are 259,379 raw rows x 32 columns; 157,009 scenario-selected rows; 118,901 unique records; 27 numeric features. Excluded columns: ip_src/ip_dst (capture identifiers), proto (dataset-companion baseline choice), is_attack (binary answer/target leakage), bwd_num_urg_flags (training-constant). Complete feature list and class mapping are in results/data-verification.json in PR #46 and docs/preprocessing.md on main. No categorical fields remain in this baseline. Encoding/scaling items remain unchecked because IP encoding and Min-Max scaling described by the paper require coordinator sign-off or a separate configuration under #20. PR #46 also moves constant-feature selection to training-only and adds a holdout regression test. Results/Outcome: cleaning baseline verified; encoding/scaling approval remains pending.\r\n\r\r\n\r\n\r\n## Kien completion audit — November 17, 2026\r\n\r\nCompleted the baseline feature-type/encoding applicability check; no categorical feature remains after the documented identifier exclusions. This does **not** claim paper-style IP encoding or Min-Max scaling was implemented or approved. That separate fidelity decision remains under #20/#8. Cleaning implementation and evidence are ready; final #46 review/integration is pending, so this issue stays open.\r\r\n",
+      "assignee": "mvpmvpmvpmvpmvp",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 14,
+      "start": "2026-10-13",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "dataset",
+        "preprocessing",
+        "reproducibility"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 21,
+      "title": "Verify and load the MQT-IoT-IDS2020 Bi-flow files",
+      "description": "## Description\n\nVerify the required MQTT-IoT-IDS2020 Bi-flow files and create a reproducible loading process.\n\n## Objective\n\nSuccessfully load the correct Bi-flow data and confirm its basic structure.\n\n## Tasks\n\n- [x] Verify the required normal and attack files.\n- [x] Confirm that Packet and Uni-flow files are excluded.\n- [x] Create or update the loading script.\n- [x] Print each filename as it loads.\n- [x] Display row and column counts.\n- [x] Display column names and detected labels.\n- [x] Add a clear error for missing files.\n- [x] Record missing and duplicate-value counts.\n\n## Acceptance Criteria\n\n- [x] All required Bi-flow files load successfully.\n- [x] Incorrect feature representations are excluded.\n- [x] The script reports filenames, shapes, columns, and labels.\n- [x] Missing files produce an understandable error.\n- [x] Loading evidence is added to the issue.\n\n## Evidence to Add\n\n- Screenshot or terminal output from a successful load.\n- Link to the loading script.\n- File inventory output.\n- Commit links.\n\n## Work Log\n\nDocument commands, changes, and problems here.\n\n## Results/Outcome\n\nRecord the number of loaded files, total records, columns, and discovered labels.\n\n## Verified work log — November 5, 2026\n\nMerged loading code: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/src/inspect_dataset.py (PR #5 approved and merged).\n\nAll five Bi-flow files loaded again from a clean source checkout: normal 86,008 x 32; scan_A 25,693 x 32; scan_sU 39,664 x 32; sparta 91,318 x 32; mqtt_bruteforce 16,696 x 32. Total 259,379 raw records. The raw hashes match the previously recorded local replication. A deliberately missing filename produced the expected clear error. Packet/Uni-flow files are excluded by the explicit five-file inventory.\n\nResults/Outcome: technical loading checks complete; source/checksum and repeat-run evidence plus commands are in PR #46. This issue remains open for teammate loading confirmation and the official IEEE archive comparison requested in the notebook/parent #1. No independent teammate verification is claimed.\n\r\n\n\n## Kien completion audit — November 17, 2026\n\nKien's loading implementation and every acceptance criterion above are complete in merged PR #5. The five real files, schema/counts, checksums and missing-file error were checked again in #46's author-side verification. Closing this loading implementation checkpoint; **official-source equivalence and independent teammate execution remain explicitly open under #1/#31/#32 and PR #46**. This closure does not approve #46 or attest a teammate's run.\r\n",
+      "assignee": "mvpmvpmvpmvpmvp",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 1,
+      "start": "2026-10-13",
+      "end": "2026-11-17",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "dataset",
+        "reproducibility"
+      ],
+      "closedAt": "2026-11-17",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 20,
+      "title": "Document preprocessing requirements and team implementation decisions",
+      "description": "## Current execution status — December 1, 2026\n\nCompleted with existing merged implementation and published Wiki evidence. Extra audit enhancements in PR #50 remain separate and await merge approval.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nDocument which preprocessing steps come from XMID-MQTT and which steps were selected by the team.\n\n## Objective\n\nPrevent team implementation choices from being incorrectly presented as requirements from the paper.\n\n## Tasks\n\n- [x] Review the paper’s preprocessing description.\n- [x] Record any paper-specified column handling.\n- [x] Record any paper-specified encoding or scaling.\n- [x] Record the paper’s data-splitting information.\n- [x] Document every team-selected preprocessing decision.\n- [x] Record the justification for removed columns.\n- [x] Record the selected random seed.\n- [x] Link each decision to the related code or issue.\n\n## Acceptance Criteria\n\n- [x] Every preprocessing step is identified as paper-specified or team-selected.\n- [x] No unsupported claim is attributed to the paper.\n- [x] Column-removal decisions are documented.\n- [x] The split and randomization choices are documented.\n- [x] The information is added to the Reproduction Method Wiki page.\n\n## Evidence to Add\n\n- Paper page, section, table, or figure references.\n- Link to preprocessing code.\n- Link to the Reproduction Method Wiki page.\n- Links to related commits.\n\n## Work Log\n\n### November 17, 2026\n\nRecorded the completed decision matrix in [preprocessing-decisions.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/docs/preprocessing-decisions.md), PR #47. Commit: 8f53a9c81db69aac50e19873edc1dde4b7d0c975.\n\nPaper references: Section 4.2 (IP label encoding and Min-Max scaling), Section 4 (80/20 split). Team choices include IP/protocol removal, target exclusion, deduplication, stratification, seed 42, and training-only constant selection. The baseline’s omitted IP encoding/scaling is explicitly labeled a deviation.\n\nWiki: [Reproduction Method](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Reproduction-Method). Implementation evidence: PR #16 and #46, `src/preprocess_dataset.py`; model dependency #45.\n\n## Results/Outcome\n\nThe documented baseline decisions and known paper deviations are complete for the current reviewed scope. Final team sign-off and reconciliation with merged PRs #45/#46 remain pending. Keep the issue open until those PRs and documentation PR #47 are resolved; checked documentation tasks do not assert successful independent execution.",
+      "assignee": "n4stam0on",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 14,
+      "start": "2026-10-13",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "research",
+        "preprocessing"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 19,
+      "title": "Create the Python Environment setup guide",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\nAdded a successful clean Windows execution record: 12 tests, full verifier, RF, SHAP and LIME. Found and fixed the Requirements.txt/requirements.txt filename collision on the review branch. This is Codex-assisted author-side evidence. The coordinator-reported independent teammate log still needs linking with executor, commit, versions and output. Keep the independent acceptance checkbox open.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Current execution status — December 1, 2026\r\n\r\nTechnical setup guide is complete. Awaiting the successful human run evidence reported by the coordinator.\r\n\r\n**Prerequisites:** #27. Completed prerequisites do not block work; unresolved ones block final closure.\r\n\r\n**Next action:** #27 now supplies a fresh isolated install, pip check, imports, ten tests and full-data PASS. Attach the existing teammate evidence with identity/commit/versions/output; no need to rerun solely because the link was missing.\r\n\r\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\r\n\r\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\r\n\r\n---\r\n\r\n## Description\r\n\r\nCreate clear setup instructions that allow another team member to run the project from a clean checkout.\r\n\r\n## Objective\r\n\r\nDocument the complete Python environment and dataset setup process.\r\n\r\n## Tasks\r\n\r\n- [x] Document the supported Python version.\r\n- [x] Explain how to create and activate a virtual environment.\r\n- [x] Explain how to install `Requirements.txt`.\r\n- [x] Document where the Bi-flow files must be placed.\r\n- [x] Explain how to run the data-loading test.\r\n- [x] Explain how to verify that setup was successful.\r\n- [x] Remove machine-specific paths from the instructions.\r\n- [x] Add troubleshooting notes for known setup problems.\r\n\r\n## Acceptance Criteria\r\n\r\n- [x] Instructions begin from a clean repository checkout.\r\n- [x] All required commands are included.\r\n- [x] Required dataset paths are documented.\r\n- [ ] Another team member can follow the instructions successfully.\r\n- [x] The guide is added to the README or Wiki.\r\n\r\n## Evidence to Add\r\n\r\n- Link to the environment guide.\r\n- Screenshot of a successful setup test.\r\n- Link to the requirements file.\r\n- Links to documentation commits.\r\n\r\n## Work Log\r\n\r\n### November 17, 2026\r\n\r\n- Guide completed in PR #47: [environment-setup.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/docs/environment-setup.md).\r\n- Initial guide commit: 303c808358ba6b2e303309e1c42a0994b99596b1.\r\n- Corrected the unittest code-block formatting and documented the App Control blocker, constrained data environment, and separate real-data verifier.\r\n- Requirements: [Requirements.txt](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/main/Requirements.txt).\r\n- Mia’s [independent attempt](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46#issuecomment-6939465756) was blocked during pandas import, before tests ran. No successful independent setup screenshot exists yet.\r\n\r\n## Results/Outcome\r\n\r\nDocumentation is complete on the documentation branch. Successful independent execution remains pending: six unit tests plus the real-data verifier, expected counts, environment versions, and logical-hash comparison. Keep this issue open until the evidence is recorded and the documentation is reviewed.",
+      "assignee": "n4stam0on",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 6,
+      "start": "2026-10-13",
+      "end": "2026-10-21",
+      "status": "todo",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "reproducibility"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 18,
+      "title": "Document the MQTT-IoT-IDS2020 Bi-flow dataset source and file integrity",
+      "description": "## Current execution status — December 1, 2026\n\nCompleted with existing merged implementation and published Wiki evidence. Extra audit enhancements in PR #50 remain separate and await merge approval.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nDocument the exact dataset and files used for the XMID-MQTT reproduction so that the team does not accidentally use UNSW-NB15, Packet, or Uni-flow data.\n\n## Objective\n\nCreate a verified dataset inventory for the MQTT-IoT-IDS2020 Bi-flow representation.\n\n## Tasks\n\n- [x] Record the official dataset name and access source.\n- [x] List every Bi-flow file used by the project.\n- [x] Identify the normal, brute-force, Scan A, Scan sU, and Sparta files.\n- [x] Confirm that Packet and Uni-flow files are excluded.\n- [x] Document where the files must be stored locally.\n- [x] Add the verified information to the Dataset and Access Wiki page.\n- [x] Link the related data-loading issue and commits.\n\n## Acceptance Criteria\n\n- [x] The dataset is consistently identified as MQTT-IoT-IDS2020.\n- [x] The selected representation is consistently identified as Bi-flow.\n- [x] Every required file is listed.\n- [x] No active instruction tells the team to use UNSW-NB15, Packet, or Uni-flow data.\n- [x] The Wiki contains the corrected dataset information.\n\n## Evidence to Add\n\n- Link to the dataset source.\n- Screenshot or text listing the required files.\n- Link to the updated Wiki page.\n- Links to relevant commits.\n\n## Work Log\n\n### November 17, 2026\n\nRecorded completed documentation from November 13 in PR #47.\n\n- Dataset source: https://pureportal.strath.ac.uk/en/datasets/mqtt-iot-ids2020-mqtt-internet-of-things-intrusion-detection-data/\n- Required files: `biflow_normal.csv`, `biflow_scan_A.csv`, `biflow_scan_sU.csv`, `biflow_sparta.csv`, `biflow_mqtt_bruteforce.csv`.\n- Local location: `data/raw/kaggle-replication/`.\n- Wiki: [Dataset and Access](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Dataset-and-Access).\n- Documentation: [dataset-and-access.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/docs/dataset-and-access.md).\n- Commit: 0dd4f3363857b803b2bba37f5980255be50caedc.\n- Related implementation: #1, PR #5, PR #16; final verification #46.\n\n## Results/Outcome\n\nDataset documentation is complete on the documentation branch and Wiki. Only Bi-flow is in scope; Packet, Uni-flow, and UNSW-NB15 are excluded. Hashes identify the team replication; equivalence with the official archive remains a separate pending check. This issue remains open until PR #47 is reviewed and merged.",
+      "assignee": "n4stam0on",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 1,
+      "start": "2026-10-13",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "dataset",
+        "reproducibility"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 17,
+      "title": "Train and save the Random Forest classifier using Bi-flow data",
+      "description": "## Current execution status — December 1, 2026\n\nCompleted with existing merged implementation and published Wiki evidence. Extra audit enhancements in PR #50 remain separate and await merge approval.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n## Description\n\nTrain the configured Random Forest classifier using the prepared MQTT-IoT-IDS2020 Bi-flow training data.\n\n## Objective\n\nProduce a trained model and predictions that can be evaluated and compared with XMID-MQTT.\n\n## Tasks\n\n- [x] Receive the approved training and testing data.\n- [x] Confirm the selected feature set.\n- [x] Load the documented Random Forest configuration.\n- [x] Train the classifier.\n- [x] Generate test-set predictions.\n- [x] Save the trained model or reproducible training output.\n- [x] Record training time and encountered errors.\n- [x] Provide predictions and configuration details to the evaluation lead.\n\n## Acceptance Criteria\n\n- [x] Training uses only the approved Bi-flow training set.\n- [x] The model uses the documented configuration.\n- [x] Predictions are generated for the approved test set.\n- [x] The experiment can be rerun.\n- [x] Model outputs and predictions are saved.\n\n## Evidence to Add\n\n- Training output.\n- Model configuration.\n- Saved-model or prediction-file link.\n- Commit links.\n\n## Work Log\n\nRecord training attempts, changes, and errors here.\n\n## Results/Outcome\n\nSummarize the completed training run without comparing it to Table 2 yet.\n\n## December 1 evidence update\n\nRecorded implementation and AI-run validation in [PR #49](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/49) and its [completion report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md). Checked items reflect available branch evidence only. Human approval, independent review, final integration and any unverified handoff remain open. No new human rehearsal or live demo is claimed.",
+      "assignee": "YassinKhodir",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": 7,
+      "start": "2026-10-01",
+      "end": "2026-12-01",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "model",
+        "experiment"
+      ],
+      "closedAt": "2026-12-01",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 15,
+      "title": "Compare our Random Forest results with XMID-MQTT",
+      "description": "# Objective\nEvaluate our reproduced Random Forest experiment and compare the results with the results reported in the XMID-MQTT paper.\n\n## Tasks\n- [x] Run the completed Random Forest experiment\n- [x] Record the multiclass accuracy\n- [x] Record per-class precision, recall, and F-score\n- [ ] Review the confusion matrix\n- [x] Compare our multiclass accuracy with the paper's reported 99.99% (Table 2, Random Forest Bi-flow)\n- [x] Document any differences between our results and the paper's results\n- [ ] Add the final comparison results to the GitHub Wiki\n\n## Deliverable\nA documented comparison between our reproduced Random Forest results and the results reported in XMID-MQTT.\n\n## Acceptance criteria\nThe team has recorded the reproduced results, compared them with the paper's reported 99.99% (Table 2, Random Forest Bi-flow) multiclass accuracy, and documented whether the reproduction produced similar or different results.\n\n## Course-requirement audit — November 17, 2026\n\nCorrected this parent's stale 99.16% reference. The paper target is 99.99% Random Forest Bi-flow, Table 2. Current branch result is 99.941129%, a -0.048871 percentage-point difference. Wiki/PR #48 record the comparison and method differences; #45 supplies SHAP/LIME and sensitivity/generalization notes. Final labeled matrix, reviewed final outputs and post-integration Wiki/slide reconciliation remain pending. Numerical closeness does not establish exact reproduction.\n\nFull requirement/status mapping: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-data-verification/docs/capstone-readiness.md (PR #46).\n\r\n",
+      "assignee": "msgonza4",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-11-30",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "experiment",
+        "reproducibility"
+      ],
+      "closedAt": "2026-11-30",
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 14,
+      "title": "Preprocess and split the MQTT-IoT-IDS2020 dataset",
+      "description": "## Current Kien audit - December 1, 2026\r\n\r\n#22/#23 baseline implementation checkpoints are now complete. Retain this parent open for the paper-method/deviation decision and #31/#32 acceptance. The full-paper review adds a material Figure 4 distribution mismatch; do not mark paper-identical preprocessing complete.\r\n\r\n[Review PR #54](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/54) | [Clean execution evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/results/kien-dec1-verification/README.md) | [Current report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/reproduction-report.md) | [Full-paper review](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-capstone-dec1/docs/paper-parameter-review.md)\r\n\r\nAI-assisted work is labeled; no teammate attestation, rehearsal, instructor approval or submission is asserted. Older notes below describe their dated snapshots.\r\n\r\n---\r\n\r\n## Current execution status — December 1, 2026\r\n\r\nBlocked by #22, #23, #31 and #32 acceptance, plus the paper-method scope decision.\r\n\r\n**Prerequisites:** #22, #23, #31, #32. Completed prerequisites do not block work; unresolved ones block final closure.\r\n\r\n**Next action:** The implemented split and full-data verification pass (95,120 / 23,781 / 27). Data owner must reconcile their checkpoint acceptance and the intentionally omitted paper encoding/scaling; this audit does not silently close another owner's issues.\r\n\r\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\r\n\r\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\r\n\r\n---\r\n\r\n# Objective\r\nPrepare the MQTT-IoT-IDS2020 Bi-flow dataset for use with the Random Forest intrusion detection classifier.\r\n\r\n## Tasks\r\n- [x] Load the required Bi-flow dataset files\r\n- [x] Clean and prepare the dataset\r\n- [x] Select the features and class labels needed for the experiment\r\n- [ ] Apply the preprocessing steps required by the XMID-MQTT experiment\r\n- [x] Split the prepared data into training and testing sets\r\n- [x] Save or document the prepared data for use by the Random Forest classifier\r\n\r\n## Deliverable\r\nA prepared training and testing dataset that can be used for the Random Forest intrusion detection experiment.\r\n\r\n## Acceptance criteria\r\nThe MQTT-IoT-IDS2020 Bi-flow data is successfully preprocessed and split into training and testing data for use in the classifier.\r\n\r\n## Course-requirement audit — November 17, 2026\r\n\r\nMerged #5/#16 cover loading and baseline preparation. #46 adds training-only selection, six passing author-side tests, exact real-data counts and hashes, a fresh-environment check, and a browser reviewer notebook. The documented baseline intentionally omits the paper's IP encoding/Min-Max scaling, so the paper-method task is not marked complete. Keep the parent open until checkpoint reviews, independent execution and final handoff sign-off are complete.\r\n\r\nFull requirement/status mapping: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-data-verification/docs/capstone-readiness.md (PR #46).\r\n\r\r\n\r\n\r\n## Kien completion audit — November 17, 2026\r\n\r\nKien's completed implementation/evidence is indexed in PR #46 and the [published Reproduction Report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Reproduction-Report). PR #5/#16 are merged. PR #46 contains training-only constant selection, six author-side test passes, 95,120/23,781/27 counts, hashes, data constraints and the reviewer notebook. Kien also completed the #48 class-order correction, retrospective train-majority reference (72.335057%, zero attack recall), dashboard corrections and Wiki reconciliation. These follow-up changes are under review, not merged.\r\n\r\nBaseline author implementation is complete; paper-style preprocessing deviations, independent acceptance and integration remain open.\r\r\n",
+      "assignee": "n4stam0on",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-10-21",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        22,
+        23,
+        31,
+        32
+      ],
+      "labels": [
+        "preprocessing",
+        "reproducibility"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 13,
+      "title": "Track individual team member contributions",
+      "description": "## Current execution status — December 1, 2026\n\nBlocked by #38 for final contribution confirmations.\n\n**Prerequisites:** #38. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** The merged contribution log and README overview preserve all four members and separate AI assistance. Each member must confirm their own evidence and actual presentation/review work.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n# Objective\nTrack each team member's individual contributions throughout the capstone project.\n\n## Tasks\n- [x] Keep `CONTRIBUTIONS.md` updated throughout the project\n- [x] Record each team member's completed work\n- [x] Link related GitHub issues and commits when applicable\n- [ ] Review the contribution log before the final submission\n- [x] Make sure all four team members' contributions are clearly documented\n\n## Deliverable\nA completed `CONTRIBUTIONS.md` showing the work completed by each team member.\n\n## Acceptance criteria\nEach team member has a clear record of their individual contributions with related issues or commits documented where applicable.\n\n## Work log — November 17, 2026\n\nUpdated [CONTRIBUTIONS.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/CONTRIBUTIONS.md) in PR #47 with current evidence for Nastassja, Kien, Mia, and Yassin. Linked #45 model/explainability work, #46 data-verification implementation, #48 evaluation deliverables, and Mia’s blocked review attempt. Open-PR authorship is explicitly separated from merged work and successful independent review.\n\nCurrent recorded contributions are documented, but ongoing maintenance and the final audit remain open. See #38 for missing team confirmations, presentation contributions, independent testing, confusion-matrix evidence, and final Wiki reconciliation. No presentation or testing success has been invented. Each member must verify their own entry before final submission.\n",
+      "assignee": "n4stam0on",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        38
+      ],
+      "labels": [
+        "documentation",
+        "project-management"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 12,
+      "title": "Prepare the final presentation and demonstration",
+      "description": "## Current execution status — December 1, 2026\n\nBlocked by #30, #40, #42, #44, #37 and #38 for final delivery.\n\n**Prerequisites:** #30, #40, #42, #44, #37, #38. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** Use the editable ten-slide draft, agree speakers/timing, rehearse and record the final demo, review final contribution/results slides, then confirm the instructor/Canvas submission requirements. Tested scripts do not establish a live demonstration or rehearsal.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n# Objective\nPrepare the final presentation and demonstration for the completed intrusion detection pipeline project.\n\n## Tasks\n- [x] Create the final presentation slides\n- [x] Summarize the project method and implementation\n- [ ] Present the final reproduction results and comparison with the XMID-MQTT paper\n- [x] Prepare the final project demonstration\n- [ ] Assign presentation sections to each team member\n- [ ] Rehearse the presentation and demonstration\n- [ ] Prepare a backup demonstration in case the live demo fails\n\n## Deliverable\nCompleted final presentation slides and project demonstration.\n\n## Acceptance criteria\nThe team can clearly present the completed project, explain the reproduction results, and successfully demonstrate the intrusion detection pipeline.\n\n## Course-rubric checklist — November 17, 2026\n\nThe outline/speaking notes in PR #47 show work has started; a final deck or successful rehearsal was not found in the repository. Leave the delivery criteria open until evidence is linked.\n\n- [ ] Keep the presentation to 10–15 minutes plus Q&A; every member presents their own stories.\n- [x] State the paper/model/dataset/split/Table 2 claim (RF Bi-flow, 99.99%) in one sentence.\n- [ ] Show the dataset version, repairs, pipeline, baseline score and paper-method comparison; identify any retrospectively added baseline honestly.\n- [x] Include the final side-by-side results and all unstated choices/deviations. Current branch result is 99.941129%, not proof of an exact reproduction.\n- [x] Put a concise contribution table in README and show it on a slide.\n- [ ] Reproduce one comparison number live from the reviewed integrated code.\n- [ ] Commit a recording of the clean-checkout run in the repository; tie it to the tested commit.\n- [x] Explain the next experiment that would settle the remaining gap and the expected finding.\n- [ ] Verify the Canvas slot/deadlines and submit repository + Project URLs.\n\nFirst unblock independent #46 review, then merge #46 and update/retest #45 before recording final results. Review #47/#48 against that integrated version. Course rubric weights: live demonstration 40%, reproduction honesty 30%, professionalism/Q&A 30%.\n\nSources: [course hub](https://uiwcyber.github.io/cis3370-public/course-hub.html#capstone), [presentation rubric](https://uiwcyber.github.io/cis3370-public/capstone/capstone-presentation-rubric.html).\n\nFull evidence/status audit: [capstone-readiness.md in PR #46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-data-verification/docs/capstone-readiness.md).\n\r\n",
+      "assignee": "msgonza4",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        30,
+        40,
+        42,
+        44,
+        37,
+        38
+      ],
+      "labels": [
+        "documentation",
+        "presentation",
+        "priority:high"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 11,
+      "title": "Perform a clean-checkout reproducibility test",
+      "description": "# Objective\nVerify the final repository from a fresh checkout.\n\n## Tasks\n- [ ] Clone into a clean directory or machine\n- [ ] Follow only documented setup commands\n- [ ] Run data validation, baseline, and paper method\n- [ ] Compare generated outputs with reported results\n- [ ] File and resolve every discovered gap\n\n## Deliverable\nA dated reproducibility checklist with evidence.\n\n## Acceptance criteria\nThe documented workflow completes without undocumented fixes.",
+      "assignee": "Team",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-09-08",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "reproducibility",
+        "needs-review"
+      ],
+      "closedAt": "2026-09-08",
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 10,
+      "title": "Document the project and results in the Wiki",
+      "description": "## Current execution status — December 1, 2026\n\nBlocked by #37's final documentation sign-off.\n\n**Prerequisites:** #37. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** All eleven Wiki content pages were refreshed, including wrong target corrections and historical-snapshot labels, at Wiki revision e3144981429faa310de82118e463add52f8efdfe. Complete remaining final-review gates in #37.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n# Objective\nKeep the GitHub Wiki updated with the team's project information, implementation, and results.\n\n## Tasks\n- [x] Document the selected XMID-MQTT paper and reproduction target\n- [x] Document the MQTT-IoT-IDS2020 Bi-flow dataset\n- [x] Document the preprocessing and Random Forest implementation\n- [x] Add experiment results and comparison with the paper\n- [x] Document limitations, assumptions, and any changes made during reproduction\n- [ ] Keep Wiki pages organized and up to date\n\n## Deliverable\nA completed GitHub Wiki documenting the team's project and reproduction results.\n\n## Acceptance criteria\nThe Wiki clearly explains what the team implemented, the results obtained, and how those results compare with the selected XMID-MQTT paper.\n\n## Course-requirement audit — November 17, 2026\n\nReviewed the November 13 Wiki at 0fc1deada86715b0451d4109d7c4967fff021a74. Dataset, approved baseline steps, Table 2 / 99.99%, 99.941129% team comparison and limitations are present. Model-related claims are labeled as open-PR work. Ongoing maintenance/final audit remains open: reconcile the Wiki with merged #46/#45/#47/#48, final matrix/SHAP/LIME evidence, all contribution records, slides and clean-checkout recording.\n\nFull requirement/status mapping: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-data-verification/docs/capstone-readiness.md (PR #46).\n\r\n\n\n## Kien completion audit — November 17, 2026\n\nKien's completed implementation/evidence is indexed in PR #46 and the [published Reproduction Report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Reproduction-Report). PR #5/#16 are merged. PR #46 contains training-only constant selection, six author-side test passes, 95,120/23,781/27 counts, hashes, data constraints and the reviewer notebook. Kien also completed the #48 class-order correction, retrospective train-majority reference (72.335057%, zero attack recall), dashboard corrections and Wiki reconciliation. These follow-up changes are under review, not merged.\n\nWiki report and navigation are updated at Wiki commit bd74a3c. Ongoing maintenance/final merged-code reconciliation remains open.\r\n",
+      "assignee": "n4stam0on",
+      "ms": 4,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-12-03",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        37
+      ],
+      "labels": [
+        "documentation",
+        "experiment"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 4
+    },
+    {
+      "id": 9,
+      "title": "Prepare the progress presentation and demonstration",
+      "description": "## Current execution status — December 1, 2026\n\nBlocked by #30's coordination and actual presentation evidence.\n\n**Prerequisites:** #30. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** The editable current slide draft and tested commands are available. Confirm speaking sections and record actual rehearsal/progress-presentation evidence; this audit cannot attest to an earlier presentation.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n# Objective\nPrepare the team's progress presentation and demonstration of the intrusion detection pipeline.\n\n## Tasks\n- [ ] Create the progress presentation slides\n- [ ] Show the team's current pipeline progress and results\n- [ ] Prepare a demonstration of the working project\n- [ ] Assign presentation sections to each team member\n- [ ] Practice the presentation and demonstration\n\n## Deliverable\nCompleted progress presentation slides and a working project demonstration.\n\n## Acceptance criteria\nThe team is prepared to explain the project's progress and demonstrate the parts of the pipeline completed so far.",
+      "assignee": "n4stam0on",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-10-27",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        30
+      ],
+      "labels": [
+        "presentation",
+        "priority:high"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 8,
+      "title": "Reproduce the XMID-MQTT experiment setup",
+      "description": "## Current execution status — December 1, 2026\n\nBlocked by #14 and #28 for paper-method acceptance.\n\n**Prerequisites:** #14, #28. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** Resolve the paper-style preprocessing/feature scope and verify paper-provided model details. The implemented IP removal/no-scaling baseline remains a documented deviation, not an exact paper pipeline.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n# Objective\nReproduce the experiment setup described in the XMID-MQTT paper as closely as possible using the MQTT-IoT-IDS2020 Bi-flow dataset.\n\n## Tasks\n- [ ] Follow the preprocessing steps described in the paper\n- [ ] Use the same Bi-flow features and class labels used by the paper\n- [ ] Match the paper's Random Forest settings where they are provided\n- [x] Document any missing or unclear settings from the paper\n- [x] Record any assumptions the team must make to complete the reproduction\n\n## Deliverable\nA documented experiment setup that follows the XMID-MQTT paper and can be used to reproduce the selected result.\n\n## Acceptance criteria\nThe team can run the experiment using the documented setup and explain any differences or assumptions made where the paper did not provide enough information.\n\n## Course-requirement audit — November 17, 2026\n\nThe corrected Wiki and PR #47 methodology map separate paper requirements from baseline choices. IP removal and no scaling are explicit deviations from Section 4.2; random seed 42, stratification, deduplication and RF settings are team choices. Therefore exact paper-preprocessing/feature-match tasks remain unchecked. PR #45 already contains RF, SHAP and LIME plus port ablation/generalization-limit notes; these require review and integration rather than reimplementation.\n\nFull requirement/status mapping: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-data-verification/docs/capstone-readiness.md (PR #46).\n\r\n",
+      "assignee": "n4stam0on",
+      "ms": 3,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-10-27",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        14,
+        28
+      ],
+      "labels": [
+        "research",
+        "model"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 3
+    },
+    {
+      "id": 7,
+      "title": "Implement and evaluate the Random Forest IDS classifier",
+      "description": "# Objective\nImplement and evaluate the Random Forest intrusion detection classifier described in our selected XMID-MQTT paper.\n\n## Tasks\n- [x] Train the Random Forest classifier using the prepared MQTT-IoT-IDS2020 Bi-flow data\n- [x] Test the classifier on previously unseen data\n- [x] Calculate multiclass accuracy\n- [x] Calculate per-class precision, recall, and F-score\n- [ ] Generate a confusion matrix\n- [x] Save the model results for comparison with the paper\n\n## Deliverable\nA working Random Forest IDS classifier with recorded evaluation results.\n\n## Acceptance criteria\nThe Random Forest classifier successfully runs on the prepared MQTT-IoT-IDS2020 Bi-flow dataset and produces the metrics needed to compare our results with the selected paper.\n\n## Course-requirement audit — November 17, 2026\n\nImplementation/evaluation exists in open PR #45, with metrics tables in #48 and author-side handoff evidence in #46. The recorded holdout result is 99.941129% (23,767/23,781 correct). The confusion matrix was printed, but a final saved labeled matrix is still required; do not treat the closed #26 or branch artifacts as merged main. Preserve merge order #46 first, then update/rerun #45. Parent remains open for independent verification, artifact review and integration.\n\nFull requirement/status mapping: https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/mvpmvp/final-data-verification/docs/capstone-readiness.md (PR #46).\n\n",
+      "assignee": "YassinKhodir",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-11-30",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "model",
+        "experiment"
+      ],
+      "closedAt": "2026-11-30",
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 6,
+      "title": "Set up and document the Python environment",
+      "description": "## Current execution status — December 1, 2026\n\nBlocked by #19: attach the teammate's reported successful setup evidence. #27's technical dependency work is supplied.\n\n**Prerequisites:** #19, #27. Completed prerequisites do not block work; unresolved ones block final closure.\n\n**Next action:** Link the existing successful run (who, exact commit, Python/package versions, test and real-data output). Do not count the App Control-blocked attempt as a pass.\n\nEvidence: [PR #50](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/50), [execution audit](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/issue-completion-audit.md), [model/XAI guide](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/issue-completion-dec1/docs/model-and-explainability.md), and [editable slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).\n\nAI-assisted evidence is explicitly labeled. No human approval, rehearsal, live presentation or submission is asserted. The older notes below are retained as history and do not override this update.\n\n---\n\n# Objective\nSet up and document the Python environment needed to run our intrusion detection pipeline.\n\n## Tasks\n- [x] Record the Python version used\n- [x] Add required packages and versions to `Requirements.txt`\n- [x] Add basic installation/setup instructions\n- [ ] Have another team member verify the setup works\n\n## Deliverable\nA documented Python environment that each team member can set up and use for the project.\n\n## Acceptance criteria\nAnother team member can follow the setup instructions and successfully run the project environment.\n\n## Work log — November 17, 2026\n\nEnvironment documentation is available in [docs/environment-setup.md](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/n4stam0on/documentation-tasks/docs/environment-setup.md), PR #47, and tracked in #19. It records Python 3.11.9 for the model environment and the separately tested Python 3.12 constrained data environment, virtual environments, installation, raw-data placement, test commands, real-data verification, and safe troubleshooting.\n\nPackage-version deliverables are in open PRs #45 (`requirements-lock.txt`) and #46 (`requirements-data-verification.txt`); their final integration is pending, so the parent dependency/version task remains unchecked.\n\nMia attempted independent verification, but Application Control blocked pandas before tests ran: [evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46#issuecomment-6939465756). This does not satisfy successful independent setup verification. Keep #6/#19 open until a successful run with environment versions, six tests, and the real-data verifier is recorded.\n",
+      "assignee": "n4stam0on",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-10-21",
+      "status": "todo",
+      "tbd": false,
+      "deps": [
+        19
+      ],
+      "labels": [
+        "documentation",
+        "reproducibility"
+      ],
+      "closedAt": null,
+      "gate": null,
+      "obj": 1
+    },
+    {
+      "id": 4,
+      "title": "Sprint 1: Complete and review the capstone proposal",
+      "description": "## Tasks\n\n- [ ] Complete roster, weekly meeting time, and commit vote\n- [ ] Add repository, Project board, and Wiki URLs\n- [ ] Add approved paper, venue/year, DOI, and exact claim\n- [ ] Add feasibility evidence and proof that the data loads\n- [ ] Define preprocessing, model, split, metrics, and comparison plan\n- [ ] List compute, storage, libraries, and versions\n- [ ] Build the milestone and Sprint 1 plan from actual board issues\n- [ ] Add risks, assumptions, mitigations, and instructor questions\n- [ ] Have every member review and sign before Canvas submission\n\n## Instructor clarification needed\n\nThe current proposal template mentions environment/threat/defense milestones, while the course hub and grading rubric describe a research-paper reproduction. Ask which milestone wording the class should follow.\n\n## Done when\n\nEvery section is complete, every team member has reviewed it, and the instructor approves it before implementation work begins.",
+      "assignee": "Team",
+      "ms": 1,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-09-08",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "documentation",
+        "project-management",
+        "priority:high"
+      ],
+      "closedAt": "2026-09-08",
+      "gate": null,
+      "obj": 2
+    },
+    {
+      "id": 3,
+      "title": "Sprint 1: Select a recent paper and exact numerical claim",
+      "description": "## User story\n\nAs a capstone team, we need an instructor-approved recent intrusion-detection paper and one precise result to reproduce.\n\n## Paper requirements\n\n- Published within the last three years\n- Published in an instructor-acceptable high h5-index venue\n- Uses a dataset the team can obtain\n- Describes preprocessing, split, model, hyperparameters, and metrics well enough to rebuild\n- Fits the team's compute and semester schedule\n- Has not already been claimed by another team\n\n## Tasks\n\n- [ ] Shortlist at least three papers\n- [ ] Record title, authors, venue, year, DOI/link, dataset, method, compute needs, and code availability\n- [ ] Identify one exact table row, figure value, or metric for each candidate\n- [ ] Run the four-part feasibility test: data, method, metrics, and scale\n- [ ] Ask Dr. Parra to approve the final paper and claim\n\n## Done when\n\nThe proposal quotes one exact numerical claim or table result and names how the team will recompute and compare it.",
+      "assignee": "Team",
+      "ms": 1,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-09-08",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "research",
+        "priority:high"
+      ],
+      "closedAt": "2026-09-08",
+      "gate": null,
+      "obj": 2
+    },
+    {
+      "id": 2,
+      "title": "Sprint 1 blocker: Resolve the dataset mismatch",
+      "description": "## Problem to resolve before proposal approval\n\nThe repository currently states **UNSW-NB15**, while the team discussion identifies **MQTT-IoT-IDS2020**. The proposal requires one dataset that matches the selected research paper, so every project artifact must use the same choice.\n\nThe four-member roster is accepted for this team and is not a blocker.\n\n## Tasks\n\n- [ ] Confirm one dataset as a team\n- [ ] Confirm the selected research paper uses that dataset\n- [ ] Update the README and data documentation\n- [ ] Update the proposal, Wiki, and Project board\n- [ ] Record the official source, licence/usage terms, download size, and selected files\n- [ ] Verify the real dataset loads using `src/inspect_dataset.py`\n\n## Done when\n\nEvery project artifact names the same dataset, the dataset matches the approved paper, and the repository contains reproducible loading evidence.",
+      "assignee": "Team",
+      "ms": 1,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-09-08",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "question",
+        "dataset",
+        "priority:blocker",
+        "priority:high"
+      ],
+      "closedAt": "2026-09-08",
+      "gate": null,
+      "obj": 2
+    },
+    {
+      "id": 1,
+      "title": "Sprint 1: Verify the chosen dataset and create a loading test",
+      "description": "## Objective\n\nVerify that the selected MQTT-IoT-IDS2020 Bi-flow data can be obtained and loaded reproducibly.\n\n## Tasks\n\n- [x] Record the official source, licence, published archive size, and expected Bi-flow filename(s)\n- [x] Download the team-provided Kaggle replication and record per-file checksums\n- [x] Store the complete data locally under `data/raw/`\n- [x] Run `src/inspect_dataset.py` against all five real Bi-flow CSVs\n- [x] Record the shape, columns, data types, missing values, duplicates, verified label definition, and class distribution in `docs/dataset-verification.md`\n- [ ] Compare the replication with the official IEEE DataPort archive before final experiments\n- [ ] Confirm that a teammate can follow the documented loading process\n\n## Deliverable\n\nCompleted dataset documentation and real-data loading evidence. The complete dataset must remain outside Git.\n\n## Done when\n\nA teammate can obtain the selected Bi-flow data and reproduce the recorded inspection results from a clean checkout.\n\n## Course deadline\n\nPaper selection is due September 17, 2026.\n\n\n## Kien completion audit — November 17, 2026\n\nKien's completed implementation/evidence is indexed in PR #46 and the [published Reproduction Report](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/wiki/Reproduction-Report). PR #5/#16 are merged. PR #46 contains training-only constant selection, six author-side test passes, 95,120/23,781/27 counts, hashes, data constraints and the reviewer notebook. Kien also completed the #48 class-order correction, retrospective train-majority reference (72.335057%, zero attack recall), dashboard corrections and Wiki reconciliation. These follow-up changes are under review, not merged.\n\nRemaining: official archive comparison or explicitly accepted limitation, and another teammate's successful loading/full-data check. Parent stays open.\r\n",
+      "assignee": "n4stam0on",
+      "ms": 2,
+      "noMs": false,
+      "sp": 0,
+      "kind": "untracked",
+      "parent": null,
+      "start": "2026-09-03",
+      "end": "2026-11-30",
+      "status": "done",
+      "tbd": false,
+      "deps": [],
+      "labels": [
+        "dataset",
+        "reproducibility"
+      ],
+      "closedAt": "2026-11-30",
+      "gate": null,
+      "obj": 1
+    }
+  ],
+  "events": [
+    {
+      "ts": "2026-12-01T12:51:01",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_closed",
+      "text": "closed issue #23 Create and validate the reproducible 80/20 train-test split",
+      "issue": 23,
+      "meta": null,
+      "id": 180
+    },
+    {
+      "ts": "2026-12-01T12:50:46",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_closed",
+      "text": "closed issue #22 Clean and encode the MQTT-IoT-IDS2020 Bi-flow dataset",
+      "issue": 22,
+      "meta": null,
+      "id": 179
+    },
+    {
+      "ts": "2026-12-01T12:03:30",
+      "actor": "n4stam0on",
+      "type": "mr_merged",
+      "text": "merged #52 \"Prepare balanced team speaking scripts and rehearsal handoff\"",
+      "issue": null,
+      "meta": null,
+      "id": 178
+    },
+    {
+      "ts": "2026-12-01T12:03:30",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #52 from n4stam0on/nastassja/presentation-handoff-dec1",
+      "issue": null,
+      "meta": {
+        "sha": "1791a8d",
+        "branch": "main"
+      },
+      "id": 177
+    },
+    {
+      "ts": "2026-12-01T12:03:18",
+      "actor": "n4stam0on",
+      "type": "mr_merged",
+      "text": "merged #51 \"Prepare repeatable model demo and offline execution recording\"",
+      "issue": null,
+      "meta": null,
+      "id": 176
+    },
+    {
+      "ts": "2026-12-01T12:03:18",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #51 from n4stam0on/nastassja/demo-backup-dec1",
+      "issue": null,
+      "meta": {
+        "sha": "5690178",
+        "branch": "main"
+      },
+      "id": 175
+    },
+    {
+      "ts": "2026-12-01T11:55:56",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Prepare balanced four-member scripts and rehearsal handoff for issue 30",
+      "issue": null,
+      "meta": {
+        "sha": "ae10e2c",
+        "branch": "main"
+      },
+      "id": 174
+    },
+    {
+      "ts": "2026-12-01T11:47:52",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Prepare repeatable demo runner and actual offline pipeline recording",
+      "issue": null,
+      "meta": {
+        "sha": "803ceda",
+        "branch": "main"
+      },
+      "id": 173
+    },
+    {
+      "ts": "2026-12-01T11:40:54",
+      "actor": "YassinKhodir",
+      "type": "issue_closed",
+      "text": "closed issue #27 Finalize and test the project's Python dependencies",
+      "issue": 27,
+      "meta": null,
+      "id": 172
+    },
+    {
+      "ts": "2026-12-01T11:40:49",
+      "actor": "YassinKhodir",
+      "type": "issue_closed",
+      "text": "closed issue #35 Generate SHAP explanations for the Random Forest classifier",
+      "issue": 35,
+      "meta": null,
+      "id": 171
+    },
+    {
+      "ts": "2026-12-01T11:40:35",
+      "actor": "n4stam0on",
+      "type": "mr_merged",
+      "text": "merged #50 \"Complete assigned issue evidence and document prerequisite order\"",
+      "issue": null,
+      "meta": null,
+      "id": 170
+    },
+    {
+      "ts": "2026-12-01T11:40:34",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #50 from n4stam0on/nastassja/issue-completion-dec1",
+      "issue": null,
+      "meta": {
+        "sha": "6aad99b",
+        "branch": "main"
+      },
+      "id": 169
+    },
+    {
+      "ts": "2026-12-01T11:38:35",
+      "actor": "YassinKhodir",
+      "type": "issue_closed",
+      "text": "closed issue #36 Generate LIME explanations for Random Forest predictions",
+      "issue": 36,
+      "meta": null,
+      "id": 168
+    },
+    {
+      "ts": "2026-12-01T11:38:18",
+      "actor": "n4stam0on",
+      "type": "issue_closed",
+      "text": "closed issue #29 Map the XMID-MQTT methodology to the team implementation",
+      "issue": 29,
+      "meta": null,
+      "id": 167
+    },
+    {
+      "ts": "2026-12-01T11:38:03",
+      "actor": "n4stam0on",
+      "type": "issue_closed",
+      "text": "closed issue #20 Document preprocessing requirements and team implementation decisions",
+      "issue": 20,
+      "meta": null,
+      "id": 166
+    },
+    {
+      "ts": "2026-12-01T11:37:44",
+      "actor": "YassinKhodir",
+      "type": "issue_closed",
+      "text": "closed issue #17 Train and save the Random Forest classifier using Bi-flow data",
+      "issue": 17,
+      "meta": null,
+      "id": 165
+    },
+    {
+      "ts": "2026-12-01T11:37:38",
+      "actor": "n4stam0on",
+      "type": "issue_closed",
+      "text": "closed issue #18 Document the MQTT-IoT-IDS2020 Bi-flow dataset source and file integrity",
+      "issue": 18,
+      "meta": null,
+      "id": 164
+    },
+    {
+      "ts": "2026-12-01T11:35:19",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Complete issue evidence: clean environment, model parameters, class SHAP and dependency handoff",
+      "issue": null,
+      "meta": {
+        "sha": "88fb3bb",
+        "branch": "main"
+      },
+      "id": 163
+    },
+    {
+      "ts": "2026-12-01T11:20:38",
+      "actor": "n4stam0on",
+      "type": "mr_merged",
+      "text": "merged #47 \"Document dataset, environment, preprocessing decisions, and methodology\"",
+      "issue": null,
+      "meta": null,
+      "id": 162
+    },
+    {
+      "ts": "2026-12-01T11:20:37",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #47 from n4stam0on/n4stam0on/documentation-tasks",
+      "issue": null,
+      "meta": {
+        "sha": "a3202c1",
+        "branch": "main"
+      },
+      "id": 161
+    },
+    {
+      "ts": "2026-12-01T11:20:20",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Reconcile documentation with merged implementation and preserve team contributions",
+      "issue": null,
+      "meta": {
+        "sha": "50eacce",
+        "branch": "main"
+      },
+      "id": 160
+    },
+    {
+      "ts": "2026-12-01T11:18:15",
+      "actor": "msgonza4",
+      "type": "mr_merged",
+      "text": "merged #48 \"Complete Evaluation & Results Deliverables for Issues #24, #25, and #26\"",
+      "issue": null,
+      "meta": null,
+      "id": 159
+    },
+    {
+      "ts": "2026-12-01T11:18:15",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #48 from n4stam0on/mia",
+      "issue": null,
+      "meta": {
+        "sha": "fc6d686",
+        "branch": "main"
+      },
+      "id": 158
+    },
+    {
+      "ts": "2026-12-01T11:18:05",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge main into evaluation: preserve contribution records and reconcile final RF artifacts",
+      "issue": null,
+      "meta": {
+        "sha": "b1e2163",
+        "branch": "main"
+      },
+      "id": 157
+    },
+    {
+      "ts": "2026-12-01T11:14:44",
+      "actor": "YassinKhodir",
+      "type": "mr_merged",
+      "text": "merged #45 \"Implement Random Forest classifier and update evaluation results\"",
+      "issue": null,
+      "meta": null,
+      "id": 156
+    },
+    {
+      "ts": "2026-12-01T11:14:44",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #45 from n4stam0on/yassin/random-forest-model",
+      "issue": null,
+      "meta": {
+        "sha": "4f3d5a7",
+        "branch": "main"
+      },
+      "id": 155
+    },
+    {
+      "ts": "2026-12-01T11:14:24",
+      "actor": "n4stam0on",
+      "type": "mr_merged",
+      "text": "merged #49 \"Complete RF outputs, labeled confusion matrix and explanation provenance\"",
+      "issue": null,
+      "meta": null,
+      "id": 154
+    },
+    {
+      "ts": "2026-12-01T11:14:24",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #49 from n4stam0on/nastassja/model-completion",
+      "issue": null,
+      "meta": {
+        "sha": "a505571",
+        "branch": "main"
+      },
+      "id": 153
+    },
+    {
+      "ts": "2026-12-01T11:14:09",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "mr_merged",
+      "text": "merged #46 \"Verify data handoff and prevent holdout-based feature selection\"",
+      "issue": null,
+      "meta": null,
+      "id": 152
+    },
+    {
+      "ts": "2026-12-01T11:14:09",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #46 from n4stam0on/mvpmvp/final-data-verification",
+      "issue": null,
+      "meta": {
+        "sha": "55f8a66",
+        "branch": "main"
+      },
+      "id": 151
+    },
+    {
+      "ts": "2026-12-01T10:22:10",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "docs: link ordered team submission checklist",
+      "issue": null,
+      "meta": {
+        "sha": "5fb2398",
+        "branch": "main"
+      },
+      "id": 150
+    },
+    {
+      "ts": "2026-12-01T10:21:59",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "docs: add ordered Thursday submission checklist",
+      "issue": null,
+      "meta": {
+        "sha": "526b4a1",
+        "branch": "main"
+      },
+      "id": 149
+    },
+    {
+      "ts": "2026-12-01T10:21:54",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "docs: link completed slide draft and tested demo commands",
+      "issue": null,
+      "meta": {
+        "sha": "ea4b7c7",
+        "branch": "main"
+      },
+      "id": 148
+    },
+    {
+      "ts": "2026-12-01T10:20:28",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "docs: record completion evidence, passing CI and presentation draft",
+      "issue": null,
+      "meta": {
+        "sha": "1de115c",
+        "branch": "main"
+      },
+      "id": 147
+    },
+    {
+      "ts": "2026-12-01T10:15:28",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add read-only CI for synthetic regression tests",
+      "issue": null,
+      "meta": {
+        "sha": "e1f77f7",
+        "branch": "main"
+      },
+      "id": 146
+    },
+    {
+      "ts": "2026-12-01T10:15:22",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Record tested model-completion environment",
+      "issue": null,
+      "meta": {
+        "sha": "1f910af",
+        "branch": "main"
+      },
+      "id": 145
+    },
+    {
+      "ts": "2026-12-01T09:58:13",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Complete RF evidence exports and explanation provenance with verified full-data rerun",
+      "issue": null,
+      "meta": {
+        "sha": "ab7c1ae",
+        "branch": "main"
+      },
+      "id": 144
+    },
+    {
+      "ts": "2026-11-30T17:24:30",
+      "actor": "msgonza4",
+      "type": "issue_closed",
+      "text": "closed issue #15 Compare our Random Forest results with XMID-MQTT",
+      "issue": 15,
+      "meta": null,
+      "id": 143
+    },
+    {
+      "ts": "2026-11-30T17:24:18",
+      "actor": "msgonza4",
+      "type": "issue_closed",
+      "text": "closed issue #33 Compare Random Forest results with Table 2's 99.99%",
+      "issue": 33,
+      "meta": null,
+      "id": 142
+    },
+    {
+      "ts": "2026-11-30T17:23:44",
+      "actor": "YassinKhodir",
+      "type": "issue_closed",
+      "text": "closed issue #7 Implement and evaluate the Random Forest IDS classifier",
+      "issue": 7,
+      "meta": null,
+      "id": 141
+    },
+    {
+      "ts": "2026-11-30T17:23:41",
+      "actor": "n4stam0on",
+      "type": "issue_closed",
+      "text": "closed issue #1 Sprint 1: Verify the chosen dataset and create a loading test",
+      "issue": 1,
+      "meta": null,
+      "id": 140
+    },
+    {
+      "ts": "2026-11-22T19:29:47",
+      "actor": "msgonza4",
+      "type": "issue_closed",
+      "text": "closed issue #34 Analyze performance and explainability results",
+      "issue": 34,
+      "meta": null,
+      "id": 139
+    },
+    {
+      "ts": "2026-11-17T16:15:38",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Prepare Kien dataset presentation script and rehearsal guide",
+      "issue": null,
+      "meta": {
+        "sha": "3583e7d",
+        "branch": "main"
+      },
+      "id": 138
+    },
+    {
+      "ts": "2026-11-17T16:03:17",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Record Kien completion evidence and remaining review obligations",
+      "issue": null,
+      "meta": {
+        "sha": "483649d",
+        "branch": "main"
+      },
+      "id": 137
+    },
+    {
+      "ts": "2026-11-17T15:59:45",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_closed",
+      "text": "closed issue #21 Verify and load the MQT-IoT-IDS2020 Bi-flow files",
+      "issue": 21,
+      "meta": null,
+      "id": 136
+    },
+    {
+      "ts": "2026-11-17T15:57:09",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Update readiness with completed evaluation corrections and reference",
+      "issue": null,
+      "meta": {
+        "sha": "04fed74",
+        "branch": "main"
+      },
+      "id": 135
+    },
+    {
+      "ts": "2026-11-17T15:55:24",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Fix evaluation class mapping and add retrospective reference evidence",
+      "issue": null,
+      "meta": {
+        "sha": "5f480fd",
+        "branch": "main"
+      },
+      "id": 134
+    },
+    {
+      "ts": "2026-11-17T15:35:19",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Record verified Project board progress and sizing gap",
+      "issue": null,
+      "meta": {
+        "sha": "6f1f40f",
+        "branch": "main"
+      },
+      "id": 133
+    },
+    {
+      "ts": "2026-11-17T15:29:06",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Audit capstone readiness against current course requirements",
+      "issue": null,
+      "meta": {
+        "sha": "68ee005",
+        "branch": "main"
+      },
+      "id": 132
+    },
+    {
+      "ts": "2026-11-17T15:22:01",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Add browser-based independent verification route for PR 46",
+      "issue": null,
+      "meta": {
+        "sha": "e37f9f2",
+        "branch": "main"
+      },
+      "id": 131
+    },
+    {
+      "ts": "2026-11-17T12:50:52",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add presentation outline, speaker notes, demo and rehearsal plan",
+      "issue": null,
+      "meta": {
+        "sha": "c9f3fff",
+        "branch": "main"
+      },
+      "id": 130
+    },
+    {
+      "ts": "2026-11-17T12:29:59",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Replace planned docs index with evidence links and final audit checklist",
+      "issue": null,
+      "meta": {
+        "sha": "00cddd5",
+        "branch": "main"
+      },
+      "id": 129
+    },
+    {
+      "ts": "2026-11-17T12:26:24",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Update all four contribution records and final audit gaps",
+      "issue": null,
+      "meta": {
+        "sha": "de483d8",
+        "branch": "main"
+      },
+      "id": 128
+    },
+    {
+      "ts": "2026-11-17T12:21:39",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Fix test command formatting and document verification blocker",
+      "issue": null,
+      "meta": {
+        "sha": "ca1f885",
+        "branch": "main"
+      },
+      "id": 127
+    },
+    {
+      "ts": "2026-11-16T22:37:58",
+      "actor": "msgonza4",
+      "type": "issue_closed",
+      "text": "closed issue #26 Generate and verify baseline Random Forest evaluation metrics",
+      "issue": 26,
+      "meta": null,
+      "id": 126
+    },
+    {
+      "ts": "2026-11-16T22:28:02",
+      "actor": "msgonza4",
+      "type": "commit",
+      "text": "Refactor baseline evaluation documentation format",
+      "issue": null,
+      "meta": {
+        "sha": "6c884a0",
+        "branch": "main"
+      },
+      "id": 125
+    },
+    {
+      "ts": "2026-11-16T22:26:01",
+      "actor": "msgonza4",
+      "type": "commit",
+      "text": "Refactor baseline evaluation document structure",
+      "issue": null,
+      "meta": {
+        "sha": "910d337",
+        "branch": "main"
+      },
+      "id": 124
+    },
+    {
+      "ts": "2026-11-16T22:17:31",
+      "actor": "msgonza4",
+      "type": "commit",
+      "text": "Revise Random Forest baseline evaluation details",
+      "issue": null,
+      "meta": {
+        "sha": "b02357e",
+        "branch": "main"
+      },
+      "id": 123
+    },
+    {
+      "ts": "2026-11-16T22:14:05",
+      "actor": "msgonza4",
+      "type": "commit",
+      "text": "Add baseline evaluation for Random Forest classifier",
+      "issue": null,
+      "meta": {
+        "sha": "94b6dd3",
+        "branch": "main"
+      },
+      "id": 122
+    },
+    {
+      "ts": "2026-11-16T21:58:51",
+      "actor": "msgonza4",
+      "type": "issue_closed",
+      "text": "closed issue #25 Define the Random Forest evaluation plan",
+      "issue": 25,
+      "meta": null,
+      "id": 121
+    },
+    {
+      "ts": "2026-11-16T21:56:09",
+      "actor": "msgonza4",
+      "type": "commit",
+      "text": "Add Random Forest Evaluation Plan document",
+      "issue": null,
+      "meta": {
+        "sha": "b12e121",
+        "branch": "main"
+      },
+      "id": 120
+    },
+    {
+      "ts": "2026-11-16T21:48:52",
+      "actor": "msgonza4",
+      "type": "issue_closed",
+      "text": "closed issue #24 Analyze Bi-flow class balance and data quality",
+      "issue": 24,
+      "meta": null,
+      "id": 119
+    },
+    {
+      "ts": "2026-11-13T13:17:53",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Use the repository's unittest command",
+      "issue": null,
+      "meta": {
+        "sha": "ab81425",
+        "branch": "main"
+      },
+      "id": 118
+    },
+    {
+      "ts": "2026-11-13T13:12:11",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Correct and update team contribution records",
+      "issue": null,
+      "meta": {
+        "sha": "97acbbd",
+        "branch": "main"
+      },
+      "id": 117
+    },
+    {
+      "ts": "2026-11-13T12:59:09",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Update README with verified scope and documentation",
+      "issue": null,
+      "meta": {
+        "sha": "b20cb5c",
+        "branch": "main"
+      },
+      "id": 116
+    },
+    {
+      "ts": "2026-11-13T12:58:34",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Map the paper methodology to the repository",
+      "issue": null,
+      "meta": {
+        "sha": "11ddf26",
+        "branch": "main"
+      },
+      "id": 115
+    },
+    {
+      "ts": "2026-11-13T12:57:52",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Document preprocessing decisions and deviations",
+      "issue": null,
+      "meta": {
+        "sha": "8f53a9c",
+        "branch": "main"
+      },
+      "id": 114
+    },
+    {
+      "ts": "2026-11-13T12:56:44",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add clean environment setup guide",
+      "issue": null,
+      "meta": {
+        "sha": "303c808",
+        "branch": "main"
+      },
+      "id": 113
+    },
+    {
+      "ts": "2026-11-13T12:53:23",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add verified dataset access documentation",
+      "issue": null,
+      "meta": {
+        "sha": "0dd4f33",
+        "branch": "main"
+      },
+      "id": 112
+    },
+    {
+      "ts": "2026-11-13T11:10:30",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Document independent-traffic generalization limitations",
+      "issue": null,
+      "meta": {
+        "sha": "371aff1",
+        "branch": "main"
+      },
+      "id": 111
+    },
+    {
+      "ts": "2026-11-13T11:06:21",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Document Random Forest port-feature sensitivity analysis",
+      "issue": null,
+      "meta": {
+        "sha": "a6e54b3",
+        "branch": "main"
+      },
+      "id": 110
+    },
+    {
+      "ts": "2026-11-13T11:00:45",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Prevent test-set leakage in constant feature selection",
+      "issue": null,
+      "meta": {
+        "sha": "434591e",
+        "branch": "main"
+      },
+      "id": 109
+    },
+    {
+      "ts": "2026-11-13T00:26:41",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Merge origin/main into Random Forest feature branch",
+      "issue": null,
+      "meta": {
+        "sha": "eacfe3b",
+        "branch": "main"
+      },
+      "id": 108
+    },
+    {
+      "ts": "2026-11-13T00:23:09",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Ignore local reproducibility backups",
+      "issue": null,
+      "meta": {
+        "sha": "61eec9b",
+        "branch": "main"
+      },
+      "id": 107
+    },
+    {
+      "ts": "2026-11-13T00:22:00",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Verify Random Forest retraining reproducibility",
+      "issue": null,
+      "meta": {
+        "sha": "6df611e",
+        "branch": "main"
+      },
+      "id": 106
+    },
+    {
+      "ts": "2026-11-13T00:18:02",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Ignore temporary reproducibility test environment",
+      "issue": null,
+      "meta": {
+        "sha": "5dd4691",
+        "branch": "main"
+      },
+      "id": 105
+    },
+    {
+      "ts": "2026-11-13T00:17:22",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Document successful clean environment reproducibility test",
+      "issue": null,
+      "meta": {
+        "sha": "492faed",
+        "branch": "main"
+      },
+      "id": 104
+    },
+    {
+      "ts": "2026-11-13T00:07:33",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Normalize dependency lock file to UTF-8",
+      "issue": null,
+      "meta": {
+        "sha": "9f346d2",
+        "branch": "main"
+      },
+      "id": 103
+    },
+    {
+      "ts": "2026-11-13T00:06:30",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Record tested Python environment for reproducibility",
+      "issue": null,
+      "meta": {
+        "sha": "0daadfb",
+        "branch": "main"
+      },
+      "id": 102
+    },
+    {
+      "ts": "2026-11-13T00:04:23",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Add LIME explanations for Random Forest intrusion detection",
+      "issue": null,
+      "meta": {
+        "sha": "19d9b09",
+        "branch": "main"
+      },
+      "id": 101
+    },
+    {
+      "ts": "2026-11-05T15:40:00",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Document successful fresh constrained-environment comparison",
+      "issue": null,
+      "meta": {
+        "sha": "76fe0b1",
+        "branch": "main"
+      },
+      "id": 100
+    },
+    {
+      "ts": "2026-11-05T15:39:26",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Confirm exact baseline hashes in constrained fresh environment",
+      "issue": null,
+      "meta": {
+        "sha": "5db3ecb",
+        "branch": "main"
+      },
+      "id": 99
+    },
+    {
+      "ts": "2026-11-05T15:36:57",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Record dataset and model handoff evidence with environment constraints",
+      "issue": null,
+      "meta": {
+        "sha": "026c8b8",
+        "branch": "main"
+      },
+      "id": 98
+    },
+    {
+      "ts": "2026-11-05T15:32:01",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Fit constant-feature selection on training partition only",
+      "issue": null,
+      "meta": {
+        "sha": "7eae17c",
+        "branch": "main"
+      },
+      "id": 97
+    },
+    {
+      "ts": "2026-11-05T15:29:40",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Add repeatable dataset verification and demo instructions",
+      "issue": null,
+      "meta": {
+        "sha": "c7019d6",
+        "branch": "main"
+      },
+      "id": 96
+    },
+    {
+      "ts": "2026-10-29T16:46:07",
+      "actor": "msgonza4",
+      "type": "commit",
+      "text": "Analyze Bi-flow class balance and data quality  #24",
+      "issue": 24,
+      "meta": {
+        "sha": "e6d3979",
+        "branch": "main"
+      },
+      "id": 95
+    },
+    {
+      "ts": "2026-10-21T15:07:36",
+      "actor": "msgonza4",
+      "type": "commit",
+      "text": "Delete analysis.md",
+      "issue": null,
+      "meta": {
+        "sha": "3000c38",
+        "branch": "main"
+      },
+      "id": 94
+    },
+    {
+      "ts": "2026-10-21T14:48:50",
+      "actor": "msgonza4",
+      "type": "commit",
+      "text": "Create analysis.md for class balance and data quality",
+      "issue": null,
+      "meta": {
+        "sha": "3899fe5",
+        "branch": "main"
+      },
+      "id": 93
+    },
+    {
+      "ts": "2026-10-15T17:04:49",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Document SHAP analysis and update feature importance chart",
+      "issue": null,
+      "meta": {
+        "sha": "9e7e515",
+        "branch": "main"
+      },
+      "id": 92
+    },
+    {
+      "ts": "2026-10-15T16:59:42",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Add SHAP feature importance analysis for Random Forest",
+      "issue": null,
+      "meta": {
+        "sha": "2dc3f61",
+        "branch": "main"
+      },
+      "id": 91
+    },
+    {
+      "ts": "2026-10-15T16:46:51",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Update Python dependencies for Random Forest, SHAP, and LIME",
+      "issue": null,
+      "meta": {
+        "sha": "373725c",
+        "branch": "main"
+      },
+      "id": 90
+    },
+    {
+      "ts": "2026-10-15T16:24:55",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Update Random Forest results with new preprocessing",
+      "issue": null,
+      "meta": {
+        "sha": "c3efd26",
+        "branch": "main"
+      },
+      "id": 89
+    },
+    {
+      "ts": "2026-10-15T13:57:43",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Merge remote-tracking branch 'origin/main' into yassin/random-forest-model",
+      "issue": null,
+      "meta": {
+        "sha": "c07e994",
+        "branch": "main"
+      },
+      "id": 88
+    },
+    {
+      "ts": "2026-10-13T18:05:39",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "mr_merged",
+      "text": "merged #16 \"Prepare and split MQTT-IoT-IDS2020 Bi-flow data\"",
+      "issue": null,
+      "meta": null,
+      "id": 87
+    },
+    {
+      "ts": "2026-10-13T18:05:39",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #16 from n4stam0on/mvpmvp/dataset-preprocessing",
+      "issue": null,
+      "meta": {
+        "sha": "b33e078",
+        "branch": "main"
+      },
+      "id": 86
+    },
+    {
+      "ts": "2026-10-13T18:05:27",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "mr_merged",
+      "text": "merged #5 \"Add dataset validation workflow for Sprint 1\"",
+      "issue": null,
+      "meta": null,
+      "id": 85
+    },
+    {
+      "ts": "2026-10-13T18:05:27",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Merge pull request #5 from n4stam0on/mvpmvp/sprint-1-dataset-validation",
+      "issue": null,
+      "meta": {
+        "sha": "ed87114",
+        "branch": "main"
+      },
+      "id": 84
+    },
+    {
+      "ts": "2026-10-13T16:36:29",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Synchronize contribution records across review branches",
+      "issue": null,
+      "meta": {
+        "sha": "9e71285",
+        "branch": "main"
+      },
+      "id": 83
+    },
+    {
+      "ts": "2026-10-13T16:36:24",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Synchronize contribution records across review branches",
+      "issue": null,
+      "meta": {
+        "sha": "2baaaf6",
+        "branch": "main"
+      },
+      "id": 82
+    },
+    {
+      "ts": "2026-10-13T16:35:46",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Log validation review corrections",
+      "issue": null,
+      "meta": {
+        "sha": "bd3d43e",
+        "branch": "main"
+      },
+      "id": 81
+    },
+    {
+      "ts": "2026-10-13T16:35:18",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Resolve validation branch conflicts and confirm Table 2 target",
+      "issue": null,
+      "meta": {
+        "sha": "dd424d5",
+        "branch": "main"
+      },
+      "id": 80
+    },
+    {
+      "ts": "2026-10-13T16:34:28",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Address preprocessing review with validated 80/20 split",
+      "issue": null,
+      "meta": {
+        "sha": "3f7f29f",
+        "branch": "main"
+      },
+      "id": 79
+    },
+    {
+      "ts": "2026-10-13T16:32:25",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Merge remote-tracking branch 'origin/main' into mvpmvp/dataset-preprocessing",
+      "issue": null,
+      "meta": {
+        "sha": "debe2da",
+        "branch": "main"
+      },
+      "id": 78
+    },
+    {
+      "ts": "2026-10-13T15:52:16",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Update dataset documentation for MQTT-IoT-IDS2020 Bi-flow",
+      "issue": null,
+      "meta": {
+        "sha": "12cc010",
+        "branch": "main"
+      },
+      "id": 77
+    },
+    {
+      "ts": "2026-10-13T15:50:25",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Update README.md ",
+      "issue": null,
+      "meta": {
+        "sha": "92b3bd8",
+        "branch": "main"
+      },
+      "id": 76
+    },
+    {
+      "ts": "2026-10-13T15:46:15",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #44 Prepare the model portion of the final demonstration",
+      "issue": 44,
+      "meta": null,
+      "id": 75
+    },
+    {
+      "ts": "2026-10-13T15:45:35",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #43 Document the final model and explainability",
+      "issue": 43,
+      "meta": null,
+      "id": 74
+    },
+    {
+      "ts": "2026-10-13T15:44:46",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #42 Prepare the results portion of the final presentation",
+      "issue": 42,
+      "meta": null,
+      "id": 73
+    },
+    {
+      "ts": "2026-10-13T15:44:01",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #41 Document final metrics, figures, and paper comparison",
+      "issue": 41,
+      "meta": null,
+      "id": 72
+    },
+    {
+      "ts": "2026-10-13T15:43:26",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #40 Prepare the dataset portion of the final demonstration",
+      "issue": 40,
+      "meta": null,
+      "id": 71
+    },
+    {
+      "ts": "2026-10-13T15:42:41",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #39 Review and approve the dataset and preprocessing documentation",
+      "issue": 39,
+      "meta": null,
+      "id": 70
+    },
+    {
+      "ts": "2026-10-13T15:41:59",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #38 Complete the final team contribution audit",
+      "issue": 38,
+      "meta": null,
+      "id": 69
+    },
+    {
+      "ts": "2026-10-13T15:41:20",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #37 Complete the final Wiki and repository documentation",
+      "issue": 37,
+      "meta": null,
+      "id": 68
+    },
+    {
+      "ts": "2026-10-13T15:40:35",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #36 Generate LIME explanations for Random Forest predictions",
+      "issue": 36,
+      "meta": null,
+      "id": 67
+    },
+    {
+      "ts": "2026-10-13T15:40:00",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #35 Generate SHAP explanations for the Random Forest classifier",
+      "issue": 35,
+      "meta": null,
+      "id": 66
+    },
+    {
+      "ts": "2026-10-13T15:39:09",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #34 Analyze performance and explainability results",
+      "issue": 34,
+      "meta": null,
+      "id": 65
+    },
+    {
+      "ts": "2026-10-13T15:38:31",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #33 Compare Random Forest results with Table 2's 99.99%",
+      "issue": 33,
+      "meta": null,
+      "id": 64
+    },
+    {
+      "ts": "2026-10-13T15:37:48",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #32 Test reproduction of the complete data-preparation pipeline",
+      "issue": 32,
+      "meta": null,
+      "id": 63
+    },
+    {
+      "ts": "2026-10-13T15:37:00",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #31 Verify the final processed dataset used for reproduction",
+      "issue": 31,
+      "meta": null,
+      "id": 62
+    },
+    {
+      "ts": "2026-10-13T15:36:11",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #30 Coordinate and document the progress presentation",
+      "issue": 30,
+      "meta": null,
+      "id": 61
+    },
+    {
+      "ts": "2026-10-13T15:35:24",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #29 Map the XMID-MQTT methodology to the team implementation",
+      "issue": 29,
+      "meta": null,
+      "id": 60
+    },
+    {
+      "ts": "2026-10-13T15:32:10",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #28 Configure and document the Random Forest Classifier",
+      "issue": 28,
+      "meta": null,
+      "id": 59
+    },
+    {
+      "ts": "2026-10-13T15:31:05",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #27 Finalize and test the project's Python dependencies",
+      "issue": 27,
+      "meta": null,
+      "id": 58
+    },
+    {
+      "ts": "2026-10-13T15:30:17",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #26 Generate and verify baseline Random Forest evaluation metrics",
+      "issue": 26,
+      "meta": null,
+      "id": 57
+    },
+    {
+      "ts": "2026-10-13T15:29:06",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #25 Define the Random Forest evaluation plan",
+      "issue": 25,
+      "meta": null,
+      "id": 56
+    },
+    {
+      "ts": "2026-10-13T15:28:18",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #24 Analyze Bi-flow class balance and data quality",
+      "issue": 24,
+      "meta": null,
+      "id": 55
+    },
+    {
+      "ts": "2026-10-13T15:27:24",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #23 Create and validate the reproducible 80/20 train-test split",
+      "issue": 23,
+      "meta": null,
+      "id": 54
+    },
+    {
+      "ts": "2026-10-13T15:26:39",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #22 Clean and encode the MQTT-IoT-IDS2020 Bi-flow dataset",
+      "issue": 22,
+      "meta": null,
+      "id": 53
+    },
+    {
+      "ts": "2026-10-13T15:25:34",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #21 Verify and load the MQT-IoT-IDS2020 Bi-flow files",
+      "issue": 21,
+      "meta": null,
+      "id": 52
+    },
+    {
+      "ts": "2026-10-13T15:24:09",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #20 Document preprocessing requirements and team implementation decisions",
+      "issue": 20,
+      "meta": null,
+      "id": 51
+    },
+    {
+      "ts": "2026-10-13T15:23:05",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #19 Create the Python Environment setup guide",
+      "issue": 19,
+      "meta": null,
+      "id": 50
+    },
+    {
+      "ts": "2026-10-13T15:21:48",
+      "actor": "n4stam0on",
+      "type": "issue_created",
+      "text": "opened issue #18 Document the MQTT-IoT-IDS2020 Bi-flow dataset source and file integrity",
+      "issue": 18,
+      "meta": null,
+      "id": 49
+    },
+    {
+      "ts": "2026-10-08T11:37:50",
+      "actor": "YassinKhodir",
+      "type": "commit",
+      "text": "Implement Random Forest classifier and save evaluation metrics",
+      "issue": null,
+      "meta": {
+        "sha": "536b117",
+        "branch": "main"
+      },
+      "id": 48
+    },
+    {
+      "ts": "2026-10-01T11:09:34",
+      "actor": "YassinKhodir",
+      "type": "issue_created",
+      "text": "opened issue #17 Train and save the Random Forest classifier using Bi-flow data",
+      "issue": 17,
+      "meta": null,
+      "id": 47
+    },
+    {
+      "ts": "2026-09-08T17:11:38",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Keep preprocessing change focused",
+      "issue": null,
+      "meta": {
+        "sha": "9e7e1d2",
+        "branch": "main"
+      },
+      "id": 46
+    },
+    {
+      "ts": "2026-09-08T17:05:16",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Log dataset preprocessing contribution",
+      "issue": null,
+      "meta": {
+        "sha": "f7ed0c0",
+        "branch": "main"
+      },
+      "id": 45
+    },
+    {
+      "ts": "2026-09-08T17:04:06",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Add leakage-safe Bi-flow preprocessing pipeline",
+      "issue": null,
+      "meta": {
+        "sha": "a9a58b9",
+        "branch": "main"
+      },
+      "id": 44
+    },
+    {
+      "ts": "2026-09-08T11:40:50",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Log project README documentation update",
+      "issue": null,
+      "meta": {
+        "sha": "4188eec",
+        "branch": "main"
+      },
+      "id": 43
+    },
+    {
+      "ts": "2026-09-08T11:39:37",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Update README with finalized project status",
+      "issue": null,
+      "meta": {
+        "sha": "670c056",
+        "branch": "main"
+      },
+      "id": 42
+    },
+    {
+      "ts": "2026-09-08T11:08:48",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Log closure of redundant reproducibility issue",
+      "issue": null,
+      "meta": {
+        "sha": "f448de6",
+        "branch": "main"
+      },
+      "id": 41
+    },
+    {
+      "ts": "2026-09-08T11:08:08",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_closed",
+      "text": "closed issue #11 Perform a clean-checkout reproducibility test",
+      "issue": 11,
+      "meta": null,
+      "id": 40
+    },
+    {
+      "ts": "2026-09-08T10:58:39",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Log Kien Nguyen Sprint 1 contributions",
+      "issue": null,
+      "meta": {
+        "sha": "6199cad",
+        "branch": "main"
+      },
+      "id": 39
+    },
+    {
+      "ts": "2026-09-08T10:58:25",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Log completion of capstone proposal issue",
+      "issue": null,
+      "meta": {
+        "sha": "3ff1d8c",
+        "branch": "main"
+      },
+      "id": 38
+    },
+    {
+      "ts": "2026-09-08T10:57:27",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_closed",
+      "text": "closed issue #4 Sprint 1: Complete and review the capstone proposal",
+      "issue": 4,
+      "meta": null,
+      "id": 37
+    },
+    {
+      "ts": "2026-09-08T10:55:09",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Log completion of paper and claim selection",
+      "issue": null,
+      "meta": {
+        "sha": "4ae8b2c",
+        "branch": "main"
+      },
+      "id": 36
+    },
+    {
+      "ts": "2026-09-08T10:53:54",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Record Bi-flow dataset loading evidence",
+      "issue": null,
+      "meta": {
+        "sha": "f9b32f7",
+        "branch": "main"
+      },
+      "id": 35
+    },
+    {
+      "ts": "2026-09-08T10:48:29",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_closed",
+      "text": "closed issue #3 Sprint 1: Select a recent paper and exact numerical claim",
+      "issue": 3,
+      "meta": null,
+      "id": 34
+    },
+    {
+      "ts": "2026-09-08T10:43:30",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Log resolution of dataset mismatch issue",
+      "issue": null,
+      "meta": {
+        "sha": "69fd201",
+        "branch": "main"
+      },
+      "id": 33
+    },
+    {
+      "ts": "2026-09-08T10:43:03",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Document official Bi-flow archive details",
+      "issue": null,
+      "meta": {
+        "sha": "d6737c0",
+        "branch": "main"
+      },
+      "id": 32
+    },
+    {
+      "ts": "2026-09-08T10:39:33",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Align dataset documentation with team decision",
+      "issue": null,
+      "meta": {
+        "sha": "2680f82",
+        "branch": "main"
+      },
+      "id": 31
+    },
+    {
+      "ts": "2026-09-08T10:21:14",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Added Time Segment to CONTRIBUTIONS.md",
+      "issue": null,
+      "meta": {
+        "sha": "67a261f",
+        "branch": "main"
+      },
+      "id": 30
+    },
+    {
+      "ts": "2026-09-08T10:18:13",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Create CONTRIBUTIONS.md",
+      "issue": null,
+      "meta": {
+        "sha": "c01bab5",
+        "branch": "main"
+      },
+      "id": 29
+    },
+    {
+      "ts": "2026-09-08T10:13:01",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Updated Dataset Listed to correct one we'll be using for the project",
+      "issue": null,
+      "meta": {
+        "sha": "5fd4d14",
+        "branch": "main"
+      },
+      "id": 28
+    },
+    {
+      "ts": "2026-09-08T10:00:53",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_closed",
+      "text": "closed issue #2 Sprint 1 blocker: Resolve the dataset mismatch",
+      "issue": 2,
+      "meta": null,
+      "id": 27
+    },
+    {
+      "ts": "2026-09-03T18:22:55",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #15 Compare our Random Forest results with XMID-MQTT",
+      "issue": 15,
+      "meta": null,
+      "id": 26
+    },
+    {
+      "ts": "2026-09-03T18:22:53",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #14 Preprocess and split the MQTT-IoT-IDS2020 dataset",
+      "issue": 14,
+      "meta": null,
+      "id": 25
+    },
+    {
+      "ts": "2026-09-03T18:21:21",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #13 Track individual team member contributions",
+      "issue": 13,
+      "meta": null,
+      "id": 24
+    },
+    {
+      "ts": "2026-09-03T18:21:21",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #12 Prepare the final presentation and demonstration",
+      "issue": 12,
+      "meta": null,
+      "id": 23
+    },
+    {
+      "ts": "2026-09-03T18:21:20",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #11 Perform a clean-checkout reproducibility test",
+      "issue": 11,
+      "meta": null,
+      "id": 22
+    },
+    {
+      "ts": "2026-09-03T18:21:19",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #10 Document the project and results in the Wiki",
+      "issue": 10,
+      "meta": null,
+      "id": 21
+    },
+    {
+      "ts": "2026-09-03T18:21:19",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #9 Prepare the progress presentation and demonstration",
+      "issue": 9,
+      "meta": null,
+      "id": 20
+    },
+    {
+      "ts": "2026-09-03T18:21:17",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #8 Reproduce the XMID-MQTT experiment setup",
+      "issue": 8,
+      "meta": null,
+      "id": 19
+    },
+    {
+      "ts": "2026-09-03T18:21:17",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #7 Implement and evaluate the Random Forest IDS classifier",
+      "issue": 7,
+      "meta": null,
+      "id": 18
+    },
+    {
+      "ts": "2026-09-03T18:21:15",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #6 Set up and document the Python environment",
+      "issue": 6,
+      "meta": null,
+      "id": 17
+    },
+    {
+      "ts": "2026-09-03T17:56:11",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #4 Sprint 1: Complete and review the capstone proposal",
+      "issue": 4,
+      "meta": null,
+      "id": 16
+    },
+    {
+      "ts": "2026-09-03T17:56:09",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #3 Sprint 1: Select a recent paper and exact numerical claim",
+      "issue": 3,
+      "meta": null,
+      "id": 15
+    },
+    {
+      "ts": "2026-09-03T17:56:07",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #2 Sprint 1 blocker: Resolve the dataset mismatch",
+      "issue": 2,
+      "meta": null,
+      "id": 14
+    },
+    {
+      "ts": "2026-09-03T17:55:42",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "issue_created",
+      "text": "opened issue #1 Sprint 1: Verify the chosen dataset and create a loading test",
+      "issue": 1,
+      "meta": null,
+      "id": 13
+    },
+    {
+      "ts": "2026-09-03T17:55:07",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Add capstone pull request checklist",
+      "issue": null,
+      "meta": {
+        "sha": "9e7e2fe",
+        "branch": "main"
+      },
+      "id": 12
+    },
+    {
+      "ts": "2026-09-03T17:54:55",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Document dataset verification procedure",
+      "issue": null,
+      "meta": {
+        "sha": "31034fb",
+        "branch": "main"
+      },
+      "id": 11
+    },
+    {
+      "ts": "2026-09-03T17:54:11",
+      "actor": "mvpmvpmvpmvpmvp",
+      "type": "commit",
+      "text": "Add dataset inspection smoke test",
+      "issue": null,
+      "meta": {
+        "sha": "c3114b7",
+        "branch": "main"
+      },
+      "id": 10
+    },
+    {
+      "ts": "2026-09-01T14:30:51",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add documentation folder",
+      "issue": null,
+      "meta": {
+        "sha": "398f1cd",
+        "branch": "main"
+      },
+      "id": 9
+    },
+    {
+      "ts": "2026-09-01T14:29:13",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add results folder",
+      "issue": null,
+      "meta": {
+        "sha": "19c97c8",
+        "branch": "main"
+      },
+      "id": 8
+    },
+    {
+      "ts": "2026-09-01T14:27:33",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add Source Code Folder",
+      "issue": null,
+      "meta": {
+        "sha": "fe1667f",
+        "branch": "main"
+      },
+      "id": 7
+    },
+    {
+      "ts": "2026-09-01T14:20:10",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add notebooks folder documentation",
+      "issue": null,
+      "meta": {
+        "sha": "9d0b11f",
+        "branch": "main"
+      },
+      "id": 6
+    },
+    {
+      "ts": "2026-09-01T14:16:52",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add Dataset documentation",
+      "issue": null,
+      "meta": {
+        "sha": "39246f1",
+        "branch": "main"
+      },
+      "id": 5
+    },
+    {
+      "ts": "2026-09-01T14:13:30",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add Python gitignore",
+      "issue": null,
+      "meta": {
+        "sha": "a43dfea",
+        "branch": "main"
+      },
+      "id": 4
+    },
+    {
+      "ts": "2026-09-01T14:11:30",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Add Python Requirements",
+      "issue": null,
+      "meta": {
+        "sha": "3641132",
+        "branch": "main"
+      },
+      "id": 3
+    },
+    {
+      "ts": "2026-09-01T14:10:05",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Update README.md",
+      "issue": null,
+      "meta": {
+        "sha": "04a5f11",
+        "branch": "main"
+      },
+      "id": 2
+    },
+    {
+      "ts": "2026-08-25T15:59:56",
+      "actor": "n4stam0on",
+      "type": "commit",
+      "text": "Initial commit",
+      "issue": null,
+      "meta": {
+        "sha": "426e78a",
+        "branch": "main"
+      },
+      "id": 1
+    }
+  ],
+  "nextEventId": 181,
+  "notice": "No token: GitHub allows 60 requests an hour, so Recent activity only refreshes when you ask"
+}
