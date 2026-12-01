@@ -5,21 +5,22 @@ import joblib
 import numpy as np
 import pandas as pd
 from lime.lime_tabular import LimeTabularExplainer
+from explanation_provenance import verify_training_run
 
 data_path = Path("data/processed/mqtt_iot_ids2020_biflow_split.npz")
-features_path = Path("data/processed/X_train.csv.gz")
 model_path = Path("results/random_forest/random_forest_model.joblib")
 output_dir = Path("results/lime")
-output_dir.mkdir(parents=True, exist_ok=True)
+provenance = verify_training_run(model_path, data_path)
 
 # Load the trained model and processed data
 model = joblib.load(model_path)
-with np.load(data_path) as data:
+with np.load(data_path, allow_pickle=False) as data:
     X_train = data["X_train"]
     X_test = data["X_test"]
     y_test = data["y_test"]
+    feature_names = data["feature_names"].tolist()
+    bundle_classes = data["class_names"].tolist()
 
-feature_names = pd.read_csv(features_path, nrows=0).columns.tolist()
 
 if len(feature_names) != X_train.shape[1]:
     raise ValueError("Feature names do not match training columns.")
@@ -35,6 +36,9 @@ class_names = [
 
 if not np.array_equal(model.classes_, np.arange(5)):
     raise ValueError("Unexpected class order. Check preprocessing metadata.")
+if bundle_classes != class_names:
+    raise ValueError("Unexpected dataset class order")
+output_dir.mkdir(parents=True, exist_ok=True)
 
 print("Creating LIME explainer...")
 
@@ -100,6 +104,7 @@ pd.DataFrame(summary).to_csv(
 
 with open(output_dir / "run_config.json", "w") as file:
     json.dump({
+        **provenance,
         "random_state": 42,
         "num_samples": 1000,
         "num_features": 10,
