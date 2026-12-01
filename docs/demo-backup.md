@@ -3,6 +3,15 @@
 Supports #44 and #12. This records actual software execution, not a human
 rehearsal or successful live presentation. Confirm speaking roles/timing in #30.
 
+## Current committed backup
+
+Use [the clean Windows recording](../results/kien-dec1-verification/README.md)
+for the final clean-source backup. It records source `6bdf5cb`, Python 3.12.10,
+a clean worktree and eight commands in 97.969 seconds excluding installation.
+Open its `playback.html` locally; `transcript.txt` and `manifest.json` provide
+searchable output and provenance. The earlier `results/demo-backup/` run is
+historical and retains its disclosed dirty-tree state. Neither is human rehearsal.
+
 ## Run on the presentation machine
 
 Activate the tested Python 3.12 environment and obtain the five verified Bi-flow

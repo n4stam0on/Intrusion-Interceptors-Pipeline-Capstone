@@ -19,7 +19,7 @@ Start with the [consolidated reproduction report](final-reproduction-report.md) 
 | [Environment setup](environment-setup.md) | Python environments, installation, tests, real-data verification, troubleshooting | Documented; successful independent clean-checkout run pending |
 | [Preprocessing](preprocessing.md) | Data preparation and split implementation | PR #46 merged and preserved in #45/#49 |
 | [Preprocessing decisions](preprocessing-decisions.md) | Paper requirements versus team choices | Documented; final team sign-off pending |
-| [Methodology map](methodology-map.md) | Paper-to-code and paper-to-result mapping | Current branches mapped; final integrated audit pending |
+| [Methodology map](methodology-map.md) | Paper-to-code and paper-to-result mapping | Merged methods/source records available; final team acceptance pending |
 | [Contribution log](../CONTRIBUTIONS.md) | Evidence for all four members, authorship and review separated | Interim audit; team confirmations pending |
 
 ## Documentation audit — December 1, 2026
@@ -48,7 +48,7 @@ The baseline uses 95,120 training records, 23,781 test records, 27 features, str
 ### Blocking and remaining checks
 
 - [ ] Successful independent unit-test run and real-data verifier report; compare logical hashes with the recorded baseline. Mia’s App Control-blocked attempt is evidence of review effort only.
-- [x] Record the tested Python 3.12.14 completion environment and pin dependencies in PR #49. Final integrated clean-checkout instructions still need checking. Do not bypass security policies.
+- [x] Record the tested Python 3.12.14 completion environment and pin dependencies in PR #49. The later clean Windows record and filename fix are merged through #54. Do not bypass security policies.
 - [x] Integrate #46 and #49/#45 while preserving the exact verified preprocessing. Ten tests and the full-data verifier pass on main. The committed full-pipeline AI recording is available in results/demo-backup/ with its source/dirty-tree provenance; final human demonstration remains separate.
 - [x] Reconcile #48 metrics/class counts and missing-matrix note against the saved model outputs.
 - [x] Save a labeled confusion-matrix CSV/PNG from actual predictions in PR #49. PR #48's earlier missing-artifact note is historical and should be reconciled during integration.
@@ -62,6 +62,7 @@ The baseline uses 95,120 training records, 23,781 test records, 27 features, str
 
 ## Completion rules
 
-A checked documentation task means the written material exists; it does not mean the code was independently executed, merged, or approved. #18/#20/#29 and #17/#27/#35/#36 are closed for their completed technical/documentation deliverables. Keep #19/#6 open for the reported teammate's successful evidence and #37/#38 open for final documentation/contribution sign-off.
+A checked documentation task means the written material exists; it does not mean the code was independently executed, merged, or approved. #18/#20/#29 and #17/#27/#28/#35/#36/#41 are closed for their completed technical/documentation deliverables. Keep #19/#6 open for the reported teammate's successful evidence and #37/#38 open for final documentation/contribution sign-off.
 
-PRs #45–#52 are merged. The latest checked integrated snapshot, 1791a8da5abc392da98e9ec5005a5438965ee17c, passed twelve tests. The committed demo manifest discloses its own earlier source commit and dirty-tree status. See the consolidated report and current checklist for this distinction; no human rehearsal, paper-source sign-off or submission is claimed.
+PRs #45–#54 are merged. The checked post-merge snapshot,
+`c31d10d9e4443de4688cd8b5ae03680dffe994d8`, passed twelve tests. The committed demo manifest discloses its own earlier source commit and dirty-tree status. See the consolidated report and current checklist for this distinction; no human rehearsal, paper-source sign-off or submission is claimed.

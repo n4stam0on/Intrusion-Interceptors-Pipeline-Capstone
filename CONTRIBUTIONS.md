@@ -53,6 +53,26 @@ coordinator reports teammate verification complete, but its evidence link and
 the member's own attestation still need attaching. Original authorship above
 remains preserved.
 
+## Coordinator-requested completion and documentation audit — December 1
+
+At Nastassja's request, Codex completed/published the following separately
+from original member authorship:
+
+| Evidence | AI-assisted follow-up |
+| --- | --- |
+| PR #50 | Effective RF parameter record, class-level SHAP outputs, provenance/tests and completion environment checks |
+| PR #51 | Repeatable demo recorder, actual terminal backup and recorder tests |
+| PR #52 | Four-member proposed speaking cues and rehearsal forms |
+| PR #53 | Consolidated reproduction report and submission-readiness index |
+| PR #54, commit 905c994 | Resolved the report-stack conflict, preserved Kien's evidence and corrected timing to the clean run's 97.969 seconds |
+| Main c31d10d | Post-merge twelve-test check passed; separate from the recorded full Windows run's source |
+| Editable deck revision 6 | Updated comparison/baseline chronology, dataset limits, contributions and source/timing notes; export remains pending |
+| Issues #28/#41/#42 | Evidence-backed configuration/results closures and results-preparation checklist reconciliation |
+
+This records coordinator-requested AI assistance, not Nastassja's personal
+independent execution, another member's review, or a human rehearsal. Member
+confirmations and actual presentation contributions remain open in #38.
+
 ## Final audit
 
 Authorship and review are separate: a PR author's saved results are not an independent teammate attestation. All four members have linked evidence above; historical rows describe their original work dates.
@@ -61,5 +81,5 @@ Authorship and review are separate: a PR author's saved results are not an indep
 - [ ] Independent successful data/setup verification is attached to #46/#19.
 - [x] Labeled confusion matrix, predictions and per-class outputs supplied in #49 and integrated through #45.
 - [ ] Final presentation slides, speaking contributions, demo recording, and rehearsal evidence are linked.
-- [ ] Final merged PR/commit references replace provisional branch status where appropriate.
+- [x] Final merged PR/commit references are recorded in the December 1 completion audit above; original dated rows retain their historical context.
 - [ ] Contribution Summary Wiki is reconciled and the team approves the final record.
