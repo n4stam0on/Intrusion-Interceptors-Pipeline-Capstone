@@ -26,10 +26,12 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 - PR #49's durable outputs and provenance checks are merged through PR #45
 - PR #48's evaluation documentation, dashboard and retrospective majority reference are merged
 - The recorded Random Forest accuracy is 99.9411%; this is the team result, not the paper's 99.99% result
-- Ten synthetic tests and the full-data verifier passed on integrated main on December 1
+- Twelve tests passed on main 1791a8d; the full-pipeline AI recording includes data verification, training and explanations with its own disclosed runtime provenance
 - Independent teammate evidence, final Wiki/report consistency, contribution confirmations and presentation rehearsal still need their final records
 
 ## Documentation
+
+- [Consolidated reproduction report](docs/final-reproduction-report.md)
 
 - [Dataset and access](docs/dataset-and-access.md)
 - [Dataset verification](docs/dataset-verification.md)
