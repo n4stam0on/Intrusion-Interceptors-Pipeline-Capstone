@@ -11,14 +11,17 @@ Target: Thursday, December 3, 2026. Updated December 1. Check only with linked e
 - [x] [Editable 10-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb) includes speaker notes and actual outputs.
 - [x] Documentation index and presentation run sheet reflect this evidence.
 
-These are AI-assisted execution/documentation records. No PR merge, formal approval, teammate confirmation, rehearsal, or final-main execution is implied.
+These are AI-assisted execution/documentation records. PRs #46, #49/#45 and
+#48 merged December 1. Main commit `4f3d5a7` passed all ten synthetic tests and
+the full-data verifier. Successful whole-pipeline final-main execution,
+teammate attestation and rehearsal remain separate requirements.
 
 ## Ordered remaining checklist
 
-1. [ ] Independent reviewer: run the tests and real-data verifier successfully on an approved environment. Attach commit, versions and output. A Windows App Control-blocked attempt is not a pass.
-2. [ ] Kien + model reviewer: review #46 preprocessing against #49's exact copied version and reconcile #45/#49 overlaps before integration. #49 currently targets #45's branch.
-3. [ ] Mia: review #49 predictions, class order, supports and 14-error matrix. Update #48's historical missing-matrix note and retain its majority reference as retrospective.
-4. [ ] Authorized maintainer: choose and carry out the reviewed integration sequence. Recheck mergeability and target branches at that time. Do not merge a stacked PR without understanding its base.
+1. [ ] Independent reviewer: attach the successful verification evidence reported by the coordinator, including commit, versions and output. A Windows App Control-blocked attempt is not a pass.
+2. [x] Reconcile #46 preprocessing with #49 and integrate #49 through #45 without replacing the training-only selection fix.
+3. [x] Reconcile #48's metrics/class supports and 14-error matrix, update the historical missing-matrix note, and preserve the retrospective reference label. Mia should still confirm the final presentation interpretation.
+4. [x] Integrate #46, then #49 into the model branch, then #45 and #48 into main. Preserve all contribution records. Documentation #47 is the remaining integration PR at this checkpoint.
 5. [ ] Independent reviewer: run the entire integrated pipeline at the final commit. Preserve versions, verifier report, metrics and explanation hashes.
 6. [ ] Nastassja + another documentation reviewer: reconcile #47 with final code, README, Wiki and report. Retain mirror-provenance and preprocessing limitations.
 7. [ ] Every member: confirm contribution evidence in #38. Do not attribute AI execution as a teammate's independent run.

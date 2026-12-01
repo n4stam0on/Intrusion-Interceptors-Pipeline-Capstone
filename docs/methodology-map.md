@@ -32,13 +32,18 @@ UNSW-NB15 is not the selected dataset. Packet and Uni-flow are not the selected 
 | ---: | --- | --- |
 | 99.99% | Random Forest, Bi-flow, XMID-MQTT Table 2 | Paper comparison target |
 | 99.16% | Linear SVM, Bi-flow, XMID-MQTT Table 3 | Context only; not the Random Forest target |
-| 99.9411% | Team Random Forest reproduction currently under review in PR #45 | Team result; do not round or relabel as the paper result |
+| 99.9411% | Recorded team Random Forest result, integrated through PR #45 with #49 exports | Team result; do not round or relabel as the paper result |
 
 ## Interpretation limits
 
 The current result is based on a random stratified split of the prepared records. It demonstrates performance on that split, not guaranteed generalization to a new network, capture session, organization, or device population. Duplicate removal and training-only feature selection reduce leakage risk, but endpoint identity and capture structure still require careful discussion.
 
 ## Final verification checklist
+
+December 1 integration: #46 and #49/#45 are merged, as is #48. The merged code
+passed ten synthetic tests and the full-data verifier. The AI-run exports and
+hash checks are in [model-completion.md](model-completion.md). Remaining
+checkboxes also cover human evidence and the final Wiki/report audit.
 
 - [ ] PR #46 is reviewed and the final data counts match this document.
 - [ ] PR #45 is reviewed and its model inputs match the final preprocessing output.

@@ -22,10 +22,12 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 
 - M1 — Proposal and research selection completed
 - Dataset loading and baseline preprocessing are on `main`
-- Final leakage-safe data verification is under review in PR #46
-- Random Forest, evaluation, SHAP, and LIME are under review in PR #45
-- The current reproduced Random Forest accuracy under review is 99.9411%; this is the team result, not the paper's 99.99% result
-- Documentation for dataset access, environment setup, preprocessing choices, and methodology mapping is being proposed from `n4stam0on/documentation-tasks`
+- PR #46's training-only feature selection and full-data verifier are merged
+- PR #49's durable outputs and provenance checks are merged through PR #45
+- PR #48's evaluation documentation, dashboard and retrospective majority reference are merged
+- The recorded Random Forest accuracy is 99.9411%; this is the team result, not the paper's 99.99% result
+- Ten synthetic tests and the full-data verifier passed on integrated main on December 1
+- Independent teammate evidence, final Wiki/report consistency, contribution confirmations and presentation rehearsal still need their final records
 
 ## Documentation
 
@@ -35,6 +37,9 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 - [Preprocessing implementation](docs/preprocessing.md)
 - [Preprocessing decisions and deviations](docs/preprocessing-decisions.md)
 - [Paper-to-repository methodology map](docs/methodology-map.md)
+- [Executed model and explanation evidence](docs/model-completion.md)
+- [Ordered submission checklist](docs/submission-readiness.md)
+- [Presentation and demo preparation](docs/presentation-preparation.md)
 
 ## Reproduction Reminder
 

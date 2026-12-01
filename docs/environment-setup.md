@@ -5,9 +5,14 @@ Related issues: #6, #19, #27, #32
 
 ## Supported baseline
 
-Use Python 3.11 for the combined preprocessing, Random Forest, SHAP, and LIME workflow. The model branch was clean-environment tested with Python 3.11.9; the data-verification branch was also tested with Python 3.12. Record any additional version that the team verifies.
+For the December 1 integrated completion path, use Python 3.12 and
+`requirements-completion.txt`. The executed environment used Python 3.12.14.
+The original model record used Python 3.11.9 with `requirements-lock.txt`.
+These are separate recorded environments; do not combine their dependency files.
 
-At the time of this guide, final data verification is under review in PR #46 and the model/explainability work is under review in PR #45. Commands for files introduced by those PRs require the relevant branch or merged changes.
+PRs #46, #49, #45 and #48 are now integrated into main. Ten synthetic tests and
+the real-data verifier passed on main commit `4f3d5a7` before the evaluation
+documentation merge. These are AI-run checks, separate from human acceptance.
 
 ## 1. Clone and enter the repository
 
@@ -21,7 +26,7 @@ cd Intrusion-Interceptors-Pipeline-Capstone
 Windows PowerShell:
 
 ```powershell
-py -3.11 -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 ```
@@ -29,7 +34,7 @@ python -m pip install --upgrade pip
 macOS or Linux:
 
 ```bash
-python3.11 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 ```
@@ -39,11 +44,12 @@ python -m pip install --upgrade pip
 For the current main branch:
 
 ```powershell
-python -m pip install -r Requirements.txt
+python -m pip install -r requirements-completion.txt
 python -m pip check
 ```
 
-After PR #45 is available, prefer the fully pinned environment:
+To reproduce the historical Python 3.11 model environment instead, create a
+separate Python 3.11 environment and use its original lockfile:
 
 ```powershell
 python -m pip install -r requirements-lock.txt

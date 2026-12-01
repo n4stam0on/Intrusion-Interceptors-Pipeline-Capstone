@@ -26,24 +26,46 @@ This document tracks individual contributions made by each member of the Intrusi
 
 | 11/5/26 | Data verification branch | Added training-only constant selection, six regression tests, two-run array/hash verification, constrained data dependencies, and model-handoff reports. Author-reported checks are recorded in the PR; independent successful verification is pending. | [PR #46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46) / head 76fe0b1cace7d494cc413245f18a48e4508098fe |
 
+| 11/17/26 | — | Corrected #48 canonical class IDs and multiclass metric definitions; corrected/moved the raw-inventory dashboard; implemented and executed a retrospective train-majority reference against six hash-verified arrays, saved JSON/CSV evidence, and checked invalid class-order/hash rejection. Author-side work, not Mia's independent verification. | [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48) / `results/reference_baseline/README.md` |
+
+| 11/5/26 | Verification session | Reviewed Kien's notebook checkpoints and Wiki, added a two-run data verifier and demonstration guide, fixed constant-feature selection to use training data only, tested six regressions, and reproduced PR #45's baseline accuracy with identified data arrays. Recorded environment drift and supplied data-path package constraints. | Issues #21, #23, #31, #32, #39, #40; verification branch |
+
+| 11/17/26 | Verification support | Added a browser-runnable reviewer notebook to PR #46 for the Windows pandas App Control blocker; it records exact commit, six tests, verified real-data counts, environment, and a downloadable evidence ZIP. Re-reviewed the corrected Wiki and documented the required #46-before-#45 merge order. Author-side checks are distinct from teammate attestation. | PR #46; Issues #23, #32, #39 |
+
+| 11/17/26 | Course audit | Compared the live course hub and presentation rubric against main, four open PRs, issues and corrected Wiki; documented completed versus pending work, integration order and final-delivery requirements in docs/capstone-readiness.md, with evidence-backed tracking updates. | PR #46; shared capstone issues |
+
+| 11/17/26 | Completion tracking | Published the consolidated Wiki reproduction report and follow-up reference results; corrected #48 class mapping/dashboard and implemented the retrospective training-majority reference; audited assigned checkpoints, closed merged loading #21, updated evidence checkboxes, and reconciled six active Project items plus PR #46. Independent acceptance and human presentation gates remain pending. | Wiki commits a61bc65/bd74a3c; PR #48 commit 5f480fd; docs/kien-completion-status.md |
+
+| 11/17/26 | Presentation preparation | Prepared an editable dataset/preprocessing section with five main slides, two hidden backups, speaker notes, a timed practice script, short fallback, demo commands and Q&A. Actual rehearsal, team-deck integration and recording remain pending. | Issue #40; docs/kien-presentation-practice.md |
+
 ## Mia Gonzalez
 | Date | Time | Contribution | Related Issue/Commit |
 |------|------|--------------|----------------------|
 | 11/16/26 | Verification attempt | Independently checked out PR #46, installed dependencies, and attempted unit tests and a direct pandas import. Windows Application Control blocked DLL loading before project code ran. This is review effort, not successful verification. | [PR #46 evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46#issuecomment-6939465756) |
-| 11/16/26 | Evaluation branch | Added class-balance dashboard, evaluation plan, and baseline evaluation documentation. PR #48 is open and not yet independently accepted. Its baseline document identifies a missing saved labeled confusion matrix. | [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48) / Issues #24, #25, #26 / head 6c884a068badc57ebe3ab02197a688f8188e818e |
+| 11/16/26 | Evaluation branch | Added class-balance dashboard, evaluation plan, and baseline evaluation documentation. PR #48 merged December 1 after preserving Kien's separate follow-up records. Its earlier missing-matrix finding is historical; #49 supplied the saved matrix. | [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48) / Issues #24, #25, #26 / original head 6c884a068badc57ebe3ab02197a688f8188e818e |
 
 ## Yassin Khodir
 | Date | Time | Contribution | Related Issue/Commit |
 |------|------|--------------|----------------------|
-| 11/13/26 | Model and evaluation branch | Implemented and evaluated the 100-tree Random Forest baseline, reproduced 99.9411% accuracy in a clean environment, generated SHAP/LIME outputs, tested port-feature sensitivity, and documented independent-traffic limitations. Work remains under review. | [PR #45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45) / Issues #7, #17, #27, #28, #31 |
+| 11/13/26 | Model and evaluation branch | Implemented and evaluated the 100-tree Random Forest baseline, reproduced 99.9411% accuracy in a clean environment, generated SHAP/LIME outputs, tested port-feature sensitivity, and documented independent-traffic limitations. Merged December 1 with the separately attributed #49 completion changes. | [PR #45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45) / Issues #7, #17, #27, #28, #31 |
 
-## Final audit — November 17, 2026
+## Integration update — December 1, 2026
 
-Authorship and review are separate: a PR author’s saved results are not an independent teammate attestation. All four members have linked evidence above; open PR work is not labeled merged.
+At Nastassja's request, Codex added durable RF exports, explanation provenance,
+four additional tests, tested dependency pins and CI in #49, then integrated
+#46, #49/#45 and #48. The AI-run main check passed ten tests and the full-data
+verifier. This is AI-assisted work, not an independent teammate run. The
+coordinator reports teammate verification complete, but its evidence link and
+the member's own attestation still need attaching. Original authorship above
+remains preserved.
+
+## Final audit
+
+Authorship and review are separate: a PR author's saved results are not an independent teammate attestation. All four members have linked evidence above; historical rows describe their original work dates.
 
 - [ ] Each member verifies their own entry with a dated comment on #38.
 - [ ] Independent successful data/setup verification is attached to #46/#19.
-- [ ] Missing labeled confusion matrix is saved and linked by the model/evaluation owners.
+- [x] Labeled confusion matrix, predictions and per-class outputs supplied in #49 and integrated through #45.
 - [ ] Final presentation slides, speaking contributions, demo recording, and rehearsal evidence are linked.
 - [ ] Final merged PR/commit references replace provisional branch status where appropriate.
 - [ ] Contribution Summary Wiki is reconciled and the team approves the final record.

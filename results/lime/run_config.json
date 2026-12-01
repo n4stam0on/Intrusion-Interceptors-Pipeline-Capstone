@@ -1,0 +1,30 @@
+{
+  "model_sha256": "56f77402cb99e59b162bf9312b1b8d1af4482fbf92cc43cab1c0d9d64c76e6f7",
+  "data_bundle_sha256": "ee6f23c6bad1c49bedd5672f8286bc55401cf166ffc9083f6963a396ddf7ddd7",
+  "training_metrics_sha256": "df503e4a05fae9637a03cdcf4013514884946654c8f1019ee46b58b41e752221",
+  "executed_at_utc": "2026-12-01T15:27:22.868059+00:00",
+  "packages": {
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "shap": "0.54.1",
+    "lime": "0.2.0.1"
+  },
+  "random_state": 42,
+  "num_samples": 1000,
+  "num_features": 10,
+  "selected_test_indices": [
+    0,
+    25,
+    5,
+    3,
+    31,
+    4864
+  ],
+  "class_names": [
+    "normal",
+    "scan_A",
+    "scan_sU",
+    "sparta",
+    "mqtt_bruteforce"
+  ]
+}

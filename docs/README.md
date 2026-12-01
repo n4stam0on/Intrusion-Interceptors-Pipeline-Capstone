@@ -11,7 +11,7 @@ For the ordered team handoff, use [Thursday submission readiness](submission-rea
 | [Dataset and access](dataset-and-access.md) | Official source, five Bi-flow files, local locations, replication checksums | Documented; official archive equivalence remains pending |
 | [Dataset verification](dataset-verification.md) | Inspection evidence and dataset inventory | Recorded baseline evidence |
 | [Environment setup](environment-setup.md) | Python environments, installation, tests, real-data verification, troubleshooting | Documented; successful independent clean-checkout run pending |
-| [Preprocessing](preprocessing.md) | Data preparation and split implementation | Reconcile with final PR #46 version |
+| [Preprocessing](preprocessing.md) | Data preparation and split implementation | PR #46 merged and preserved in #45/#49 |
 | [Preprocessing decisions](preprocessing-decisions.md) | Paper requirements versus team choices | Documented; final team sign-off pending |
 | [Methodology map](methodology-map.md) | Paper-to-code and paper-to-result mapping | Current branches mapped; final integrated audit pending |
 | [Contribution log](../CONTRIBUTIONS.md) | Evidence for all four members, authorship and review separated | Interim audit; team confirmations pending |
@@ -27,7 +27,7 @@ The baseline uses 95,120 training records, 23,781 test records, 27 features, str
 - [PR #45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45): Random Forest, SHAP/LIME, reproducibility and sensitivity evidence.
 - [PR #46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46): training-only constant selection, six synthetic-fixture tests, real-data rebuild/hash verifier.
 - [PR #47](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/47): coordinated documentation.
-- [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48): Mia’s class-balance dashboard, evaluation plan, and baseline evaluation document. These are open-PR deliverables, not final accepted results.
+- [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48): Mia's class-balance dashboard, evaluation plan, and baseline document, plus Kien's separately attributed retrospective reference. Merged December 1.
 
 ### December 1 completion evidence
 
@@ -36,17 +36,18 @@ The baseline uses 95,120 training records, 23,781 test records, 27 features, str
 - The completion environment passed 10 synthetic regression tests. GitHub Actions also passed the synthetic-test job on [run 46688992770](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/actions/runs/46688992770). Neither result is an independent human acceptance record or a final-main validation.
 - Tested versions are pinned in `requirements-completion.txt` on the completion branch. See its [run record](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md).
 - [Editable presentation draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb): 10 slides with source notes, proposed speaking roles, saved results, and limitations. Team must confirm access and rehearse.
-- PRs remain unmerged. Recheck the final integrated commit before submission.
+- PRs #46, #49/#45 and #48 are merged. At main commit `4f3d5a7`, all ten tests and the full-data verifier passed. The #48 merge preserves those implementation files. Recheck the final integrated commit after the documentation merge.
+- The coordinator reports that a teammate completed verification. Link that teammate's dated successful-run evidence rather than treating AI execution as a human attestation.
 
 ### Blocking and remaining checks
 
 - [ ] Successful independent unit-test run and real-data verifier report; compare logical hashes with the recorded baseline. Mia’s App Control-blocked attempt is evidence of review effort only.
 - [x] Record the tested Python 3.12.14 completion environment and pin dependencies in PR #49. Final integrated clean-checkout instructions still need checking. Do not bypass security policies.
-- [ ] Review and integrate #46, then reconcile #45’s overlapping preprocessing and rerun the model. Recheck actual mergeability before integration.
-- [ ] Review #48 numbers against saved model outputs, not just narrative descriptions.
+- [x] Integrate #46 and #49/#45 while preserving the exact verified preprocessing. Ten tests and the full-data verifier pass on main. Final complete model/demo run remains a separate gate.
+- [x] Reconcile #48 metrics/class counts and missing-matrix note against the saved model outputs.
 - [x] Save a labeled confusion-matrix CSV/PNG from actual predictions in PR #49. PR #48's earlier missing-artifact note is historical and should be reconciled during integration.
 - [x] Confirm PR #49 SHAP/LIME outputs originate from its recorded RF model and feature order using hash checks and saved run configs. Repeat this check after integration.
-- [ ] Resolve CONTRIBUTIONS.md overlap while preserving every member’s evidence.
+- [x] Resolve CONTRIBUTIONS.md overlap while preserving every member's evidence and separating AI-run work from teammate attestations.
 - [ ] Verify official archive equivalence, or retain the explicit provenance limitation.
 - [ ] Recheck every Wiki page, README, issue, final report, and slide after integration. Historical references must be labeled rather than silently interpreted as current instructions.
 - [ ] Obtain team sign-off on documented preprocessing deviations.
