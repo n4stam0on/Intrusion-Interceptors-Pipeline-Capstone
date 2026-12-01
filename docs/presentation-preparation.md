@@ -1,6 +1,6 @@
 # Presentation outline, speaking notes, and rehearsal plan
 
-Updated December 1, 2026 by Nastassja Monreal (documentation coordination). Supports #9, #12, #30, #37, #38. A 10-slide editable draft now exists. This document is preparation evidence, not rehearsal evidence. [Open the deck](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb). Proposed roles and timing require team agreement. The instructor's required duration takes precedence over this proposed eleven-minute plan.
+Updated December 1, 2026 by Nastassja Monreal (documentation coordination). Supports #9, #12, #30, #37, #38. A 10-slide editable draft now exists. This document is preparation evidence, not rehearsal evidence. [Open the deck](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb). Proposed roles and timing require team agreement. The instructor's required duration takes precedence over this proposed thirteen-minute talk/demo.
 
 The [team presentation handoff](team-presentation-handoff.md) now supplies
 four-member cue scripts, exact proposed timing, transitions, Q&A ownership,
@@ -20,12 +20,14 @@ earlier ten-minute budget, not the requirement for actual human rehearsal.
 | 7 | Paper comparison and limits | Mia | 45 sec |
 | 8 | SHAP global explanation, 50 selected examples | Yassin or agreed substitute | 60 sec |
 | 9 | LIME local error example, record 4864 | Yassin or agreed substitute | 60 sec |
-| Demo before 10 | Live command or disclosed saved backup | Kien | 60 sec |
+| Demo before 10 | Live command or disclosed saved backup | Kien | 180 sec |
 | 10 | Reproducibility, limitations and remaining work | Nastassja | 90 sec |
 
-The proposed total is eleven minutes: 2 minutes 45 seconds per member, including
-demo time. Keep questions outside this estimate unless the instructor includes
-them. These budgets are not measured rehearsal results.
+The proposed talk/demo totals thirteen minutes. Nastassja, Mia and Yassin each
+have 2:45; Kien has 4:45 including the three-minute demo. Team agreement or
+rebalancing remains necessary. Reserve 1 minute setup, 4 minutes Q&A, 1 minute
+disconnect and 1 minute contingency within the reported 20-minute slot.
+These budgets are not measured rehearsal results.
 
 ## Nastassja’s speaking notes
 
@@ -60,14 +62,17 @@ Before presenting, replace the remaining-check sentence with the actual current 
 - [x] Metrics table and labeled confusion matrix exist from the executed RF run in PR #49 and appear in slides 5–6. Mia should review them.
 - [x] SHAP figure and LIME error example with recorded provenance exist in PR #49 and slides 8–9. Model speaker should review them.
 - [x] AI-run verifier output, versions, dimensions, and hash comparisons are saved in PR #49. This does not replace independent human review.
-- [ ] Independent human tester supplies successful test output and the real-data report. Completion branch now has 10 tests, including the original six preprocessing tests.
+- [ ] Independent human tester supplies successful test output and the real-data report. Integrated code now has 12 tests, including the original six preprocessing tests.
 - [ ] Each speaker reviews the proposed section and confirms the timing in #30.
 - [x] Editable draft deck linked above with evidence and source notes.
 - [ ] Reconcile final slide claims with the Wiki after integration and confirm every teammate can open the deck.
 
 ## Demonstration run sheet
 
-Use an approved environment, activate its virtual environment, and show the exact checked-out commit. PR #46 contains the verifier. Model commands require PR #45’s files or the reviewed integrated branch. Do not assume separate open branches contain one another’s files.
+Use the documented Python 3.12 completion environment and show the checked-out
+commit. PRs #45–#54 are merged: the verifier, model, explanations and recorder
+are available together on main. The clean Windows recording executed source
+6bdf5cb, not its later publication commit.
 
 ```bash
 git rev-parse HEAD
@@ -77,9 +82,9 @@ python -m unittest discover -s tests -v
 python src/verify_prepared_data.py --input-dir data/raw/kaggle-replication --report results/independent-data-verification.json
 ```
 
-Expected evidence on PR #49 is ten passing tests followed by the separate verifier’s PASS with 95,120 train rows, 23,781 test rows, and 27 features. Unit tests use synthetic data and cannot establish those real-data dimensions by themselves. Keep the five raw CSVs outside Git.
+Expected evidence on current integrated code is twelve passing tests followed by the separate verifier’s PASS with 95,120 train rows, 23,781 test rows, and 27 features. Unit tests use synthetic data and cannot establish those real-data dimensions by themselves. Keep the five raw CSVs outside Git.
 
-The following commands completed in the December 1 AI-assisted run on the completion branch. A human presenter still needs to rehearse them on the presentation machine:
+The following commands completed in the saved December 1 AI-assisted clean Windows run. A human presenter still needs to rehearse them on the presentation machine:
 
 ```bash
 python src/preprocess_dataset.py --input-dir data/raw/kaggle-replication --no-csv
@@ -88,11 +93,13 @@ python src/explain_shap.py
 python src/explain_lime.py
 ```
 
-Use `requirements-completion.txt` from PR #49 for the tested package versions. Raw data, generated model files and LIME HTML remain outside Git. Only load locally generated trusted joblib files.
+Use lowercase `requirements.txt`, which includes `requirements-completion.txt`, for the tested package versions. Raw data, generated model files and LIME HTML remain outside Git. Only load locally generated trusted joblib files.
 
 ### Backup procedure
 
-1. Save a recording of the successful integrated run, with branch/commit and versions visible.
+1. Use the committed clean Windows backup in `results/kien-dec1-verification/`.
+   Its manifest records eight successful commands in 97.969 seconds excluding
+   installation. Test playback on the actual presentation machine.
 2. Keep copies of the verifier report, metrics, labeled confusion matrix, and selected explanations.
 3. If live execution fails, state the error and show the dated saved evidence as backup output.
 4. Do not disable security policies or silently substitute output from another model or dataset.
