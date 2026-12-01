@@ -10,9 +10,12 @@ For the December 1 integrated completion path, use Python 3.12 and
 The original model record used Python 3.11.9 with `requirements-lock.txt`.
 These are separate recorded environments; do not combine their dependency files.
 
-PRs #46, #49, #45 and #48 are now integrated into main. Ten synthetic tests and
-the real-data verifier passed on main commit `4f3d5a7` before the evaluation
-documentation merge. These are AI-run checks, separate from human acceptance.
+PRs #46–#52 are integrated. The later Windows execution used Python 3.12.10,
+passed all 12 tests, the verifier, RF, SHAP and LIME, and matched six logical
+baseline hashes. See [recorded evidence](../results/kien-dec1-verification/README.md).
+These are AI-run checks, separate from human acceptance. `requirements.txt`
+points to the completion pins; notebook interfaces such as Jupyter are
+optional tools, not installed by that minimal pipeline dependency file.
 
 ## 1. Clone and enter the repository
 
@@ -105,9 +108,9 @@ Mia attempted independent verification with Python 3.11.9 on November 16, 2026. 
 
 Evidence: [PR #46 verification attempt](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46#issuecomment-6939465756).
 
-For PR #46’s constrained data baseline, follow its Python 3.12 setup in `docs/dataset-demo.md` and install with `python -m pip install -r Requirements.txt -c requirements-data-verification.txt`. The Python 3.11 model environment and Python 3.12 data environment are separately recorded; compare logical hashes rather than assuming identical outputs.
+The older #46 data-only constraints describe a separate historical environment. Do not combine them with the completion pins in `requirements.txt`. Use the current commands above for integrated execution; compare logical hashes against historical evidence.
 
-The ten unit tests use synthetic fixtures and do not verify real-dataset counts.
+The twelve tests use synthetic fixtures and command-recording checks and do not verify real-dataset counts.
 On main, with the five actual CSVs present, also run:
 
 ```powershell

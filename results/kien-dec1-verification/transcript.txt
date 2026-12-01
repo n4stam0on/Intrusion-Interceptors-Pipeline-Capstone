@@ -1,0 +1,102 @@
+
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' --version
+Python 3.12.10
+
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' -m pip check
+No broken requirements found.
+
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' -m unittest discover -s tests -v
+test_failed_command_is_not_counted_as_pass (test_demo_recorder.RecorderTests.test_failed_command_is_not_counted_as_pass) ... 
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' -c 'raise SystemExit(7)'
+ok
+test_records_actual_output_and_safe_offline_playback (test_demo_recorder.RecorderTests.test_records_actual_output_and_safe_offline_playback) ... 
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' -c 'print('"'"'</script> actual output'"'"')'
+</script> actual output
+ok
+test_matching_inputs_accepted_and_changed_model_rejected (test_explanation_provenance.ExplanationProvenanceTests.test_matching_inputs_accepted_and_changed_model_rejected) ... ok
+test_constant_selection_does_not_use_holdout_values (test_preprocess_dataset.PreprocessingTests.test_constant_selection_does_not_use_holdout_values) ... ok
+test_default_split_is_80_20_in_api_and_cli (test_preprocess_dataset.PreprocessingTests.test_default_split_is_80_20_in_api_and_cli) ... ok
+test_deterministic_output_round_trip (test_preprocess_dataset.PreprocessingTests.test_deterministic_output_round_trip) ... ok
+test_invalid_labels_are_rejected_before_filtering (test_preprocess_dataset.PreprocessingTests.test_invalid_labels_are_rejected_before_filtering) ... ok
+test_leakage_filtering_deduplication_and_stratified_split (test_preprocess_dataset.PreprocessingTests.test_leakage_filtering_deduplication_and_stratified_split) ... ok
+test_missing_required_column_is_rejected (test_preprocess_dataset.PreprocessingTests.test_missing_required_column_is_rejected) ... ok
+test_labeled_artifacts_match_predictions (test_random_forest_artifacts.ModelArtifactsTests.test_labeled_artifacts_match_predictions) ... ok
+test_nonfinite_rejected_before_output (test_random_forest_artifacts.ModelArtifactsTests.test_nonfinite_rejected_before_output) ... ok
+test_wrong_class_order_rejected_before_output (test_random_forest_artifacts.ModelArtifactsTests.test_wrong_class_order_rejected_before_output) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 18.511s
+
+OK
+
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\src\verify_prepared_data.py' --input-dir 'C:\Users\knguy\Documents\Intrusion-Interceptors-Pipeline-Capstone\data\raw\kaggle-replication' --output-dir 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\results\demo-runs\kien-dec1-clean-fixed\data\processed\verification' --report 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\results\demo-runs\kien-dec1-clean-fixed\results\data-verification.json'
+PASS: 95,120 train, 23,781 test, 27 features
+Report: C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\results\demo-runs\kien-dec1-clean-fixed\results\data-verification.json; elapsed: 31.011 seconds
+
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\src\preprocess_dataset.py' --input-dir 'C:\Users\knguy\Documents\Intrusion-Interceptors-Pipeline-Capstone\data\raw\kaggle-replication' --output-dir 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\results\demo-runs\kien-dec1-clean-fixed\data\processed' --no-csv
+Prepared MQTT-IoT-IDS2020 Bi-flow dataset
+  train: 95,120 rows x 27 features
+  test:  23,781 rows x 27 features
+  train classes: {'normal': 68806, 'scan_A': 1601, 'scan_sU': 1785, 'sparta': 11293, 'mqtt_bruteforce': 11635}
+  test classes:  {'normal': 17202, 'scan_A': 400, 'scan_sU': 447, 'sparta': 2823, 'mqtt_bruteforce': 2909}
+  created:
+    C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\results\demo-runs\kien-dec1-clean-fixed\data\processed\mqtt_iot_ids2020_biflow_split.npz
+    C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\results\demo-runs\kien-dec1-clean-fixed\data\processed\preprocessing_metadata.json
+
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\src\train_random_forest.py'
+Training Random Forest...
+Accuracy: 99.9411%
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     17202
+           1       1.00      1.00      1.00       400
+           2       1.00      1.00      1.00       447
+           3       1.00      1.00      1.00      2823
+           4       1.00      1.00      1.00      2909
+
+    accuracy                           1.00     23781
+   macro avg       1.00      1.00      1.00     23781
+weighted avg       1.00      1.00      1.00     23781
+
+Confusion matrix:
+[[17197     0     0     0     5]
+ [    0   400     0     0     0]
+ [    0     0   447     0     0]
+ [    0     0     0  2823     0]
+ [    9     0     0     0  2900]]
+Model and results saved!
+
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\src\explain_shap.py'
+Random Forest loaded!
+Selected 10 records from each class.
+Calculating SHAP values...
+SHAP completed!
+              feature  importance
+21      bwd_num_bytes    0.055184
+20      fwd_num_bytes    0.036965
+19    bwd_max_pkt_len    0.032152
+22  fwd_num_psh_flags    0.023679
+17    bwd_min_pkt_len    0.022971
+23  bwd_num_psh_flags    0.022887
+12   fwd_mean_pkt_len    0.021240
+18    fwd_max_pkt_len    0.020701
+1             prt_dst    0.018891
+3        bwd_num_pkts    0.018468
+13   bwd_mean_pkt_len    0.018465
+2        fwd_num_pkts    0.015579
+0             prt_src    0.012299
+25  bwd_num_rst_flags    0.011224
+7         bwd_std_iat    0.009113
+Results saved in results/shap/
+
+$ 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-capstone-dec1\.venv\Scripts\python.exe' 'C:\Users\knguy\Documents\Codex\2026-09-03\what\work\final-clean-fixed-dec1\src\explain_lime.py'
+Creating LIME explainer...
+Explaining record 0: actual=normal, predicted=normal
+Explaining record 25: actual=scan_A, predicted=scan_A
+Explaining record 5: actual=scan_sU, predicted=scan_sU
+Explaining record 3: actual=sparta, predicted=sparta
+Explaining record 31: actual=mqtt_bruteforce, predicted=mqtt_bruteforce
+Explaining record 4864: actual=mqtt_bruteforce, predicted=normal
+LIME completed!
+Explained 6 test records.
+Results saved in results\lime

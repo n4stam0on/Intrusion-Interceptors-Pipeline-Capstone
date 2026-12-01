@@ -1,3 +1,5 @@
+> **December 1 update:** PR #46 is merged; integrated source has 12 tests. See [current Kien script](kien-presentation-current.md), [recorded execution](../results/kien-dec1-verification/README.md) and [final audit](final-audit-dec1.md). The earlier six-test/pending-merge wording below describes its original checkpoint.
+
 # Dataset demonstration and verification
 
 Owner: Kien Nguyen. Supports #21, #23, #31, #32, #39, and #40.

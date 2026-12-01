@@ -4,6 +4,8 @@ Prepared December 1, 2026 for team review. Supports #37, #43 and #12.
 This report consolidates implemented results; it is not instructor acceptance,
 independent teammate verification, or a completed rehearsal.
 
+> **Kien's December 1 evidence update for review in PR #54 (stacked on #53):** A corrected clean Windows checkout at `6bdf5cb` passes all 12 tests, full data verification, RF, SHAP and LIME in 97.969 seconds. [Recording and outputs](../results/kien-dec1-verification/README.md) report a clean working tree. This supplements the older dirty-tree recording described below. The [full source review](paper-parameter-review.md) also identifies Figure 4's class-distribution mismatch (paper normal 37.31% versus our prepared 72.34%). Source/version, selection and balancing remain unresolved; numerical closeness does not establish identical reproduction.
+
 ## Outcome and scope
 
 The team implemented an offline five-class Random Forest pipeline using
@@ -15,9 +17,10 @@ The team's existing [paper-to-method map](methodology-map.md) identifies the
 XMID-MQTT Table 2 Random Forest Bi-flow result, 99.99%, as the comparison.
 The gap is **0.048871 percentage points below** that value.
 The 99.16% Table 3 Linear SVM result is context, not the RF target.
-This mapping derives from the earlier team paper audit; #28 still requires
-the full-paper parameter/citation check. Do not treat the publisher abstract's
-rounded value as a substitute for the selected table entry.
+The [full-paper review](paper-parameter-review.md) now confirms Table 2 on PDF
+p.11 and records Sections 4.2/4.3 and Section 5. No numeric RF tree-count, depth,
+seed or search recipe was found in the supplied 22-page PDF. These implementation
+settings remain team choices; #28 awaits owner/reviewer acceptance of that record.
 
 This is a baseline reproduction with documented deviations, not a claim of
 identical paper implementation or production-network performance.
@@ -116,7 +119,7 @@ outputs to exact model/data/metrics hashes.
 
 ## Reproducibility and evidence boundaries
 
-Python 3.12.14 with the completion dependency pins ran the data verifier,
+The earlier Linux execution used Python 3.12.14 with the completion dependency pins and ran the data verifier,
 training and explanations successfully. The verifier checks five source-file
 hashes, repeat builds, six logical-array/name hashes, finite values and
 partition separation. Synthetic tests check code behavior and cannot alone
@@ -134,6 +137,14 @@ discloses a dirty tree and recorder hash. The earlier stored RF metrics also
 disclose their own runtime source and dirty-tree status. Do not relabel either
 as a clean execution of the later publication commit.
 
+The later Windows run at `6bdf5cb` uses Python 3.12.10 with the same direct
+completion pins, removes the case-colliding legacy dependency filename and
+records a clean worktree. It passes all 12 tests and the full data/RF/SHAP/LIME
+pipeline in 97.969 seconds, with six baseline logical hashes and explanation
+provenance checked. See [Kien's execution record](../results/kien-dec1-verification/README.md).
+This supersedes the older recording for a clean-source Windows demonstration;
+installation was prepared beforehand and is not captured in that recording.
+
 To create a new isolated recording from a checkout with locally obtained raw data:
 
 ```bash
@@ -146,25 +157,27 @@ generated artifact locations and trusted-model loading.
 Historical Python 3.11/data-specific lockfiles represent separate environments
 and should not be layered into the completion environment.
 
-## Teammate-reported findings awaiting evidence
+## Published findings and remaining acceptance
 
-A December 1 teammate progress screenshot reports that the paper's Bi-flow
-class distribution differs substantially from the prepared data, and that the
-supplied PDF does not provide a reproducible RF tree-count/depth/seed recipe.
-These are reported findings, not independently checked source conclusions.
-For #28/#14, attach the relevant paper page/table and compare class counts at
-matching stages: raw scenario files, selected labeled rows, deduplicated data,
-and the train/test partition. A difference between unlike stages alone does
-not establish a dataset error. Until reviewed, retain model settings as team
-choices and do not claim identical paper class proportions.
+The [full-paper review](paper-parameter-review.md) now supplies a PDF fingerprint
+and exact pages. Figure 4 on PDF p.7 gives 37.31% normal Bi-flow traffic, compared
+with 72.34% in our prepared data. These paper percentages are not exact counts.
+The review found no numeric RF tree/depth/seed recipe; our settings remain team
+choices, pending owner/reviewer acceptance in #28.
 
-The same update reports a full run of about 109 seconds on the teammate's
-computer. That cannot fit the existing proposed 60-second demo slot. It does
-not invalidate the separately recorded 37.379-second run; the machines and
-source states may differ. Confirm the published manifest, source revision and
-actual presentation-machine runtime before choosing a longer live-demo slot
-or a clearly disclosed excerpt/backup. Neither runtime is a complete human
-talk rehearsal. Presentation timing remains provisional.
+For #14/#8, compare matching stages: raw files, selected rows, deduplicated
+records and train/test partitions. The discrepancy alone does not identify a
+cause or establish a dataset error. Official-source equivalence and the paper's
+selection/balancing steps remain unresolved.
+
+The published clean Windows manifest records **97.969 seconds**, excluding
+installation, at executed source `6bdf5cb5ee1c3166d77bbf4bfde3b588bfe2d28d`.
+Evidence publication `004f2387e9b520db9bec3e27b02b4db75a27f92a` is a
+different revision. The roughly 109-second initial run is historical, as is the
+separate 37.379-second recording with its own provenance. Reserve a proposed
+three-minute demo slot with transitions and measure on the actual presentation
+machine. No command recording constitutes a human rehearsal or another
+teammate's attestation.
 
 ## Interpretation and next experiments
 
@@ -188,7 +201,7 @@ Kien leads preprocessing, Mia leads evaluation, and Yassin leads RF/SHAP/LIME.
 Role summaries do not substitute for individual evidence or team confirmation.
 
 Before final submission, attach the teammate's reported successful verification,
-complete #28's full-paper source check and #43's model-document review,
+review the supplied #28 full-paper findings and complete #43's model-document review,
 collect contribution confirmations, confirm speaking roles/deck access,
 rehearse on the presentation machine, and verify instructor/Canvas requirements.
 The AI terminal recording is not a human rehearsal or narrated screen recording.

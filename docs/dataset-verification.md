@@ -61,7 +61,7 @@ excluded from Git.
 Install dependencies:
 
 ```bash
-python -m pip install -r Requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 Run a 100,000-row smoke test:
@@ -127,7 +127,7 @@ reproducible command in the repository.
 ## Clean-Checkout Verification
 
 - [ ] Clone the repository into a new directory.
-- [ ] Install dependencies from `Requirements.txt`.
+- [ ] Install dependencies from `requirements.txt`.
 - [ ] Obtain the data using only the instructions above.
 - [x] Run the inspection command successfully.
 - [x] Confirm no complete dataset files are tracked by Git.

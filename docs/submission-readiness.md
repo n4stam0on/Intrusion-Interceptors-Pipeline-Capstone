@@ -1,51 +1,47 @@
 # Thursday submission readiness
 
-Target: Thursday, December 3, 2026. Updated December 1.
-Check only with linked evidence. Instructor requirements take precedence.
+Updated December 1, 2026. The teammate's [final audit](final-audit-dec1.md) records
+Thursday December 3, 3:20 PM, G014, with a 20-minute total slot including setup,
+talk, Q&A and disconnect. No human rehearsal or submission is claimed.
 
-## Technical work completed
+## Completed technical evidence
 
-- [x] Integrate PRs #45–#52, preserving training-only feature selection and original contribution evidence.
-- [x] Verify the five source hashes and six logical-data hashes; recorded split is 95,120 / 23,781 / 27 features.
-- [x] Save RF predictions, per-class metrics and labeled confusion-matrix CSV/PNG.
-- [x] Record 23,767 correct predictions, 14 errors and 99.941129% accuracy separately from the paper comparison.
-- [x] Run SHAP/LIME with model/data provenance and save global, class-level and local outputs.
-- [x] Pin the completion environment and pass twelve unit tests on integrated main commit `1791a8da5abc392da98e9ec5005a5438965ee17c`.
-- [x] Commit the repeatable demo runner, real terminal-output recording and offline backup.
-- [x] Prepare the [editable ten-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb), contribution overview and next-experiment explanation.
-- [x] Prepare a proposed [speaking plan](team-presentation-handoff.md). Its original eleven-minute schedule is provisional: the teammate-reported approximately 109-second full run exceeds the planned 60-second demo slot. Revise and rehearse before accepting the timing.
-- [x] Refresh all eleven Wiki content pages and label older evidence snapshots historical.
+- [x] PRs #45–#52 merged, preserving original contributions and training-only feature selection.
+- [x] Twelve tests passed on integrated main `1791a8d`; the clean Windows run at `6bdf5cb5ee1c3166d77bbf4bfde3b588bfe2d28d` also passes twelve.
+- [x] Data rebuild: 95,120 train / 23,781 test / 27 features; five source hashes and six logical baseline hashes checked.
+- [x] RF predictions, per-class metrics and labeled matrix saved: 23,767 correct, 14 errors, 99.941129% accuracy.
+- [x] SHAP/LIME outputs retain model/data/metrics provenance and global, class and local summaries.
+- [x] Completion dependencies pinned; Windows fix removes obsolete uppercase Requirements.txt, retaining lowercase requirements.txt.
+- [x] [Clean Windows execution](../results/kien-dec1-verification/README.md) records eight successful commands in **97.969 seconds**, excluding installation, with a clean working tree.
+- [x] [Full-paper review](paper-parameter-review.md) documents pages, PDF fingerprint, RF/Table 2 and Figure 4 discrepancy. Owner/reviewer acceptance remains pending.
+- [x] [Canonical report](final-reproduction-report.md), [verification addendum](reproduction-report.md), [editable ten-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb) and proposed [speaking plan](team-presentation-handoff.md) prepared.
+- [x] Eleven Wiki content pages refreshed and older snapshots labeled historical; final sign-off remains pending.
+- [x] UIW-PMD connection and Activity/Analytics inspection recorded in the teammate audit; not confirmation of all Project custom fields.
 
-The [consolidated report](final-reproduction-report.md) links the current
-evidence. Its full-paper parameter check and human acceptance still need
-completion. The committed demo recording is AI-run terminal evidence, not
-a human rehearsal or narrated screen recording. Recorded runtime commits and
-dirty-tree states must remain visible rather than relabeled as later commits.
+Execution is Codex-assisted and author-side, not independent teammate acceptance
+or human rehearsal. Executed source, evidence publication and historical dirty
+recordings retain separate provenance.
 
-## Remaining work in order
+## Remaining acceptance and delivery, in order
 
-1. [ ] **#19 / #6 — successful teammate evidence:** attach the run already reported by the coordinator, including identity, source commit, Python/packages, test output and real-data verifier. Do not count the App Control-blocked attempt as a pass.
-2. [ ] **#28 — full-paper source check:** review the team's paper PDF and record exact RF-setting citations, or explicitly identify settings as team choices/unverified. The publisher preview is insufficient for this check. Review the teammate-reported class-distribution discrepancy using exact paper counts/page references and matching preparation stages; the progress screenshot alone is not source evidence.
-3. [ ] **#14 / #8 — data and fidelity acceptance:** resolve the data-owner checkpoint dependencies and confirm the documented paper deviations; do not silently mark omitted paper steps implemented.
-4. [ ] **#43 — model-document approval:** model owner checks final interpretation, parameters, sampling and limitations against code/source.
-5. [ ] **#38 / #13 — contribution confirmations:** each member supplies dated authorship/review evidence and confirms their entry. Record substitutions and AI assistance accurately.
-6. [ ] **#30 — presentation agreement:** confirm deck access, speaking roles, instructor duration and a real rehearsal time.
-7. [ ] **#40 / #42 / #44 / #12 — rehearsal and delivery:** test on the presentation machine, time the complete talk, check live output and offline backup, and save actual rehearsal/recording evidence. Reconcile the reported 109-second run with the proposed 60-second demo slot; preserve the recording's actual source revision and clean/dirty state.
-8. [ ] **#37 / #10 — final consistency/sign-off:** reconcile the reviewed report, Wiki, slides and contribution records after the preceding decisions.
-9. [ ] **Submission owner:** verify Canvas slot/deadline, required recording format and all required links/files, then submit. No Canvas submission or instructor acceptance is claimed here.
-
-Tasks can progress in parallel. Dependency links control final closure, not
-whether teammates can practice or review available material.
+1. [ ] **#19 / #6 — independent verification:** actual verifier links their successful log with identity, commit, Python/packages, tests and real-data output. The reported existing log remains unlinked; Mia's App Control-blocked attempt is not a pass.
+2. [ ] **#28 / #14 / #8 — source and data acceptance:** review the full-paper findings and matching preparation stages. Figure 4 gives percentages, not exact counts; do not invent paper counts or the discrepancy's cause. Accept/disclose source, selection, encoding/scaling and unspecified RF-setting limitations.
+3. [ ] **#43 — model-document approval:** model owner reviews parameters, interpretation, explanation sampling and limitations against code/source.
+4. [ ] **#38 / #13 — contributions:** every member confirms their own dated evidence, review and substitutions, with AI assistance separate. Explain missing estimates honestly and verify actual Project status without inventing historical estimates.
+5. [ ] **#30 — presentation agreement:** confirm speakers, deck access, instructor slot and rehearsal time. Export the final coordinator deck to the repository, including the README contribution table and paper/result comparison. One auditor's inability to open Spaces does not establish the draft is absent.
+6. [ ] **#40 / #42 / #44 / #12 — rehearsal/delivery:** test live execution and offline playback on the presentation machine. The clean Windows recording is 97.969 seconds, not the historical roughly 109 seconds. Allow a proposed three-minute demo with transitions or disclose a shorter segment. Measure the full talk, setup, Q&A and disconnect within 20 minutes and save actual rehearsal evidence.
+7. [ ] **#37 / #10 — final sign-off:** review #53/#54 before merging, then reconcile report, Wiki, slides, contributions and issue evidence. No automatic merge or human sign-off is claimed.
+8. [ ] **Repository owner — instructor access:** verify the required cyberknowledge collaborator. The teammate audit reports it absent from the inspected list; no invitation is claimed here.
+9. [ ] **Submission owner:** verify Canvas deadline, recording format and required links/files, then submit and save receipt. No submission or instructor acceptance is claimed.
 
 ## Per-member immediate handoff
 
 | Member | Next action | Expected evidence |
 | --- | --- | --- |
-| Nastassja | Coordinate final report/slide review and collect confirmations | Reviewed report, #30 speaking confirmation, #38 contribution record |
-| Kien | Reconcile data acceptance and help verify the independent report | Final split/source hashes, resolved data checkpoint evidence |
-| Mia | Confirm evaluation interpretation and practice results section | Matrix/support review, actual results-section timing |
-| Yassin or explicitly agreed substitute | Finish source/model-doc check and practice RF/XAI section | #28 citations, #43 review, actual #44 rehearsal/recording |
+| Nastassja | Coordinate report/deck review and submission checks | Final deck export, #30 confirmation, #38 entry and delivery checklist |
+| Kien | Reconcile data acceptance and demonstrate clean run | Stage-specific counts/source hashes and measured demo timing |
+| Mia | Review evaluation and practice results section | Matrix/support review and actual speaking time |
+| Yassin or agreed substitute | Review source/model documents and practice RF/XAI | #28/#43 acceptance and actual #44 rehearsal evidence |
 
-Official-archive equivalence remains unverified. Retain that limitation unless
-evidence resolves it. Do not infer exact reproduction or new-network
-generalization from the high same-holdout accuracy.
+Tasks can progress in parallel; dependencies control closure. Use existing issues.
+Official-archive equivalence and independent-capture generalization remain unresolved.

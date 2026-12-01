@@ -1,3 +1,5 @@
+> **December 1 integration:** PRs #49/#45 and #46 are merged. This page preserves the original completion-run evidence. For the later 12-test Windows run and current source review, see [execution record](../results/kien-dec1-verification/README.md) and [final audit](final-audit-dec1.md).
+
 # Model completion and review evidence
 
 Executed December 1, 2026 by Codex on Nastassja's request. This is AI-run evidence,
