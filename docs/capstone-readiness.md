@@ -1,3 +1,5 @@
+> **December 1 update:** This is a historical November 17 audit. PRs #45–#52 are now merged. Use [current final audit](final-audit-dec1.md), [submission checklist](submission-readiness.md) and [reproduction report](reproduction-report.md) for current status, 12 tests, source-paper findings and the December 3 presentation slot.
+
 # Capstone readiness audit — November 17, 2026
 
 This is an evidence-based status record, not instructor acceptance or permission

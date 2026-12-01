@@ -26,8 +26,12 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 - PR #49's durable outputs and provenance checks are merged through PR #45
 - PR #48's evaluation documentation, dashboard and retrospective majority reference are merged
 - The recorded Random Forest accuracy is 99.9411%; this is the team result, not the paper's 99.99% result
-- Ten synthetic tests and the full-data verifier passed on integrated main on December 1
+- Twelve tests, the full-data verifier, RF, SHAP and LIME passed on integrated main source on December 1 (AI-assisted execution)
 - Independent teammate evidence, final Wiki/report consistency, contribution confirmations and presentation rehearsal still need their final records
+
+## Final delivery — December 3
+
+Our slot is **Thursday December 3, 3:20 PM, G014**, with **20 minutes total** for setup, talk, Q&A and disconnect. Use the [current reproduction report](docs/reproduction-report.md), [full-paper citation review](docs/paper-parameter-review.md), [final audit](docs/final-audit-dec1.md) and [submission checklist](docs/submission-readiness.md). All final materials must be in the repository by December 3.
 
 ## Documentation
 

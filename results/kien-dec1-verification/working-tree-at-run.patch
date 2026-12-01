@@ -1,0 +1,19 @@
+diff --git a/Requirements.txt b/Requirements.txt
+index b33551b..e4ee36b 100644
+--- a/Requirements.txt
++++ b/Requirements.txt
+@@ -1,11 +1,2 @@
+-pandas
+-numpy
+-scikit-learn
+-matplotlib
+-seaborn
+-jupyter
+-ipykernel
+-xgboost
+-shap==0.51.0
+-lime==0.2.0.1
+-joblib
+\ No newline at end of file
++# Python 3.12 completion environment. Keep historical lockfiles separate.
++-r requirements-completion.txt

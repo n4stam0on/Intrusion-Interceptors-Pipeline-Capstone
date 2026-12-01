@@ -1,3 +1,5 @@
+> **Current December 1 checkpoint:** [Final audit](final-audit-dec1.md), [reproduction report](reproduction-report.md), [full-paper citations](paper-parameter-review.md), [12-test end-to-end evidence](../results/kien-dec1-verification/README.md), and [submission checklist](submission-readiness.md) supersede historical pending-merge notes below.
+
 # Project Documentation
 
 Owner: Nastassja Monreal — Documentation Lead. Supports #6, #8, #10, #13, #19, #20, #29, #37, and #38.

@@ -1,0 +1,43 @@
+{
+  "logical_arrays_match_prior_baseline": {
+    "X_train": true,
+    "X_test": true,
+    "y_train": true,
+    "y_test": true,
+    "feature_names": true,
+    "class_names": true
+  },
+  "explanation_provenance": {
+    "shap": {
+      "model_sha256": true,
+      "data_bundle_sha256": true,
+      "training_metrics_sha256": true
+    },
+    "lime": {
+      "model_sha256": true,
+      "data_bundle_sha256": true,
+      "training_metrics_sha256": true
+    }
+  },
+  "artifact_sha256": {
+    "initial-run-manifest.json": "3a10625479edd8dbacc3f247ea810dd020c1a279199b16e2dc0d334623cdfb97",
+    "lime/lime_explanations.csv": "05f1c1a2b103982641bfbe7afe6d5b6b4afef205460712ada3ed4b31001bee85",
+    "lime/run_config.json": "4f95bb0481b2324e6fe993af476fdd0cb1ff90d26739062fad5b6d174958d865",
+    "manifest.json": "fa04cbf9412ed313b4e30b12c32328cc47d1f2d7f1467acb0437c742ddd3a4bd",
+    "pip-freeze.txt": "976fb10d85e5b789c8b2f1ed1c04a51081de5e5c45f70fbfbaa1486a7c90acfb",
+    "playback.html": "20690b72c43abd645a3798dbd5d18bb54ca1af3c23c7163ae20e17c1b91915b3",
+    "random_forest/classification_report.csv": "4ec7b658cba3001cca554d724e86d11b12939e35c56cd58e27fd010c5de98a34",
+    "random_forest/confusion_matrix.csv": "c64ea2dd824ff5e27251493ab499ce3e597b62aca05ba347bd803c6cd83bb7c2",
+    "random_forest/confusion_matrix.png": "039c9253f22db9d38aba50ee015bb8cf9a3af51b928ec3303b659560069642a0",
+    "random_forest/metrics.json": "bab46c8572e2f83cc348069d7205186e7cf16c88a1b434cef3820026541fa99f",
+    "random_forest/predictions.csv": "5fb79c5916a8a393da61716c84ad60552b8cbb1a15078cfa30ebbf8f6ec55ce0",
+    "run-results/data-verification.json": "6cbfb05e51105db54427484041b7442a9f21e74f15cb0832c9107cc7abe707df",
+    "session.cast": "c1a0299fc80bd0c94189ecd7d043913ad1ef0fa9b71b3043e8b9dca6f25ae467",
+    "shap/class_feature_importance.csv": "262b14c0c03a97da0c6ddc7c6b336ca0b99e74522985ccbb2dba5f3fb894d165",
+    "shap/feature_importance.csv": "b858aa8ab5dcd673e79cf393ae0721d5a9dad86b93d91ec528bb1371c91bb38e",
+    "shap/feature_importance.png": "94e1a1121f72dc61defc1881613156b4b665dd51964965682915a9e5ce954781",
+    "shap/run_config.json": "05f99373cb42a6b5533ff6880a194ecb24fdc8fa119191a45ee784acfc765925",
+    "transcript.txt": "23edff085d5fdf729d57c389e058ef4a5dd95a1343b0ea226952d649cabcd7fa",
+    "working-tree-at-run.patch": "53ddcd2dcf4288a48d900684b345dd2f93a42acdd0bf0e2a68ac360c8b25b769"
+  }
+}

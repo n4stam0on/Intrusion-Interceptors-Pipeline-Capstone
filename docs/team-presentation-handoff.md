@@ -29,7 +29,14 @@ human rehearsal. The AI-recorded run in #51 took 37.379 seconds.
 | 8:30–9:30 | Live command / disclosed backup | Kien | 60 sec |
 | 9:30–11:00 | 10: Limits, reproducibility and closing | Nastassja | 90 sec |
 
-Q&A is outside these eleven minutes unless the instructor says otherwise.
+The instructor announcement assigns a 20-minute total slot, including setup,
+Q&A and disconnect. The eleven-minute talk must fit inside it. The December 1
+Windows full run took about 109 seconds, so its complete execution cannot fit
+the one-minute demo line above. Either allocate about three minutes to the full
+clean-checkout demo (a 13-minute talk total) or explicitly disclose a shorter
+segment and use the full recording as backup. Rebalance speaking time with the
+coordinator. A proposed 13-minute version leaves 1 minute setup, 4 minutes Q&A,
+1 minute disconnect and 1 minute contingency. Measure the actual human run.
 The demonstration is a presentation role, not an attribution of model authorship
 to Kien. The contribution log continues to credit the original work separately.
 
@@ -64,7 +71,8 @@ from AI-assisted completion and execution checks.
 
 “We do not claim an identical reproduction of the paper's pipeline. We removed
 IP fields and omitted Min-Max scaling. We document those differences instead
-of presenting them as paper requirements. We also used a random stratified
+of presenting them as paper requirements. Paper Figure 4 also shows different class proportions from our prepared data.
+We also used a random stratified
 holdout, which cannot establish performance on a new network or capture session.
 
 “A useful next fidelity experiment would hold the partition fixed and compare
