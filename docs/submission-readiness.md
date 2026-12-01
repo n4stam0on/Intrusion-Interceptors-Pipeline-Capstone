@@ -1,41 +1,51 @@
 # Thursday submission readiness
 
-Target: Thursday, December 3, 2026. Updated December 1. Check only with linked evidence. Proposed responsibilities follow existing roles and require team confirmation.
+Target: Thursday, December 3, 2026. Updated December 1.
+Check only with linked evidence. Instructor requirements take precedence.
 
-## Completed evidence
+## Technical work completed
 
-- [x] RF rerun with durable predictions, per-class metrics and labeled confusion matrix in [PR #49](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/49).
-- [x] Full-data verifier matches the five source hashes and six logical-data hashes.
-- [x] SHAP/LIME rerun with recorded input/model provenance.
-- [x] Ten synthetic tests pass locally and the GitHub Actions synthetic-test job succeeds on run 46688992770.
-- [x] [Editable 10-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb) includes speaker notes and actual outputs.
-- [x] Documentation index and presentation run sheet reflect this evidence.
+- [x] Integrate PRs #45–#52, preserving training-only feature selection and original contribution evidence.
+- [x] Verify the five source hashes and six logical-data hashes; recorded split is 95,120 / 23,781 / 27 features.
+- [x] Save RF predictions, per-class metrics and labeled confusion-matrix CSV/PNG.
+- [x] Record 23,767 correct predictions, 14 errors and 99.941129% accuracy separately from the paper comparison.
+- [x] Run SHAP/LIME with model/data provenance and save global, class-level and local outputs.
+- [x] Pin the completion environment and pass twelve unit tests on integrated main commit `1791a8da5abc392da98e9ec5005a5438965ee17c`.
+- [x] Commit the repeatable demo runner, real terminal-output recording and offline backup.
+- [x] Prepare the [editable ten-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb), contribution overview and next-experiment explanation.
+- [x] Prepare the balanced proposed [speaking plan](team-presentation-handoff.md): eleven minutes including demo, 2:45 per member.
+- [x] Refresh all eleven Wiki content pages and label older evidence snapshots historical.
 
-These are AI-assisted execution/documentation records. PRs #46, #49/#45 and
-#48 merged December 1. Main commit `4f3d5a7` passed all ten synthetic tests and
-the full-data verifier. Successful whole-pipeline final-main execution,
-teammate attestation and rehearsal remain separate requirements.
+The [consolidated report](final-reproduction-report.md) links the current
+evidence. Its full-paper parameter check and human acceptance still need
+completion. The committed demo recording is AI-run terminal evidence, not
+a human rehearsal or narrated screen recording. Recorded runtime commits and
+dirty-tree states must remain visible rather than relabeled as later commits.
 
-## Ordered remaining checklist
+## Remaining work in order
 
-1. [ ] Independent reviewer: attach the successful verification evidence reported by the coordinator, including commit, versions and output. A Windows App Control-blocked attempt is not a pass.
-2. [x] Reconcile #46 preprocessing with #49 and integrate #49 through #45 without replacing the training-only selection fix.
-3. [x] Reconcile #48's metrics/class supports and 14-error matrix, update the historical missing-matrix note, and preserve the retrospective reference label. Mia should still confirm the final presentation interpretation.
-4. [x] Integrate #46, then #49 into the model branch, then #45 and #48 into main. Preserve all contribution records. Documentation #47 is the remaining integration PR at this checkpoint.
-5. [ ] Independent reviewer: run the entire integrated pipeline at the final commit. Preserve versions, verifier report, metrics and explanation hashes.
-6. [ ] Nastassja + another documentation reviewer: reconcile #47 with final code, README, Wiki and report. Retain mirror-provenance and preprocessing limitations.
-7. [ ] Every member: confirm contribution evidence in #38. Do not attribute AI execution as a teammate's independent run.
-8. [ ] Team: confirm slide access, speaking roles and instructor-required duration. Rehearse the full presentation, including demo and transitions.
-9. [ ] Demo presenter: record a backup, test it on the presentation machine, and keep saved matrix/metrics/explanations available.
-10. [ ] Submission owner: verify instructor-required files and links, inspect the final submission, and submit through the required course location.
+1. [ ] **#19 / #6 — successful teammate evidence:** attach the run already reported by the coordinator, including identity, source commit, Python/packages, test output and real-data verifier. Do not count the App Control-blocked attempt as a pass.
+2. [ ] **#28 — full-paper source check:** review the team's paper PDF and record exact RF-setting citations, or explicitly identify settings as team choices/unverified. The publisher preview is insufficient for this check.
+3. [ ] **#14 / #8 — data and fidelity acceptance:** resolve the data-owner checkpoint dependencies and confirm the documented paper deviations; do not silently mark omitted paper steps implemented.
+4. [ ] **#43 — model-document approval:** model owner checks final interpretation, parameters, sampling and limitations against code/source.
+5. [ ] **#38 / #13 — contribution confirmations:** each member supplies dated authorship/review evidence and confirms their entry. Record substitutions and AI assistance accurately.
+6. [ ] **#30 — presentation agreement:** confirm deck access, speaking roles, instructor duration and a real rehearsal time.
+7. [ ] **#40 / #42 / #44 / #12 — rehearsal and delivery:** test on the presentation machine, time the complete talk, check live output and offline backup, and save actual rehearsal/recording evidence.
+8. [ ] **#37 / #10 — final consistency/sign-off:** reconcile the reviewed report, Wiki, slides and contribution records after the preceding decisions.
+9. [ ] **Submission owner:** verify Canvas slot/deadline, required recording format and all required links/files, then submit. No Canvas submission or instructor acceptance is claimed here.
+
+Tasks can progress in parallel. Dependency links control final closure, not
+whether teammates can practice or review available material.
 
 ## Per-member immediate handoff
 
-| Member | Next action | Evidence |
+| Member | Next action | Expected evidence |
 | --- | --- | --- |
-| Nastassja | Coordinate final documentation review, confirm slide roles, rehearse opening/closing | Reviewed #47, final Wiki/report links, rehearsal log |
-| Kien | Review preprocessing integration and help independent verifier run | Exact final commit and hash report |
-| Mia | Validate metrics/matrix against predictions and reconcile #48 | Per-class totals, error counts, reviewed evaluation |
-| Yassin or explicitly agreed substitute | Review RF/SHAP/LIME provenance and rehearse model/demo | Final-model outputs and demo recording |
+| Nastassja | Coordinate final report/slide review and collect confirmations | Reviewed report, #30 speaking confirmation, #38 contribution record |
+| Kien | Reconcile data acceptance and help verify the independent report | Final split/source hashes, resolved data checkpoint evidence |
+| Mia | Confirm evaluation interpretation and practice results section | Matrix/support review, actual results-section timing |
+| Yassin or explicitly agreed substitute | Finish source/model-doc check and practice RF/XAI section | #28 citations, #43 review, actual #44 rehearsal/recording |
 
-If a substitute takes a task, record the actual author/reviewer and preserve previous contributions. Official-archive equivalence remains unverified, so retain the stated Kaggle mirror limitation unless evidence resolves it.
+Official-archive equivalence remains unverified. Retain that limitation unless
+evidence resolves it. Do not infer exact reproduction or new-network
+generalization from the high same-holdout accuracy.
