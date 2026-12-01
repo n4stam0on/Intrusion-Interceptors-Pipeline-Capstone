@@ -119,7 +119,7 @@ outputs to exact model/data/metrics hashes.
 
 ## Reproducibility and evidence boundaries
 
-Python 3.12.14 with the completion dependency pins ran the data verifier,
+The earlier Linux execution used Python 3.12.14 with the completion dependency pins and ran the data verifier,
 training and explanations successfully. The verifier checks five source-file
 hashes, repeat builds, six logical-array/name hashes, finite values and
 partition separation. Synthetic tests check code behavior and cannot alone
@@ -136,6 +136,14 @@ from main 6aad99b with the recorder/tests added locally, and its manifest
 discloses a dirty tree and recorder hash. The earlier stored RF metrics also
 disclose their own runtime source and dirty-tree status. Do not relabel either
 as a clean execution of the later publication commit.
+
+The later Windows run at `6bdf5cb` uses Python 3.12.10 with the same direct
+completion pins, removes the case-colliding legacy dependency filename and
+records a clean worktree. It passes all 12 tests and the full data/RF/SHAP/LIME
+pipeline in 97.969 seconds, with six baseline logical hashes and explanation
+provenance checked. See [Kien's execution record](../results/kien-dec1-verification/README.md).
+This supersedes the older recording for a clean-source Windows demonstration;
+installation was prepared beforehand and is not captured in that recording.
 
 To create a new isolated recording from a checkout with locally obtained raw data:
 
@@ -171,7 +179,7 @@ Kien leads preprocessing, Mia leads evaluation, and Yassin leads RF/SHAP/LIME.
 Role summaries do not substitute for individual evidence or team confirmation.
 
 Before final submission, attach the teammate's reported successful verification,
-complete #28's full-paper source check and #43's model-document review,
+review the supplied #28 full-paper findings and complete #43's model-document review,
 collect contribution confirmations, confirm speaking roles/deck access,
 rehearse on the presentation machine, and verify instructor/Canvas requirements.
 The AI terminal recording is not a human rehearsal or narrated screen recording.
