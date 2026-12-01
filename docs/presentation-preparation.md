@@ -1,21 +1,21 @@
 # Presentation outline, speaking notes, and rehearsal plan
 
-Prepared November 17, 2026 by Nastassja Monreal (documentation coordination). Supports #9, #12, #30, #37, #38. This is a working presentation script, not completed slides or rehearsal evidence. Proposed roles and timing require team agreement. The instructor’s required duration takes precedence over this suggested ten-minute plan.
+Updated December 1, 2026 by Nastassja Monreal (documentation coordination). Supports #9, #12, #30, #37, #38. A 10-slide editable draft now exists. This document is preparation evidence, not rehearsal evidence. [Open the deck](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb). Proposed roles and timing require team agreement. The instructor’s required duration takes precedence over this suggested ten-minute plan.
 
 ## Slide-by-slide outline
 
-| Slide | On-slide content | Proposed speaker | Budget | Evidence |
-| --- | --- | --- | --- | --- |
-| 1. Intrusion Interceptors | XMID-MQTT reproduction, MQTT-IoT-IDS2020 Bi-flow, Random Forest | Nastassja | 30 sec | README and methodology-map.md |
-| 2. Reproduction question | Compare the RF Bi-flow experiment with Table 2’s 99.99% accuracy | Nastassja | 45 sec | methodology-map.md and paper Table 2 |
-| 3. Dataset and classes | Five Bi-flow files, normal/scan_A/scan_sU/sparta/mqtt_bruteforce | Kien | 60 sec | dataset-and-access.md and dataset-verification.md |
-| 4. Data preparation | 95,120 train, 23,781 test, 27 features, stratified 80/20, seed 42 | Kien | 75 sec | PR #46 verification reports and preprocessing code |
-| 5. Random Forest | 100 trees, seed 42, training and prediction steps | Yassin | 60 sec | PR #45 code and reproducibility record |
-| 6. Evaluation | 99.9411% team accuracy, 14 errors, per-class results, labeled confusion matrix when available | Mia | 75 sec | PR #48 baseline_evaluation.md and saved model evidence |
-| 7. Paper comparison | Paper 99.99%, team 99.9411%, difference about 0.0489 percentage points | Mia | 45 sec | Table 2 and the recorded team metrics |
-| 8. Explainability | One verified SHAP figure and one verified LIME example, labeled by class/sample | Yassin | 60 sec | PR #45 explainability artifacts |
-| 9. Reproducibility demonstration | Show branch/commit, tests, verifier report and model output | Kien/Yassin | 90 sec | Actual successful run or explicitly labeled saved output |
-| 10. Limitations and next steps | Preprocessing deviations, random-holdout limits, open verification gates | Nastassja | 60 sec | preprocessing-decisions.md, docs audit, PR discussions |
+| Slide | Content in saved draft | Proposed speaker | Budget |
+| --- | --- | --- | --- |
+| 1 | Intrusion Interceptors and recorded result | Nastassja | 30 sec |
+| 2 | Paper, dataset, representation and Table 2 scope | Nastassja | 45 sec |
+| 3 | Data preparation, dimensions and deviations | Kien | 75 sec |
+| 4 | Random Forest and data verification | Yassin, with Kien for verifier questions | 75 sec |
+| 5 | Recorded evaluation metrics | Mia | 60 sec |
+| 6 | Labeled confusion matrix and 14 errors | Mia | 60 sec |
+| 7 | Paper comparison and limits | Mia | 45 sec |
+| 8 | SHAP global explanation, 50 selected examples | Yassin or agreed substitute | 60 sec |
+| 9 | LIME local error example, record 4864 | Yassin or agreed substitute | 60 sec |
+| 10 | Reproducibility, limitations and remaining work | Nastassja | 90 sec |
 
 The suggested total is ten minutes. Keep questions outside this estimate unless the instructor includes them.
 
@@ -47,14 +47,15 @@ Before presenting, replace the remaining-check sentence with the actual current 
 
 “The value is close to the paper’s reported accuracy, but the preprocessing differs and the split may differ. We report the result and those limitations rather than treating numerical closeness as proof of an exact reproduction.”
 
-## Evidence to collect before slide assembly
+## Evidence and presentation readiness
 
-- [ ] Mia supplies a readable metrics table and labeled confusion matrix. PR #48 currently identifies the saved matrix as missing.
-- [ ] Yassin selects a SHAP plot and LIME example and records model/input provenance.
-- [ ] Kien supplies successful verifier output, package versions, split dimensions, and hash comparison.
-- [ ] Independent tester supplies the six-test output and real-data report.
+- [x] Metrics table and labeled confusion matrix exist from the executed RF run in PR #49 and appear in slides 5–6. Mia should review them.
+- [x] SHAP figure and LIME error example with recorded provenance exist in PR #49 and slides 8–9. Model speaker should review them.
+- [x] AI-run verifier output, versions, dimensions, and hash comparisons are saved in PR #49. This does not replace independent human review.
+- [ ] Independent human tester supplies successful test output and the real-data report. Completion branch now has 10 tests, including the original six preprocessing tests.
 - [ ] Each speaker reviews the proposed section and confirms the timing in #30.
-- [ ] Nastassja adds the final deck link and reconciles slide claims with the Wiki.
+- [x] Editable draft deck linked above with evidence and source notes.
+- [ ] Reconcile final slide claims with the Wiki after integration and confirm every teammate can open the deck.
 
 ## Demonstration run sheet
 
@@ -68,9 +69,18 @@ python -m unittest discover -s tests -v
 python src/verify_prepared_data.py --input-dir data/raw/kaggle-replication --report results/independent-data-verification.json
 ```
 
-Expected evidence is six passing tests followed by the separate verifier’s PASS with 95,120 train rows, 23,781 test rows, and 27 features. Unit tests use synthetic data and cannot establish those real-data dimensions by themselves. Keep the five raw CSVs outside Git.
+Expected evidence on PR #49 is ten passing tests followed by the separate verifier’s PASS with 95,120 train rows, 23,781 test rows, and 27 features. Unit tests use synthetic data and cannot establish those real-data dimensions by themselves. Keep the five raw CSVs outside Git.
 
-The model lead must copy the exact tested model/SHAP/LIME commands from the final code and rehearse them before the demo. This plan does not assert those commands have been run.
+The following commands completed in the December 1 AI-assisted run on the completion branch. A human presenter still needs to rehearse them on the presentation machine:
+
+```bash
+python src/preprocess_dataset.py --input-dir data/raw/kaggle-replication --no-csv
+python src/train_random_forest.py
+python src/explain_shap.py
+python src/explain_lime.py
+```
+
+Use `requirements-completion.txt` from PR #49 for the tested package versions. Raw data, generated model files and LIME HTML remain outside Git. Only load locally generated trusted joblib files.
 
 ### Backup procedure
 
