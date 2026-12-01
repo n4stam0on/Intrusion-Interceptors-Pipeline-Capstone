@@ -72,6 +72,18 @@ with (output_dir / "run_config.json").open("w", encoding="utf-8") as handle:
 
 importance.to_csv(output_dir / "feature_importance.csv", index=False)
 
+# Explain each model output over the same 50 class-balanced test records.
+# This is output-class attribution, not a full-population estimate.
+class_rows = []
+for class_id, class_name in enumerate(data["class_names"].tolist()):
+    class_importance = np.abs(shap_values.values[:, :, class_id]).mean(axis=0)
+    class_rows.extend({"output_class": class_name, "feature": feature,
+                       "mean_absolute_shap": float(value)}
+                      for feature, value in zip(feature_names, class_importance))
+pd.DataFrame(class_rows).sort_values(
+    ["output_class", "mean_absolute_shap"], ascending=[True, False]
+).to_csv(output_dir / "class_feature_importance.csv", index=False)
+
 # 8. Create a chart of the 15 most important features
 top_features = importance.head(15).sort_values("importance")
 

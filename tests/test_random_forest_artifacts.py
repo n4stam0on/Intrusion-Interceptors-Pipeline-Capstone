@@ -31,6 +31,10 @@ class ModelArtifactsTests(unittest.TestCase):
             self.assertEqual(process.returncode, 0, process.stderr)
             metrics = json.loads((root / "out/metrics.json").read_text())
             self.assertEqual(metrics["class_names"], NAMES)
+            self.assertEqual(metrics["model_parameters"]["n_estimators"], 100)
+            self.assertEqual(metrics["model_parameters"]["random_state"], 42)
+            self.assertEqual(metrics["model_parameters"]["n_jobs"], -1)
+            self.assertIn("criterion", metrics["model_parameters"])
             self.assertEqual(sum(map(sum, metrics["confusion_matrix_rows_true_columns_predicted"])), 20)
             with (root / "out/predictions.csv").open() as handle:
                 rows = list(csv.DictReader(handle))

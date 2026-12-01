@@ -40,6 +40,21 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 - [Executed model and explanation evidence](docs/model-completion.md)
 - [Ordered submission checklist](docs/submission-readiness.md)
 - [Presentation and demo preparation](docs/presentation-preparation.md)
+- [Final model and explainability configuration](docs/model-and-explainability.md)
+- [Issue execution order and blockers](docs/issue-execution-order.md)
+
+## Contribution overview
+
+| Member | Original role and linked work |
+| --- | --- |
+| Nastassja Monreal | Documentation/coordination, #47, #18–#20, #29–#30, #37–#38 |
+| Kien Nguyen | Dataset/preprocessing, #5, #16, #46 and separate #48 follow-up |
+| Mia Gonzalez | Evaluation/dashboard, #48, #24–#26 and blocked review attempt |
+| Yassin Khodir | RF/SHAP/LIME, #45, #17, #28, #35–#36, #43–#44 |
+
+Codex-assisted completion and validation are separately disclosed in
+CONTRIBUTIONS.md. This table describes evidenced work, not agreed grading credit
+or confirmation that every member rehearsed or independently verified the code.
 
 ## Reproduction Reminder
 

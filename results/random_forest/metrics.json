@@ -1,8 +1,29 @@
 {
-    "executed_at_utc": "2026-12-01T15:27:18.760537+00:00",
+    "executed_at_utc": "2026-12-01T17:32:51.301354+00:00",
     "accuracy": 0.9994112947310878,
     "n_estimators": 100,
     "random_state": 42,
+    "model_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
     "train_rows": 95120,
     "test_rows": 23781,
     "feature_count": 27,
@@ -126,7 +147,7 @@
             2900
         ]
     ],
-    "training_seconds": 1.4196358299999474,
+    "training_seconds": 1.5564983120000306,
     "python": "3.12.14",
     "platform": "Linux",
     "packages": {
@@ -135,9 +156,9 @@
         "scikit-learn": "1.8.0",
         "joblib": "1.5.3"
     },
-    "git_commit": "f139e8bd7d84c1315284087b5b9683d9e14f0cb1",
+    "git_commit": "a3202c1ef57096ba539d870f68247d457b71059f",
     "working_tree_dirty": true,
-    "training_script_sha256": "d4023e2c90c3e045729f18dff43f4606651e624e08949f0f7b464575e36da015",
+    "training_script_sha256": "6b3c3772a92b931091a849e91b311343b623bda65fa1ba356c92f9a8d213d273",
     "data_bundle_sha256": "ee6f23c6bad1c49bedd5672f8286bc55401cf166ffc9083f6963a396ddf7ddd7",
     "model_sha256": "56f77402cb99e59b162bf9312b1b8d1af4482fbf92cc43cab1c0d9d64c76e6f7",
     "predictions_sha256": "0728ca956de3e1a16593edd2e4031d772edd18260e8da170488fb1d7205014b7",
