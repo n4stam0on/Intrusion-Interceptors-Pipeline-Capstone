@@ -1,4 +1,7 @@
-# XMID-MQTT Random Forest Bi-flow reproduction report
+# December 1 verification and source addendum
+
+This supplements the coordinator's [consolidated final report](final-reproduction-report.md)
+from PR #53. Keep that report as the main repository narrative.
 
 Updated December 1, 2026. Technical evidence is Codex-assisted and author-side;
 independent teammate acceptance, rehearsal and final submission are separate.

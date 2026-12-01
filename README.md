@@ -31,9 +31,12 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 
 ## Final delivery — December 3
 
-Our slot is **Thursday December 3, 3:20 PM, G014**, with **20 minutes total** for setup, talk, Q&A and disconnect. Use the [current reproduction report](docs/reproduction-report.md), [full-paper citation review](docs/paper-parameter-review.md), [final audit](docs/final-audit-dec1.md) and [submission checklist](docs/submission-readiness.md). All final materials must be in the repository by December 3.
+Our slot is **Thursday December 3, 3:20 PM, G014**, with **20 minutes total** for setup, talk, Q&A and disconnect. Use the [consolidated reproduction report](docs/final-reproduction-report.md), [full-paper citation review](docs/paper-parameter-review.md), [final audit](docs/final-audit-dec1.md) and [submission checklist](docs/submission-readiness.md). All final materials must be in the repository by December 3.
 
 ## Documentation
+
+- [Coordinator's consolidated final report](docs/final-reproduction-report.md)
+- [December 1 verification and source addendum](docs/reproduction-report.md)
 
 - [Dataset and access](docs/dataset-and-access.md)
 - [Dataset verification](docs/dataset-verification.md)

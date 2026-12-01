@@ -34,6 +34,10 @@ Loading, cleaning, splitting and model handoff implementations are merged.
 The [full-paper review](paper-parameter-review.md) now supplies exact page
 references and identifies the additional Figure 4 class-distribution mismatch.
 
+The coordinator's PR #53 supplies the [canonical consolidated report](final-reproduction-report.md).
+PR #54 is stacked on that branch and adds the clean Windows run, source review
+and final tracking updates, preserving her report ownership and commit history.
+
 ## Remaining work and responsible roles
 
 | Remaining action | Suggested owner | Completion evidence |
