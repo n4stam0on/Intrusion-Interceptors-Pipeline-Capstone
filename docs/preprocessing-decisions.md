@@ -33,7 +33,7 @@ The current leakage-aware pipeline:
 
 1. loads the five MQTT-IoT-IDS2020 Bi-flow files;
 2. keeps the intended normal or attack rows for each scenario;
-3. creates the five-class `class` label;
+3. creates the five-class `target` label (saved separately as `y_train`/`y_test`);
 4. removes identifiers and the binary selection label;
 5. removes duplicates;
 6. performs a stratified 80/20 split with seed 42;
@@ -51,11 +51,14 @@ Random Forest decisions are based on feature thresholds and do not require featu
 - Current preprocessing description: [preprocessing.md](preprocessing.md)
 - Dataset verification: [dataset-verification.md](dataset-verification.md)
 - Data preparation implementation: PR #16
-- Final leakage-safe verification under review: PR #46
-- Random Forest and explainability under review: PR #45
+- Training-only selection and repeatable verification: PR #46 (merged)
+- Original Random Forest and explainability: PR #45 (merged); Nastassja handles remaining model review/demo after her takeover.
 
 ## Required reporting language
 
 Use wording such as: “The paper specifies X; our baseline uses Y because Z.” Never write that the paper specified seed 42, IP removal, no scaling, or 100 trees unless the cited paper text directly supports that statement.
 
-Issue #20 should remain open until PRs #45 and #46 are resolved and the final merged pipeline is checked against this record.
+PRs #45/#46 are merged and #20 is closed for its completed decision record.
+The final Kien-side review and limitations recommendation are in
+[kien-final-review-dec1.md](kien-final-review-dec1.md). Source equivalence and
+team acceptance under #8/#14 remain separate from implementation completion.

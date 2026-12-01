@@ -1,3 +1,5 @@
+> **Current Kien technical sign-off work:** [Final delegated data/documentation review](kien-final-review-dec1.md), including #39 corrections, #31 hashes and #38 attribution.
+
 > **Kien Thursday preparation:** [Personal checklist](kien-thursday-checklist.md) and [UIW-PMD contribution evidence](../results/uiw-pmd-dec1/README.md) include the actual dashboard export, screenshots and an explanation of missing story points.
 
 > **Current December 1 checkpoint:** [Final audit](final-audit-dec1.md), [reproduction report](reproduction-report.md), [full-paper citations](paper-parameter-review.md), [12-test end-to-end evidence](../results/kien-dec1-verification/README.md), and [submission checklist](submission-readiness.md) supersede historical pending-merge notes below.
