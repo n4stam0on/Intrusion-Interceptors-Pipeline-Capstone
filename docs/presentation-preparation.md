@@ -1,6 +1,11 @@
 # Presentation outline, speaking notes, and rehearsal plan
 
-Updated December 1, 2026 by Nastassja Monreal (documentation coordination). Supports #9, #12, #30, #37, #38. A 10-slide editable draft now exists. This document is preparation evidence, not rehearsal evidence. [Open the deck](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb). Proposed roles and timing require team agreement. The instructor’s required duration takes precedence over this suggested ten-minute plan.
+Updated December 1, 2026 by Nastassja Monreal (documentation coordination). Supports #9, #12, #30, #37, #38. A 10-slide editable draft now exists. This document is preparation evidence, not rehearsal evidence. [Open the deck](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb). Proposed roles and timing require team agreement. The instructor's required duration takes precedence over this proposed eleven-minute plan.
+
+The [team presentation handoff](team-presentation-handoff.md) now supplies
+four-member cue scripts, exact proposed timing, transitions, Q&A ownership,
+confirmation prompts and a blank actual-rehearsal record. It supersedes the
+earlier ten-minute budget, not the requirement for actual human rehearsal.
 
 ## Slide-by-slide outline
 
@@ -9,15 +14,18 @@ Updated December 1, 2026 by Nastassja Monreal (documentation coordination). Supp
 | 1 | Intrusion Interceptors and recorded result | Nastassja | 30 sec |
 | 2 | Paper, dataset, representation and Table 2 scope | Nastassja | 45 sec |
 | 3 | Data preparation, dimensions and deviations | Kien | 75 sec |
-| 4 | Random Forest and data verification | Yassin, with Kien for verifier questions | 75 sec |
+| 4 | Random Forest and data verification | Kien 30 sec, Yassin 45 sec | 75 sec |
 | 5 | Recorded evaluation metrics | Mia | 60 sec |
 | 6 | Labeled confusion matrix and 14 errors | Mia | 60 sec |
 | 7 | Paper comparison and limits | Mia | 45 sec |
 | 8 | SHAP global explanation, 50 selected examples | Yassin or agreed substitute | 60 sec |
 | 9 | LIME local error example, record 4864 | Yassin or agreed substitute | 60 sec |
+| Demo before 10 | Live command or disclosed saved backup | Kien | 60 sec |
 | 10 | Reproducibility, limitations and remaining work | Nastassja | 90 sec |
 
-The suggested total is ten minutes. Keep questions outside this estimate unless the instructor includes them.
+The proposed total is eleven minutes: 2 minutes 45 seconds per member, including
+demo time. Keep questions outside this estimate unless the instructor includes
+them. These budgets are not measured rehearsal results.
 
 ## Nastassja’s speaking notes
 

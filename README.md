@@ -40,6 +40,7 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 - [Executed model and explanation evidence](docs/model-completion.md)
 - [Ordered submission checklist](docs/submission-readiness.md)
 - [Presentation and demo preparation](docs/presentation-preparation.md)
+- [Four-member speaking plan and rehearsal handoff](docs/team-presentation-handoff.md)
 - [Final model and explainability configuration](docs/model-and-explainability.md)
 - [Issue execution order and blockers](docs/issue-execution-order.md)
 
