@@ -26,5 +26,6 @@ results/random_forest/*.joblib
 results/lime/*.html
 
 .venv-test/
+.venv-completion/
 
 results/reproducibility_backup/
