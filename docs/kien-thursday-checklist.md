@@ -1,3 +1,5 @@
+> **Latest Kien-side review:** [Final delegated technical review](kien-final-review-dec1.md) supplies #39 corrections, freshly rehashed #31 data evidence, factual #38 attribution and the #8/#14 limitations recommendation. PR #54 is merged. The recorded clean run had 12 tests; the current suite has 16 passing tests. Actual practice/device/availability fields remain unfilled.
+
 # Kien's remaining work before Thursday
 
 Presentation: **Thursday December 3, 2026, 3:20 PM, G014**. The team has 20 minutes
@@ -66,7 +68,7 @@ Suggested #38 confirmation, after you check the record:
 | #39 | Acceptance of the final documentation after review | Read the final reviewed report and resolve any data corrections |
 | #40 | Actual display readability and timed human demonstration | Complete the personal device/practice steps above and record results |
 | #14 / #8 | Team acceptance of fidelity gaps and method decisions | Keep source, distribution, IP/scaling and generalization limitations explicit |
-| #53 then #54 | Coordinator/reviewer acceptance and merge | Preserve the Windows filename fix; retarget #54 after #53 as appropriate |
+| New final-review corrections | Review and merge the small data-document fixes | Preserve the verified baseline and explicit fidelity limits |
 | Team presentation | Final deck export, roles, transitions, full timed rehearsal | Send the coordinator your cues and contribution screenshot |
 
 Shared #10/#12 do not mean all their unfinished work belongs to Kien. The team

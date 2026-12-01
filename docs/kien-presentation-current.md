@@ -25,14 +25,17 @@ Cues: **five files → select rows → deduplicate → separate answer → 27 in
 
 ## Verification half-slide — about 30 seconds
 
-“The current integrated source passes all twelve regression tests. The real-data
+“The recorded clean pipeline run passed twelve tests. The later integrated
+review adds four artifact-audit tests; all sixteen pass in the latest check. The real-data
 verifier rebuilds the split twice, checks the saved round-trip and duplicate
 separation, and matches all six logical hashes from the recorded baseline.
 The merged model rerun still gives 99.9411% accuracy. These saved checks were
 AI-assisted author-side runs. A different teammate's successful log still needs
 to be attached as independent verification.”
 
-Transition: “Yassin will explain the Random Forest configuration and model.”
+Transition: “Nastassja will explain the Random Forest configuration and model.”
+Her takeover changes the remaining speaking responsibility; Yassin retains
+authorship of his original model implementation.
 
 ## Demo cues — allocate time after a real rehearsal
 

@@ -78,4 +78,4 @@ Repeat the inspection command for all five files. The preprocessing run should p
 - Preprocessing record: [preprocessing.md](preprocessing.md)
 - Loading implementation: PR #5
 - Data-preparation implementation: PR #16
-- Final data verification under review: PR #46
+- Final data verification and training-only feature selection: PR #46 (merged)

@@ -42,8 +42,9 @@ The script performs the following checks and transformations in order:
    strict 28-feature comparison is required.
 
 No category encoding is needed after identifiers are removed: all retained
-features are numeric. No scaling is applied because Random Forest decisions are
-unchanged by monotonic feature scaling. Ports and packet/flag counts remain
+features are numeric. No scaling is applied in this recorded Random Forest baseline. This is a
+team implementation choice and differs from the paper-described Min-Max step;
+it is not evidence that two numerical implementations must behave identically. Ports and packet/flag counts remain
 discrete numeric values; inter-arrival-time and packet-length statistics remain
 continuous values.
 
@@ -79,7 +80,7 @@ not committed:
 - `preprocessing_metadata.json`: exact inputs, hashes, row counts, cleaning
   decisions, feature schema, class balance, and split settings.
 
-Yassin can load the compact bundle with:
+The model/evaluation leads can load the compact bundle with:
 
 ```python
 import numpy as np
