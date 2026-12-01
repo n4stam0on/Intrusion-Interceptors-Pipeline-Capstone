@@ -55,6 +55,12 @@ do not directly measure hours, agreed effort or grades. PMD's zero comments and
 100% on-time summary are not proof that no reviews occurred or that every course
 deadline was met. Its issue-status buckets can differ from Projects v2 statuses.
 
+GitHub separately lists four closed issues assigned to Kien: #1, #21, #22 and
+#23. Shared #1 has three assignees, while this dashboard export has a single
+assignee field and assigns it to Nastassja. This explains Kien's three-versus-four
+closed-issue difference without changing ownership. See the
+[checked contribution map](../../docs/kien-contribution-map.md).
+
 ## Reopen and demonstrate
 
 1. Open the official `git_project-dashboard.html` in a browser.

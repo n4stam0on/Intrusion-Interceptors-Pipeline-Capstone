@@ -19,6 +19,9 @@ for setup, talk/demo, Q&A and disconnect. All final deliverables are due that da
 These checks establish that artifacts exist. They do not claim that Kien
 personally rehearsed or that a different member independently verified the code.
 
+Your authored PRs, commit identity and the shared-issue dashboard discrepancy
+are checked in the [contribution map](kien-contribution-map.md).
+
 ## What you can finish personally now
 
 1. **Practice the data explanation aloud.** Use the 75-second dataset script and
