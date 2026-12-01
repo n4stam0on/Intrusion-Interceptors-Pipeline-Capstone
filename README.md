@@ -4,7 +4,7 @@ CIS 3370 Intrusion Detection Systems Capstone Project
 
 ## Project Goal
 
-Our team will reproduce the Random Forest intrusion-detection experiment from the XMID-MQTT research paper using the MQTT-IoT-IDS2020 Bi-flow dataset. We will evaluate the reproduced Random Forest model and compare its performance with the 99.99% Bi-flow accuracy reported in Table 2 of the paper. We will also use SHAP and LIME to examine and explain the model’s predictions.
+Our team will reproduce the Random Forest intrusion-detection experiment from the XMID-MQTT research paper using the MQTT-IoT-IDS2020 Bi-flow dataset. We will evaluate the reproduced Random Forest model and compare its performance with the 99.99% Bi-flow accuracy reported in Table 2 of the paper. We will also use SHAP and LIME to examine and explain the model's predictions.
 
 ## Experiment Scope
 
@@ -16,19 +16,35 @@ Our team will reproduce the Random Forest intrusion-detection experiment from th
 - **Reported Random Forest Bi-flow accuracy:** 99.99%
 - **Explainability methods:** SHAP and LIME
 
-The 99.16% Bi-flow result reported in Table 3 belongs to Linear SVM and is not the primary reproduction target for this project.
+The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primary reproduction target.
 
 ## Current Status
 
-- Repository created
-- Collaborators added
-- GitHub Project board created
-- Wiki pages created
-- Capstone proposal completed and submitted
-- XMID-MQTT paper selected
-- MQTT-IoT-IDS2020 Bi-flow dataset selected
-- Random Forest Table 2 reproduction target confirmed
-- M1 — Proposal & Research Selection completed
-- M2 — Dataset Preparation & Model Implementation in progress
-- Role-based sub-issues being created and assigned
-- Dataset loading and verification in progress
+- M1 — Proposal and research selection completed
+- Dataset loading and baseline preprocessing are on `main`
+- PR #46's training-only feature selection and full-data verifier are merged
+- PR #49's durable outputs and provenance checks are merged through PR #45
+- PR #48's evaluation documentation, dashboard and retrospective majority reference are merged
+- The recorded Random Forest accuracy is 99.9411%; this is the team result, not the paper's 99.99% result
+- Ten synthetic tests and the full-data verifier passed on integrated main on December 1
+- Independent teammate evidence, final Wiki/report consistency, contribution confirmations and presentation rehearsal still need their final records
+
+## Documentation
+
+- [Dataset and access](docs/dataset-and-access.md)
+- [Dataset verification](docs/dataset-verification.md)
+- [Environment setup](docs/environment-setup.md)
+- [Preprocessing implementation](docs/preprocessing.md)
+- [Preprocessing decisions and deviations](docs/preprocessing-decisions.md)
+- [Paper-to-repository methodology map](docs/methodology-map.md)
+- [Executed model and explanation evidence](docs/model-completion.md)
+- [Ordered submission checklist](docs/submission-readiness.md)
+- [Presentation and demo preparation](docs/presentation-preparation.md)
+
+## Reproduction Reminder
+
+Keep this chain consistent across code, issues, Wiki pages, reports, and slides:
+
+**XMID-MQTT → MQTT-IoT-IDS2020 → Bi-flow → preprocessing → 80/20 split → Random Forest → evaluation → compare with paper → SHAP/LIME**
+
+When the paper does not specify a choice, document it as a team decision instead of attributing it to the paper.
