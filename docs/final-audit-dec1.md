@@ -28,7 +28,9 @@ SHAP/LIME generation tied to the same model and data. Windows checkout exposed a
 and `requirements.txt`. The new review branch removes the obsolete uppercase
 file, keeping the existing lowercase completion pins. The initial manifest
 reports that checkout as dirty; the subsequent clean-worktree run at `6bdf5cb` passed all eight commands in
-97.969 seconds and both manifests report a clean working tree. All execution is author-side and AI-assisted.
+97.969 seconds. Its final recorder manifest and RF metrics report a clean
+working tree; the initial historical manifest reports a dirty checkout.
+All execution is author-side and AI-assisted.
 
 Loading, cleaning, splitting and model handoff implementations are merged.
 The [full-paper review](paper-parameter-review.md) now supplies exact page
@@ -62,7 +64,7 @@ discussion is not project verification.
 The instructor announcement supplied December 1 assigns **Thursday December 3,
 3:20 PM, G014**. All final deliverables are due December 3. The **20-minute slot
 includes setup, presentation, Q&A and disconnect**. A workable proposed budget
-is 1 minute setup + 11 minutes talk/demo + 6 minutes Q&A + 1 minute disconnect
+is 1 minute setup + 13 minutes talk/demo + 4 minutes Q&A + 1 minute disconnect
 + 1 minute contingency. This is not a rehearsed time.
 
 The [presentation rubric](https://uiwcyber.github.io/cis3370-public/capstone/capstone-presentation-rubric.html)

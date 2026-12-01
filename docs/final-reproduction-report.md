@@ -157,6 +157,28 @@ generated artifact locations and trusted-model loading.
 Historical Python 3.11/data-specific lockfiles represent separate environments
 and should not be layered into the completion environment.
 
+## Published findings and remaining acceptance
+
+The [full-paper review](paper-parameter-review.md) now supplies a PDF fingerprint
+and exact pages. Figure 4 on PDF p.7 gives 37.31% normal Bi-flow traffic, compared
+with 72.34% in our prepared data. These paper percentages are not exact counts.
+The review found no numeric RF tree/depth/seed recipe; our settings remain team
+choices, pending owner/reviewer acceptance in #28.
+
+For #14/#8, compare matching stages: raw files, selected rows, deduplicated
+records and train/test partitions. The discrepancy alone does not identify a
+cause or establish a dataset error. Official-source equivalence and the paper's
+selection/balancing steps remain unresolved.
+
+The published clean Windows manifest records **97.969 seconds**, excluding
+installation, at executed source `6bdf5cb5ee1c3166d77bbf4bfde3b588bfe2d28d`.
+Evidence publication `004f2387e9b520db9bec3e27b02b4db75a27f92a` is a
+different revision. The roughly 109-second initial run is historical, as is the
+separate 37.379-second recording with its own provenance. Reserve a proposed
+three-minute demo slot with transitions and measure on the actual presentation
+machine. No command recording constitutes a human rehearsal or another
+teammate's attestation.
+
 ## Interpretation and next experiments
 
 Close accuracy does not establish an identical reproduction. Known limits are

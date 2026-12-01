@@ -1,4 +1,4 @@
-> **December 1 update:** Use [current team-aligned Kien cues](kien-presentation-current.md). This November 17 seven-slide script is archived preparation. PR #46 is merged, the integrated suite has 12 tests, and the current full run takes about 109 seconds. Independent teammate logs still need linking.
+> **December 1 update:** Use [current team-aligned Kien cues](kien-presentation-current.md). This November 17 seven-slide script is archived preparation. PR #46 is merged, the integrated suite has 12 tests, and the final clean Windows recording takes 97.969 seconds excluding installation (the earlier roughly 109-second run is historical). Independent teammate logs still need linking.
 
 # Kien's dataset and preprocessing presentation
 

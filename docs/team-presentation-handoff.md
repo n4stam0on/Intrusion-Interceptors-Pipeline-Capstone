@@ -7,12 +7,14 @@ work. Any substitution requires agreement and accurate contribution attribution.
 
 [Editable 10-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb)
 
-## Proposed 11-minute run
+## Proposed 13-minute run — awaiting agreement and rehearsal
 
-This preserves the ten-slide deck and adds a one-minute demo before slide 10.
-Each member receives 2 minutes 45 seconds, including their allotted demo time.
-The demo runtime is machine-dependent, so this is a budget, not a measured
-human rehearsal. The AI-recorded run in #51 took 37.379 seconds.
+This preserves the ten-slide deck and reserves three minutes for demo/transitions.
+Nastassja, Mia and Yassin each have 2:45; Kien has 4:45 including the demo.
+This is not equal speaking time and requires agreement or rebalancing. The clean
+Windows command recording took 97.969 seconds excluding installation; the older
+#51 recording took 37.379 seconds on a different source/machine. Neither is a
+human rehearsal.
 
 | Clock | Slide / segment | Proposed speaker | Budget |
 | --- | --- | --- | --- |
@@ -26,17 +28,16 @@ human rehearsal. The AI-recorded run in #51 took 37.379 seconds.
 | 5:45–6:30 | 7: Paper comparison | Mia | 45 sec |
 | 6:30–7:30 | 8: SHAP | Yassin | 60 sec |
 | 7:30–8:30 | 9: LIME | Yassin | 60 sec |
-| 8:30–9:30 | Live command / disclosed backup | Kien | 60 sec |
-| 9:30–11:00 | 10: Limits, reproducibility and closing | Nastassja | 90 sec |
+| 8:30–11:30 | Live command / disclosed backup | Kien | 180 sec |
+| 11:30–13:00 | 10: Limits, reproducibility and closing | Nastassja | 90 sec |
 
-The instructor announcement assigns a 20-minute total slot, including setup,
-Q&A and disconnect. The eleven-minute talk must fit inside it. The December 1
-Windows full run took about 109 seconds, so its complete execution cannot fit
-the one-minute demo line above. Either allocate about three minutes to the full
-clean-checkout demo (a 13-minute talk total) or explicitly disclose a shorter
-segment and use the full recording as backup. Rebalance speaking time with the
-coordinator. A proposed 13-minute version leaves 1 minute setup, 4 minutes Q&A,
-1 minute disconnect and 1 minute contingency. Measure the actual human run.
+The instructor announcement assigns 20 minutes including setup, Q&A and
+disconnect. The proposed 13-minute talk/demo leaves 1 minute setup, 4 minutes
+Q&A, 1 minute disconnect and 1 minute contingency. The clean Windows run is
+about 98 seconds; the earlier roughly 109-second run is historical. If the live
+machine is slower, agree on a shorter explicitly disclosed segment with the
+full recording as backup. Rebalance with the coordinator and measure the
+actual human run.
 The demonstration is a presentation role, not an attribution of model authorship
 to Kien. The contribution log continues to credit the original work separately.
 
@@ -218,4 +219,5 @@ Follow-up rehearsal needed:
 
 Technical sources: docs/model-and-explainability.md, docs/preprocessing-decisions.md,
 results/random_forest/, results/reference_baseline/, results/shap/ and results/lime/.
-Demo runner/recording is in PR #51 and needs integration before using it on main.
+PR #51's demo runner is merged. The later clean Windows recording and filename
+fix are in PR #54, pending review/integration before use on main.

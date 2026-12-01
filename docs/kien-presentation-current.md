@@ -36,7 +36,8 @@ Transition: “Yassin will explain the Random Forest configuration and model.”
 
 ## Demo cues — allocate time after a real rehearsal
 
-The full Windows pipeline took about **109 seconds excluding installation**.
+The final clean Windows recording took **97.969 seconds (about 98 seconds),
+excluding installation**. The earlier roughly 109-second run is historical.
 It does not fit a one-minute slot. Allow about three minutes with transitions,
 or agree on a shorter clearly disclosed segment with the coordinator. Start
 from a fresh checkout with the documented environment and local raw files ready.
