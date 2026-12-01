@@ -4,6 +4,8 @@ Owner: Nastassja Monreal — Documentation Lead. Supports #6, #8, #10, #13, #19,
 
 For the ordered team handoff, use [Thursday submission readiness](submission-readiness.md).
 
+Start with the [consolidated reproduction report](final-reproduction-report.md) for current methods, measurements, provenance and remaining acceptance gates.
+
 ## Source-of-truth index
 
 | Document | Purpose | Status |
@@ -18,11 +20,11 @@ For the ordered team handoff, use [Thursday submission readiness](submission-rea
 
 ## Documentation audit — December 1, 2026
 
-The approved scope is XMID-MQTT / MQTT-IoT-IDS2020 / Bi-flow / Random Forest / Table 2 / SHAP and LIME. The paper comparison is **99.99%**; the team result under review is **99.9411%** (23,767 correct out of 23,781). These are separate results, differing by approximately **0.0489 percentage points**. The Linear SVM value is not the RF comparison.
+The approved scope is XMID-MQTT / MQTT-IoT-IDS2020 / Bi-flow / Random Forest / Table 2 / SHAP and LIME. The paper comparison is **99.99%**; the recorded team result is **99.9411%** (23,767 correct out of 23,781). These are separate results, differing by approximately **0.0489 percentage points**. The Linear SVM value is not the RF comparison.
 
 The baseline uses 95,120 training records, 23,781 test records, 27 features, stratified 80/20 splitting, and seed 42. IP removal and omitted Min-Max scaling are documented deviations, not paper requirements. Random holdout performance does not establish independent-session or new-network generalization.
 
-### Evidence by branch
+### Integrated evidence
 
 - [PR #45](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/45): Random Forest, SHAP/LIME, reproducibility and sensitivity evidence.
 - [PR #46](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46): training-only constant selection, six synthetic-fixture tests, real-data rebuild/hash verifier.
@@ -33,17 +35,17 @@ The baseline uses 95,120 training records, 23,781 test records, 27 features, str
 
 - [PR #49](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/49) is a stacked follow-up to #45. It includes the exact #46 preprocessing/verifier implementation with attribution, durable RF predictions, a labeled confusion-matrix CSV/PNG, per-class metrics, and SHAP/LIME provenance checks.
 - The AI-assisted full-data run matched all five recorded source hashes and all six logical-data hashes. The RF rerun produced 23,767 correct predictions and 14 errors on 23,781 examples (99.941129%).
-- The completion environment passed 10 synthetic regression tests. GitHub Actions also passed the synthetic-test job on [run 46688992770](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/actions/runs/46688992770). Neither result is an independent human acceptance record or a final-main validation.
-- Tested versions are pinned in `requirements-completion.txt` on the completion branch. See its [run record](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md).
+- The earlier completion environment passed 10 synthetic regression tests; the merged demo-recorder tests bring the current total to 12. GitHub Actions also passed the synthetic-test job on [run 46688992770](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/actions/runs/46688992770). These earlier checks are separate from the later twelve-test main check and from independent human acceptance.
+- Tested versions are pinned in `requirements-completion.txt` on main. See its [run record](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/blob/nastassja/model-completion/docs/model-completion.md).
 - [Editable presentation draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb): 10 slides with source notes, proposed speaking roles, saved results, and limitations. Team must confirm access and rehearse.
-- PRs #46, #49/#45 and #48 are merged. At main commit `4f3d5a7`, all ten tests and the full-data verifier passed. The #48 merge preserves those implementation files. Recheck the final integrated commit after the documentation merge.
+- PRs #46, #49/#45 and #48 are merged. At main commit `4f3d5a7`, all ten tests and the full-data verifier passed. The #48 merge preserves those implementation files. The later #50–#52 completion/demo/speaking-plan work is also merged; twelve tests passed on main 1791a8d.
 - The coordinator reports that a teammate completed verification. Link that teammate's dated successful-run evidence rather than treating AI execution as a human attestation.
 
 ### Blocking and remaining checks
 
 - [ ] Successful independent unit-test run and real-data verifier report; compare logical hashes with the recorded baseline. Mia’s App Control-blocked attempt is evidence of review effort only.
 - [x] Record the tested Python 3.12.14 completion environment and pin dependencies in PR #49. Final integrated clean-checkout instructions still need checking. Do not bypass security policies.
-- [x] Integrate #46 and #49/#45 while preserving the exact verified preprocessing. Ten tests and the full-data verifier pass on main. Final complete model/demo run remains a separate gate.
+- [x] Integrate #46 and #49/#45 while preserving the exact verified preprocessing. Ten tests and the full-data verifier pass on main. The committed full-pipeline AI recording is available in results/demo-backup/ with its source/dirty-tree provenance; final human demonstration remains separate.
 - [x] Reconcile #48 metrics/class counts and missing-matrix note against the saved model outputs.
 - [x] Save a labeled confusion-matrix CSV/PNG from actual predictions in PR #49. PR #48's earlier missing-artifact note is historical and should be reconciled during integration.
 - [x] Confirm PR #49 SHAP/LIME outputs originate from its recorded RF model and feature order using hash checks and saved run configs. Repeat this check after integration.
@@ -56,6 +58,6 @@ The baseline uses 95,120 training records, 23,781 test records, 27 features, str
 
 ## Completion rules
 
-A checked documentation task means the written material exists; it does not mean the code was independently executed, merged, or approved. Keep #19 open for successful independent setup evidence, #20/#29 open for final implementation reconciliation, and #37/#38 open for the final repository/Wiki and contribution audits.
+A checked documentation task means the written material exists; it does not mean the code was independently executed, merged, or approved. #18/#20/#29 and #17/#27/#35/#36 are closed for their completed technical/documentation deliverables. Keep #19/#6 open for the reported teammate's successful evidence and #37/#38 open for final documentation/contribution sign-off.
 
-This is an interim repository-document review, not a claim that the final Wiki, proposal, presentation, or all code paths have been verified.
+PRs #45–#52 are merged. The latest checked integrated snapshot, 1791a8da5abc392da98e9ec5005a5438965ee17c, passed twelve tests. The committed demo manifest discloses its own earlier source commit and dirty-tree status. See the consolidated report and current checklist for this distinction; no human rehearsal, paper-source sign-off or submission is claimed.
