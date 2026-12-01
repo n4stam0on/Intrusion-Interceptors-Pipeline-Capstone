@@ -2,6 +2,8 @@
 
 Owner: Nastassja Monreal — Documentation Lead. Supports #6, #8, #10, #13, #19, #20, #29, #37, and #38.
 
+For the ordered team handoff, use [Thursday submission readiness](submission-readiness.md).
+
 ## Source-of-truth index
 
 | Document | Purpose | Status |
