@@ -38,7 +38,7 @@ This document tracks individual contributions made by each member of the Intrusi
 |------|------|--------------|----------------------|
 | 11/16/26 | Verification attempt | Independently checked out PR #46, installed dependencies, and attempted unit tests and a direct pandas import. Windows Application Control blocked DLL loading before project code ran. This is review effort, not successful verification. | [PR #46 evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46#issuecomment-6939465756) |
 | 11/16/26 | Evaluation branch | Added class-balance dashboard, evaluation plan, and baseline evaluation documentation. PR #48 merged December 1 after preserving Kien's separate follow-up records. Its earlier missing-matrix finding is historical; #49 supplied the saved matrix. | [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48) / Issues #24, #25, #26 / original head 6c884a068badc57ebe3ab02197a688f8188e818e |
-<img width="649" height="2268" alt="image" src="https://github.com/user-attachments/assets/2180e2dd-220f-4b0f-9e31-844794fb76f3" />
+
 
 
 ## Yassin Khodir
