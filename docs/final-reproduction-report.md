@@ -146,6 +146,26 @@ generated artifact locations and trusted-model loading.
 Historical Python 3.11/data-specific lockfiles represent separate environments
 and should not be layered into the completion environment.
 
+## Teammate-reported findings awaiting evidence
+
+A December 1 teammate progress screenshot reports that the paper's Bi-flow
+class distribution differs substantially from the prepared data, and that the
+supplied PDF does not provide a reproducible RF tree-count/depth/seed recipe.
+These are reported findings, not independently checked source conclusions.
+For #28/#14, attach the relevant paper page/table and compare class counts at
+matching stages: raw scenario files, selected labeled rows, deduplicated data,
+and the train/test partition. A difference between unlike stages alone does
+not establish a dataset error. Until reviewed, retain model settings as team
+choices and do not claim identical paper class proportions.
+
+The same update reports a full run of about 109 seconds on the teammate's
+computer. That cannot fit the existing proposed 60-second demo slot. It does
+not invalidate the separately recorded 37.379-second run; the machines and
+source states may differ. Confirm the published manifest, source revision and
+actual presentation-machine runtime before choosing a longer live-demo slot
+or a clearly disclosed excerpt/backup. Neither runtime is a complete human
+talk rehearsal. Presentation timing remains provisional.
+
 ## Interpretation and next experiments
 
 Close accuracy does not establish an identical reproduction. Known limits are
