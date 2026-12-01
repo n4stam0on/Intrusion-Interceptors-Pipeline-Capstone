@@ -127,6 +127,7 @@ metrics = {
     "accuracy": float(accuracy),
     "n_estimators": 100,
     "random_state": 42,
+    "model_parameters": model.get_params(deep=False),
     "train_rows": len(X_train),
     "test_rows": len(X_test),
     "feature_count": X_train.shape[1],

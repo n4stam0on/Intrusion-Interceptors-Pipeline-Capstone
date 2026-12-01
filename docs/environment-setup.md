@@ -79,13 +79,17 @@ python src/preprocess_dataset.py --input-dir data/raw/kaggle-replication
 
 Repeat inspection for all five files. The current baseline should produce 95,120 training rows, 23,781 testing rows, and 27 features.
 
-After PR #46 is available, run its verifier and tests as documented in that PR. Save generated evidence under the documented results directory; do not commit raw CSVs.
+The merged verifier and tests are available on main. Save generated evidence
+under results/; do not commit raw CSVs.
 
 ## 6. Train and explain the model
 
-After PR #45 is available, run the Random Forest, SHAP, and LIME entry points documented by that PR. Confirm that inputs are the generated Bi-flow train/test files and that the reported model is Random Forest, not Linear SVM.
+Run the merged Random Forest, SHAP and LIME entry points in
+[model-and-explainability.md](model-and-explainability.md). Confirm that inputs
+are the generated Bi-flow split and the reported model is Random Forest.
 
-The paper comparison is 99.99% for Random Forest Bi-flow in Table 2. The current team reproduction under review reports 99.9411%; do not relabel that number as the paper's result.
+The paper comparison is 99.99% for Random Forest Bi-flow in Table 2. The recorded
+team result is 99.9411%; do not relabel that number as the paper's result.
 
 ## 7. Run tests
 
@@ -103,13 +107,16 @@ Evidence: [PR #46 verification attempt](https://github.com/n4stam0on/Intrusion-I
 
 For PR #46’s constrained data baseline, follow its Python 3.12 setup in `docs/dataset-demo.md` and install with `python -m pip install -r Requirements.txt -c requirements-data-verification.txt`. The Python 3.11 model environment and Python 3.12 data environment are separately recorded; compare logical hashes rather than assuming identical outputs.
 
-The unit tests use synthetic fixtures and do not verify real-dataset counts. On PR #46’s branch, with the five actual CSVs present, also run:
+The ten unit tests use synthetic fixtures and do not verify real-dataset counts.
+On main, with the five actual CSVs present, also run:
 
 ```powershell
 python src/verify_prepared_data.py --input-dir data/raw/kaggle-replication --report results/independent-data-verification.json
 ```
 
-Record the six passing tests, expected dimensions, Python/package versions, generated report, and logical-hash comparison with the baseline. Keep raw datasets outside Git.
+Record the ten passing tests, expected dimensions, Python/package versions,
+generated report, and logical-hash comparison with the baseline. Keep raw
+datasets outside Git.
 
 ## Clean-checkout evidence for issue #19
 
@@ -119,7 +126,7 @@ A teammate other than the author should record:
 - dependency file used and `pip check` result;
 - preprocessing row/feature counts;
 - test result;
-- model command and output, when PR #45 is available;
+- model command and output from the same main commit;
 - any deviation or troubleshooting step.
 
 Issue #19 should remain open until this independent clean-checkout test is attached or linked.

@@ -1,0 +1,2 @@
+# Python 3.12 completion environment. Keep historical lockfiles separate.
+-r requirements-completion.txt
