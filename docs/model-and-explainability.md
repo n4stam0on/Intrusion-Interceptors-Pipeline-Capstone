@@ -3,6 +3,16 @@
 Supports #17, #28, #35, #36, #43 and #44. Existing implementation authorship
 remains recorded in CONTRIBUTIONS.md. Completion/audit work is AI-assisted.
 
+## Current responsibility and technical review
+
+Nastassja took over remaining model/XAI work on December 1. Original code
+credit remains Yassin's. [The delegated technical review](model-review-dec1.md)
+and [Nastassja's speaking/demo handoff](nastassja-model-handoff.md) now support
+#43/#44. Both committed result bundles pass the new artifact checker; the
+Windows metrics' recorded CRLF hash is distinguished from this checkout's LF
+bytes. The live model/NPZ provenance guard remains strict and unchanged.
+These are AI-assisted checks, not personal acceptance or rehearsal.
+
 ## Paper versus implementation
 
 The project compares the Random Forest Bi-flow result in XMID-MQTT Table 2

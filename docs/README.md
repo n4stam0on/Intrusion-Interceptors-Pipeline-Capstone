@@ -4,6 +4,10 @@
 
 # Project Documentation
 
+Current model takeover: [Nastassja's cues and commands](nastassja-model-handoff.md)
+and [delegated technical review](model-review-dec1.md) cover her remaining #43/#44
+work without changing Yassin's original authorship.
+
 Owner: Nastassja Monreal — Documentation Lead. Supports #6, #8, #10, #13, #19, #20, #29, #37, and #38.
 
 For the ordered team handoff, use [Thursday submission readiness](submission-readiness.md).
