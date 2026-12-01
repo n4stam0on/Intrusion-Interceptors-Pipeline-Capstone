@@ -73,6 +73,19 @@ This records coordinator-requested AI assistance, not Nastassja's personal
 independent execution, another member's review, or a human rehearsal. Member
 confirmations and actual presentation contributions remain open in #38.
 
+## Model/explainability takeover — December 1
+
+Nastassja explicitly took over Yassin's remaining model/explainability work.
+At her request, Codex inspected RF/SHAP/LIME code against the written guide,
+added a standard-library audit of both committed result bundles and four
+regression tests, and prepared her model speaking/demo/Q&A handoff. The audit
+identified and precisely disclosed Windows CRLF-to-LF metrics serialization.
+No original evidence/configuration was rewritten and no training algorithm or
+live provenance guard was changed. See docs/model-review-dec1.md,
+docs/nastassja-model-handoff.md and results/model-review-dec1/artifact-audit.json.
+Personal review, rehearsal and speaking participation remain unconfirmed.
+Yassin retains authorship of his original implementation.
+
 ## Final audit
 
 Authorship and review are separate: a PR author's saved results are not an independent teammate attestation. All four members have linked evidence above; historical rows describe their original work dates.

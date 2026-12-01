@@ -7,6 +7,12 @@ four-member cue scripts, exact proposed timing, transitions, Q&A ownership,
 confirmation prompts and a blank actual-rehearsal record. It supersedes the
 earlier ten-minute budget, not the requirement for actual human rehearsal.
 
+**Model takeover:** Nastassja now covers the remaining RF/SHAP/LIME work and
+proposed speaking cues previously allocated to Yassin. Original authorship stays
+with Yassin. Use [Nastassja's model handoff](nastassja-model-handoff.md). The
+four-member speaking/attendance requirement still needs team/instructor agreement,
+and the editable deck's old role notes need updating before export.
+
 ## Slide-by-slide outline
 
 | Slide | Content in saved draft | Proposed speaker | Budget |
@@ -14,17 +20,17 @@ earlier ten-minute budget, not the requirement for actual human rehearsal.
 | 1 | Intrusion Interceptors and recorded result | Nastassja | 30 sec |
 | 2 | Paper, dataset, representation and Table 2 scope | Nastassja | 45 sec |
 | 3 | Data preparation, dimensions and deviations | Kien | 75 sec |
-| 4 | Random Forest and data verification | Kien 30 sec, Yassin 45 sec | 75 sec |
+| 4 | Random Forest and data verification | Kien 30 sec, Nastassja 45 sec | 75 sec |
 | 5 | Recorded evaluation metrics | Mia | 60 sec |
 | 6 | Labeled confusion matrix and 14 errors | Mia | 60 sec |
 | 7 | Paper comparison and limits | Mia | 45 sec |
-| 8 | SHAP global explanation, 50 selected examples | Yassin or agreed substitute | 60 sec |
-| 9 | LIME local error example, record 4864 | Yassin or agreed substitute | 60 sec |
+| 8 | SHAP global explanation, 50 selected examples | Nastassja (model takeover) | 60 sec |
+| 9 | LIME local error example, record 4864 | Nastassja (model takeover) | 60 sec |
 | Demo before 10 | Live command or disclosed saved backup | Kien | 180 sec |
 | 10 | Reproducibility, limitations and remaining work | Nastassja | 90 sec |
 
-The proposed talk/demo totals thirteen minutes. Nastassja, Mia and Yassin each
-have 2:45; Kien has 4:45 including the three-minute demo. Team agreement or
+The proposed talk/demo totals thirteen minutes. Nastassja has 5:30 including the model takeover, Mia 2:45, and Kien 4:45
+including the three-minute demo. Yassin's own speaking allocation remains unresolved. Team agreement or
 rebalancing remains necessary. Reserve 1 minute setup, 4 minutes Q&A, 1 minute
 disconnect and 1 minute contingency within the reported 20-minute slot.
 These budgets are not measured rehearsal results.

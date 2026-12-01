@@ -5,12 +5,20 @@ not confirmed assignments or rehearsal evidence. The instructor's required
 duration overrides this plan. Each member must present and understand their own
 work. Any substitution requires agreement and accurate contribution attribution.
 
+**December 1 takeover:** Nastassja has taken over the remaining model/XAI work.
+Original implementation credit remains Yassin's. See [takeover cues and technical
+review](nastassja-model-handoff.md). This changes proposed coverage, not evidence
+of personal review or attendance. Yassin's own speaking requirement still needs
+team/instructor resolution; no absence or waiver is assumed. The existing deck's
+role notes need matching updates before final export.
+
 [Editable 10-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb)
 
 ## Proposed 13-minute run — awaiting agreement and rehearsal
 
 This preserves the ten-slide deck and reserves three minutes for demo/transitions.
-Nastassja, Mia and Yassin each have 2:45; Kien has 4:45 including the demo.
+Nastassja has 5:30 including model/XAI coverage, Mia 2:45, and Kien 4:45 including
+the demo. Yassin's own speaking allocation remains unresolved.
 This is not equal speaking time and requires agreement or rebalancing. The clean
 Windows command recording took 97.969 seconds excluding installation; the older
 #51 recording took 37.379 seconds on a different source/machine. Neither is a
@@ -22,12 +30,12 @@ human rehearsal.
 | 0:30–1:15 | 2: Experiment scope | Nastassja | 45 sec |
 | 1:15–2:30 | 3: Dataset and preparation | Kien | 75 sec |
 | 2:30–3:00 | 4: Data verification half | Kien | 30 sec |
-| 3:00–3:45 | 4: RF configuration half | Yassin | 45 sec |
+| 3:00–3:45 | 4: RF configuration half | Nastassja (model takeover) | 45 sec |
 | 3:45–4:45 | 5: Evaluation metrics | Mia | 60 sec |
 | 4:45–5:45 | 6: Confusion matrix | Mia | 60 sec |
 | 5:45–6:30 | 7: Paper comparison | Mia | 45 sec |
-| 6:30–7:30 | 8: SHAP | Yassin | 60 sec |
-| 7:30–8:30 | 9: LIME | Yassin | 60 sec |
+| 6:30–7:30 | 8: SHAP | Nastassja (model takeover) | 60 sec |
+| 7:30–8:30 | 9: LIME | Nastassja (model takeover) | 60 sec |
 | 8:30–11:30 | Live command / disclosed backup | Kien | 180 sec |
 | 11:30–13:00 | 10: Limits, reproducibility and closing | Nastassja | 90 sec |
 
@@ -102,7 +110,7 @@ prepared arrays twice. It records class order, feature names and logical hashes.
 Synthetic unit tests check behaviors such as invalid-label rejection, but those
 tests alone do not establish the real-data row counts.”
 
-**Transition:** “Yassin will explain the model we trained on that fixed split.”
+**Transition:** “Nastassja will explain the model we trained on that fixed split.”
 
 **Demo:** “This command reruns the checks and pipeline and saves new output
 without replacing the committed evidence. I am showing [the live run / a dated
@@ -111,7 +119,9 @@ saved AI-run backup]. The expected RF result is 23,767 correct predictions and
 codes.” Choose the bracketed phrase truthfully. Explain any live failure before
 switching to backup. Do not read the absolute workspace paths aloud.
 
-### Yassin: second half of slide 4 and slides 8–9
+### Nastassja's takeover: second half of slide 4 and slides 8–9
+
+Original implementation: Yassin. Remaining review/demonstration coverage: Nastassja.
 
 **Model:** “The implementation uses a RandomForestClassifier with 100 trees,
 random_state 42 and n_jobs minus one. Other effective settings are recorded in
@@ -165,7 +175,7 @@ scores 72.335057%, with zero attack recall. We added it after seeing the RF
 result, so we explicitly label it retrospective. We do not describe it as an
 experiment that happened before the RF.”
 
-**Transition:** “Yassin will now explain the global feature ranking and one
+**Transition:** “Nastassja will now explain the global feature ranking and one
 local prediction error.”
 
 ## Rehearsal actions and confirmation
@@ -211,10 +221,10 @@ Follow-up rehearsal needed:
 | Question | First responder | Key boundary |
 | --- | --- | --- |
 | Why these files, labels and split? | Kien | Mirror hashes do not establish official-archive equivalence. |
-| Why 100 trees or seed 42? | Yassin | Implementation settings unless a precise paper citation establishes otherwise. |
+| Why 100 trees or seed 42? | Nastassja (model takeover) | Implementation settings unless a precise paper citation establishes otherwise. |
 | Why isn't accuracy enough? | Mia | Show supports, macro metrics and the 14 errors. |
 | Did we match the paper exactly? | Nastassja, with Kien | Describe the documented deviations and holdout limitations. |
-| Why trust SHAP/LIME? | Yassin | Trace to the model/data and explain sampling/local-surrogate limits. |
+| Why trust SHAP/LIME? | Nastassja (model takeover) | Trace to the model/data and explain sampling/local-surrogate limits. |
 | Who performed each task? | Each member for their work | Original authorship, AI assistance and review are separate. |
 
 Technical sources: docs/model-and-explainability.md, docs/preprocessing-decisions.md,

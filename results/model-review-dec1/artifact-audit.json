@@ -1,0 +1,171 @@
+{
+  "executed_at_utc": "2026-12-01T20:55:04.265142+00:00",
+  "source_base": "dc9a7c4ffe7648632e71a00821e28349e28673b2",
+  "working_tree_dirty": true,
+  "checker_sha256": "b2a9d9e2a146f6e6c48bdc1060d2e51a5bdfb089c5e30107cc051da92b66992e",
+  "executor": "Codex-assisted artifact audit at Nastassjas request; no independent human run or rehearsal",
+  "bundles": [
+    {
+      "status": "PASS",
+      "bundle": "results",
+      "test_rows": 23781,
+      "correct": 23767,
+      "errors": 14,
+      "accuracy": 0.9994112947310878,
+      "class_order": [
+        "normal",
+        "scan_A",
+        "scan_sU",
+        "sparta",
+        "mqtt_bruteforce"
+      ],
+      "confusion_matrix": [
+        [
+          17197,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          400,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          447,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2823,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          2900
+        ]
+      ],
+      "explanation_provenance": {
+        "shap": {
+          "recorded_model_data_identity": "match (binaries not loaded)",
+          "training_metrics": {
+            "match": "exact bytes",
+            "checkout_sha256": "68d837fd26003b032f67cc2e6e473dd9dc7b772b0faad90f98af1ff2a777f4c9"
+          }
+        },
+        "lime": {
+          "recorded_model_data_identity": "match (binaries not loaded)",
+          "training_metrics": {
+            "match": "exact bytes",
+            "checkout_sha256": "68d837fd26003b032f67cc2e6e473dd9dc7b772b0faad90f98af1ff2a777f4c9"
+          }
+        }
+      },
+      "shap_sample": "50 unique indices, ten per true class",
+      "shap_coverage": "27 global features, 135 output-class/feature pairs",
+      "lime_indices": [
+        0,
+        25,
+        5,
+        3,
+        31,
+        4864
+      ],
+      "scope": "Committed artifact consistency only; no model/raw-data execution or human attestation"
+    },
+    {
+      "status": "PASS",
+      "bundle": "results/kien-dec1-verification",
+      "test_rows": 23781,
+      "correct": 23767,
+      "errors": 14,
+      "accuracy": 0.9994112947310878,
+      "class_order": [
+        "normal",
+        "scan_A",
+        "scan_sU",
+        "sparta",
+        "mqtt_bruteforce"
+      ],
+      "confusion_matrix": [
+        [
+          17197,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          400,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          447,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2823,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          2900
+        ]
+      ],
+      "explanation_provenance": {
+        "shap": {
+          "recorded_model_data_identity": "match (binaries not loaded)",
+          "training_metrics": {
+            "match": "line-ending conversion only",
+            "original_serialization": "CRLF",
+            "recorded_sha256": "bab46c8572e2f83cc348069d7205186e7cf16c88a1b434cef3820026541fa99f",
+            "checkout_sha256": "10fe407368885bda74ae11116e10da8e12a6488256b42764bf03f54f7a2745ed"
+          }
+        },
+        "lime": {
+          "recorded_model_data_identity": "match (binaries not loaded)",
+          "training_metrics": {
+            "match": "line-ending conversion only",
+            "original_serialization": "CRLF",
+            "recorded_sha256": "bab46c8572e2f83cc348069d7205186e7cf16c88a1b434cef3820026541fa99f",
+            "checkout_sha256": "10fe407368885bda74ae11116e10da8e12a6488256b42764bf03f54f7a2745ed"
+          }
+        }
+      },
+      "shap_sample": "50 unique indices, ten per true class",
+      "shap_coverage": "27 global features, 135 output-class/feature pairs",
+      "lime_indices": [
+        0,
+        25,
+        5,
+        3,
+        31,
+        4864
+      ],
+      "scope": "Committed artifact consistency only; no model/raw-data execution or human attestation"
+    }
+  ]
+}
