@@ -33,6 +33,13 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 
 Our slot is **Thursday December 3, 3:20 PM, G014**, with **20 minutes total** for setup, talk, Q&A and disconnect. Use the [consolidated reproduction report](docs/final-reproduction-report.md), [full-paper citation review](docs/paper-parameter-review.md), [final audit](docs/final-audit-dec1.md) and [submission checklist](docs/submission-readiness.md). All final materials must be in the repository by December 3.
 
+## Presentation slides
+
+- [Open the current editable ten-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).
+- Mia's main results section is slides 5–7: metrics, confusion matrix and paper comparison.
+- Speaker-role notes still need reconciliation with Nastassja's model takeover. The linked draft is not a final exported deck or rehearsal record.
+- Access to this ChatGPT draft is separate from GitHub access; ask the coordinator if it does not open. An offline `.pptx` copy has not yet been added to the repository. Export the reviewed deck through its menu and supply the file before marking the export requirement in #12 complete.
+
 ## Documentation
 
 - [Coordinator's consolidated final report](docs/final-reproduction-report.md)
