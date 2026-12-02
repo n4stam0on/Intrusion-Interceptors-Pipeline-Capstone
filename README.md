@@ -65,7 +65,7 @@ Our slot is **Thursday December 3, 3:20 PM, G014**, with **20 minutes total** fo
 | --- | --- |
 | Nastassja Monreal | Documentation/coordination, #47, #18–#20, #29–#30, #37–#38 |
 | Kien Nguyen | Dataset/preprocessing, #5, #16, #46 and separate #48 follow-up |
-| Mia Gonzalez | Evaluation/dashboard, #48, #24–#26 and blocked review attempt |
+| Mia Gonzalez | Evaluation/dashboard and results reporting, #48, #24–#26, #33–#34, #41–#42, and blocked PR #46 review attempt |
 | Yassin Khodir | RF/SHAP/LIME, #45, #17, #28, #35–#36, #43–#44 |
 
 Codex-assisted completion and validation are separately disclosed in
