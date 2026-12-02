@@ -1,5 +1,14 @@
 > **Latest Kien-side review:** [Final delegated technical review](kien-final-review-dec1.md) supplies #39 corrections, freshly rehashed #31 data evidence, factual #38 attribution and the #8/#14 limitations recommendation. PR #54 is merged. The recorded clean run had 12 tests; the current suite has 16 passing tests. Actual practice/device/availability fields remain unfilled.
 
+> **December 2:** #39 and #8 are closed. Nastassja accepted the baseline and
+> limitations. Mia supplied evaluation-side acceptance and five matching source
+> hashes in [#31](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/31#issuecomment-7327961785).
+> [Current cues](kien-presentation-current.md): shared **13-slide** deck,
+> **Kien slides 4–6, 3:30 total**. A [new clean-clone technical run](../results/kien-dec2-verification/README.md)
+> passes 16 tests and the whole pipeline; clone plus execution took 66.155
+> seconds here. Human rehearsal/device/availability remain pending. Dated
+> December 1 planning details below are historical where superseded.
+
 # Kien's remaining work before Thursday
 
 Presentation: **Thursday December 3, 2026, 3:20 PM, G014**. The team has 20 minutes
@@ -26,8 +35,9 @@ are checked in the [contribution map](kien-contribution-map.md).
 
 ## What you can finish personally now
 
-1. **Practice the data explanation aloud.** Use the 75-second dataset script and
-   30-second verification script in the current cue sheet. Explain why `is_attack`
+1. **Practice the data explanation aloud.** Use slide 4 data (60 seconds),
+   slide 5 pipeline (30 seconds), and slide 6 live run (two-minute target)
+   in the current cue sheet. Explain why `is_attack`
    is removed, how duplicate filtering works, and why the feature mask fits on
    training rows only. Answer the Q&A without reading a script.
 2. **Test the presentation laptop.** Open the recording's `playback.html`, press
@@ -63,11 +73,11 @@ Suggested #38 confirmation, after you check the record:
 
 | Open checkpoint | What is missing | Your next useful action |
 | --- | --- | --- |
-| #31 | Model/evaluation leads' final use/acceptance of verified arrays | Provide the existing hash/run links; do not attest for them |
+| #31 | Both leads supplied acceptance; Mia's five hashes match the sources | Reconcile against actual comments; this is not independent setup evidence |
 | #32 / #19 | Another member's successful setup/data-run evidence | Link their real log if supplied; Mia's blocked import is not a pass |
-| #39 | Acceptance of the final documentation after review | Read the final reviewed report and resolve any data corrections |
+| #39 | Completed and closed after PR #57 review | Preserve the reviewed source and limitations |
 | #40 | Actual display readability and timed human demonstration | Complete the personal device/practice steps above and record results |
-| #14 / #8 | Team acceptance of fidelity gaps and method decisions | Keep source, distribution, IP/scaling and generalization limitations explicit |
+| #14 / #8 | #8 accepted/closed; #14 retains independent-verification gate | Preserve source, distribution, IP/scaling and generalization limitations |
 | New final-review corrections | Review and merge the small data-document fixes | Preserve the verified baseline and explicit fidelity limits |
 | Team presentation | Final deck export, roles, transitions, full timed rehearsal | Send the coordinator your cues and contribution screenshot |
 

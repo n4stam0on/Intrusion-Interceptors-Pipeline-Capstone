@@ -1,75 +1,87 @@
-# Kien's current dataset and preprocessing cues
+# Kien's current speaking cues — December 2
 
-December 1 update for the coordinator's team deck. These are prepared cues,
-not a measured rehearsal. Confirm the final slide numbering with Nastassja.
+Aligned to Nastassja's updated checklist and Speaker guide: **slides 4–6,
+target 3:30 total**. These are prepared cues, not a measured human rehearsal.
+Use the shared **13-slide** deck; older ten-slide drafts and roles are historical.
 
-## Dataset slide — about 75 seconds
+## Slide 4 — Data (60-second target)
 
-“My responsibility is turning the raw MQTT-IoT-IDS2020 Bi-flow files into
-repeatable model inputs. Bi-flow summarizes traffic in both directions.
+“My part turns raw traffic into repeatable inputs. We use MQTT-IoT-IDS2020
+Bi-flow: summaries of traffic in both directions, with normal traffic and four
+attack classes.
 
-“We start with five scenario files and 259,379 raw rows. We select normal rows
-from the normal capture and attack rows from each attack capture. After removing
-duplicate feature records, 118,901 unique labeled records remain.
+“We start with five CSV files and 259,379 rows. Selecting normal traffic from
+the normal file and attack traffic from each attack file leaves 157,009 rows.
+Removing duplicate feature records leaves 118,901 unique labeled records.
+Excluding background normal traffic in attack files is a limitation we disclose.
 
-“We separate the target from the inputs and remove IPs, protocol and the binary
-is-attack field. That binary field would reveal part of the answer. We detect
-constant features using training data only and apply the same mask to the test
-set. The final model has 27 numeric inputs.
+“We remove IP addresses to reduce endpoint memorization, and remove `is_attack`
+because it reveals part of the answer. The target is separate. Our stratified
+80/20 split produces 95,120 training rows and 23,781 test rows, with 27 numeric
+features. Recorded hashes let us check against the tested files.”
 
-“A stratified 80/20 split with seed 42 produces 95,120 training records and
-23,781 test records. We save the class counts, feature order and checksums so
-the model lead can use the same prepared data.”
+Memory cue: **five files → select → deduplicate → separate answer → split**.
+Protocol is also removed; constant-feature selection uses training rows only.
 
-Cues: **five files → select rows → deduplicate → separate answer → 27 inputs → 80/20**.
+## Slide 5 — Pipeline (30-second target)
 
-## Verification half-slide — about 30 seconds
+“The stages load, clean, split, filter, train and explain the data. Duplicates
+are removed before splitting, and the constant-column filter learns from
+training data only. We also report a retrospective comparison: always guessing
+normal gets 72.34% but misses every attack. The current integrated suite has
+16 tests. Now let's run it.”
 
-“The recorded clean pipeline run passed twelve tests. The later integrated
-review adds four artifact-audit tests; all sixteen pass in the latest check. The real-data
-verifier rebuilds the split twice, checks the saved round-trip and duplicate
-separation, and matches all six logical hashes from the recorded baseline.
-The merged model rerun still gives 99.9411% accuracy. These saved checks were
-AI-assisted author-side runs. A different teammate's successful log still needs
-to be attached as independent verification.”
+The majority reference was added **after** the original RF result. A diagram's
+box order does not establish experimental chronology. The December 1 recording
+had 12 tests; today's integrated recording has 16.
 
-Transition: “Nastassja will explain the Random Forest configuration and model.”
-Her takeover changes the remaining speaking responsibility; Yassin retains
-authorship of his original model implementation.
+## Slide 6 — Fresh clone and live run (two-minute target)
 
-## Demo cues — allocate time after a real rehearsal
+Prepare Python and the five raw CSVs **outside** the clone before the talk.
+Follow [current setup](dataset-demo.md). Install dependencies/download data
+before the live allocation.
 
-The final clean Windows recording took **97.969 seconds (about 98 seconds),
-excluding installation**. The earlier roughly 109-second run is historical.
-It does not fit a one-minute slot. Allow about three minutes with transitions,
-or agree on a shorter clearly disclosed segment with the coordinator. Start
-from a fresh checkout with the documented environment and local raw files ready.
+“This is a fresh source checkout using the prepared Python environment and raw
+data stored outside it. The command runs tests, checks data hashes, prepares
+the split, trains Random Forest, and generates SHAP and LIME outputs.”
 
-```powershell
-python scripts/run_demo.py --input-dir data/raw/kaggle-replication --run-name presentation-dec3
-```
+Point to actual output as it appears:
 
-“This command records the actual execution. It runs the tests, verifies and
-prepares the raw data, trains RF, and generates SHAP and LIME outputs. Watch for
-the 95,120/23,781/27 counts and the resulting 99.9411% accuracy.”
+- Tests: report the number actually printed, currently expected **16**.
+- Data: **95,120 / 23,781 / 27**, and checksum checks.
+- Model: **Accuracy: 99.9411%**, if the actual run reproduces it.
+- SHAP/LIME: wait until each actually finishes before announcing success.
 
-Use a new run name on each attempt. If it fails, state that it failed and switch
-to the dated saved recording. Do not describe playback as a successful live run.
+“That matches our recorded within-dataset result. It does not establish
+accuracy on a different network or capture session. Mia will explain the
+results and limits.”
 
-## Answers to practice
+The [December 2 technical check](../results/kien-dec2-verification/README.md)
+completed clone plus pipeline in **66.155 seconds** on this computer, excluding
+installation. This is an AI-run technical measurement, not a speaking rehearsal.
+The earlier December 1 pipeline took 97.969 seconds. Measure the entire sequence
+on the presentation device; two minutes is a target, not a guarantee.
 
-- **Is this an exact paper reproduction?** No. We disclose different IP handling,
-  omitted Min-Max scaling, deduplication and other team choices. Paper Figure 4
-  also has different class proportions. Official-source equivalence and exact
-  paper settings remain unresolved.
-- **Why only numeric inputs?** We removed categorical identifiers; every retained
-  feature is numeric, so no category encoder is needed in this baseline.
-- **Did you eliminate all leakage?** We checked specific risks: answer columns,
-  duplicate feature vectors and test-based constant selection. This does not
-  establish performance on independent capture sessions or new networks.
-- **Why 99.99% rather than 99.16%?** Table 2 is RF; Table 3 is Linear SVM.
-- **What does a hash prove?** It identifies the tested file or logical array. It
-  does not prove an untested official archive or deployment population matches.
-- **What is still my job?** Understand these steps, review the final report,
-  confirm my contribution record, and complete an actual timed rehearsal with
-  the team. Another person's independent attestation cannot be written for them.
+Fallback: “The live attempt failed. This is our dated successful recording.”
+Open `results/kien-dec2-verification/playback.html`. Its default is **4x playback**;
+choose **1x** for real-time duration or disclose acceleration. Preserve the
+failed log. Playback is not a successful live run.
+
+## Short answers to practice
+
+| Question | Accurate answer |
+| --- | --- |
+| Why remove IPs? | Reduce endpoint memorization. This does not prove all shortcuts are removed. |
+| Why deduplicate first? | Keep identical feature records out of both partitions. Related traffic from one capture can still span them. |
+| Why training-only selection? | Holdout values must not decide which columns are constant. Four removals from 32 raw columns leave 28 candidates; one training-constant column is removed, leaving 27. |
+| Why no encoder? | All retained inputs are numeric; categorical identifiers were removed. |
+| Why no scaling? | Omitted in this RF baseline and disclosed as a paper-method difference. |
+| Is 99.94% a mistake? | Predictions reproduce 23,767 correct and 14 errors out of 23,781. That verifies this holdout score, not deployment performance. |
+| Independent traffic? | No: stratified random splitting within available captures. Sparta has one IP pair; a fully pair-disjoint split cannot place Sparta in both partitions. |
+| Why no raw data in GitHub? | Raw data is intentionally excluded; download instructions/hashes are provided. Do not claim a licensing prohibition without checking the license. |
+| What do hashes prove? | Agreement with recorded files/arrays, not equivalence with an untested official archive. |
+| Exact paper reproduction? | No. Disclosed differences include IP/scaling, row selection, distribution and unstated RF settings. RF comparison: Table 2, 99.99%; Table 3 is SVM. |
+
+Prepared cues and author-side runs do not replace your actual rehearsal or
+another teammate's verification. Record real device/practice results in
+[your checklist](kien-thursday-checklist.md).

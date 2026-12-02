@@ -33,6 +33,8 @@ This document tracks individual contributions made by each member of the Intrusi
 | 12/1/26 | UIW-PMD backup, Codex-assisted | Connected/refreshed the official dashboard; inspected Activity, progress and all-member Analytics; saved original JSON, genuine contribution/progress/activity and recorded-output screenshots; prepared attribution caveats, dashboard speaking notes and Kien's Thursday checklist. Human rehearsal and personal confirmation remain pending. | `results/uiw-pmd-dec1/`; `docs/kien-thursday-checklist.md`; #38/#40 |
 | 12/1/26 | Delegated final data review, Codex-assisted | Rechecked current main data/method/report documentation, corrected the target-column name and stale review/scaling wording, passed all 16 current tests, rehashed five real sources and six saved NPZ arrays, audited both committed result bundles, and supplied Kien-side acceptance/limitations and speaking handoff. Factual contribution attribution is checked; actual human rehearsal, display check and lead attestations remain pending. | `docs/kien-final-review-dec1.md`; `results/kien-final-review-dec1/`; #39/#31/#38/#30/#8/#14 |
 
+| 12/2/26 | Final handoff, Codex-assisted | Aligned Kien slides 4–6 to the updated 13-slide guide, corrected obsolete notebook/demo instructions, checked actual Mia lead acceptance against five source hashes, and ran fresh main bdcafb6 with an external prepared environment/raw data: 16 tests plus verifier/RF/SHAP/LIME passed. Actual logs and offline playback saved. Human rehearsal and independent teammate execution remain separate. | `docs/discord-handoff-dec2.md`; `results/kien-dec2-verification/`; #30/#31/#40 |
+
 ## Mia Gonzalez
 | Date | Time | Contribution | Related Issue/Commit |
 |------|------|--------------|----------------------|

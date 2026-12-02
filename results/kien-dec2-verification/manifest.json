@@ -1,0 +1,93 @@
+{
+  "executed_at_utc": "2026-12-02T19:47:22.489869+00:00",
+  "git_commit": "bdcafb62a4135f84091ab351ea8dbd37391deba0",
+  "working_tree_dirty": false,
+  "recorder_sha256": "7e32bdaeb7ac8664597c4b72e91ab8d220284da4db59c83fce8612cd9d8a5d11",
+  "executor": "AI-assisted automated command run, not human rehearsal",
+  "status": "PASS",
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\work\\final-capstone-dec1\\.venv\\Scripts\\python.exe",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.031
+    },
+    {
+      "argv": [
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\work\\final-capstone-dec1\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "seconds": 2.609
+    },
+    {
+      "argv": [
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\work\\final-capstone-dec1\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "seconds": 22.672
+    },
+    {
+      "argv": [
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\work\\final-capstone-dec1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\outputs\\presentation-laptop\\demo-dec2-technical-check\\src\\verify_prepared_data.py",
+        "--input-dir",
+        "C:\\Users\\knguy\\Documents\\Intrusion-Interceptors-Pipeline-Capstone\\data\\raw\\kaggle-replication",
+        "--output-dir",
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\outputs\\presentation-laptop\\demo-dec2-technical-check\\results\\demo-runs\\presentation-check\\data\\processed\\verification",
+        "--report",
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\outputs\\presentation-laptop\\demo-dec2-technical-check\\results\\demo-runs\\presentation-check\\results\\data-verification.json"
+      ],
+      "exit_code": 0,
+      "seconds": 17.75
+    },
+    {
+      "argv": [
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\work\\final-capstone-dec1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\outputs\\presentation-laptop\\demo-dec2-technical-check\\src\\preprocess_dataset.py",
+        "--input-dir",
+        "C:\\Users\\knguy\\Documents\\Intrusion-Interceptors-Pipeline-Capstone\\data\\raw\\kaggle-replication",
+        "--output-dir",
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\outputs\\presentation-laptop\\demo-dec2-technical-check\\results\\demo-runs\\presentation-check\\data\\processed",
+        "--no-csv"
+      ],
+      "exit_code": 0,
+      "seconds": 5.015
+    },
+    {
+      "argv": [
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\work\\final-capstone-dec1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\outputs\\presentation-laptop\\demo-dec2-technical-check\\src\\train_random_forest.py"
+      ],
+      "exit_code": 0,
+      "seconds": 5.938
+    },
+    {
+      "argv": [
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\work\\final-capstone-dec1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\outputs\\presentation-laptop\\demo-dec2-technical-check\\src\\explain_shap.py"
+      ],
+      "exit_code": 0,
+      "seconds": 5.094
+    },
+    {
+      "argv": [
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\work\\final-capstone-dec1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\knguy\\Documents\\Codex\\2026-09-03\\what\\outputs\\presentation-laptop\\demo-dec2-technical-check\\src\\explain_lime.py"
+      ],
+      "exit_code": 0,
+      "seconds": 4.25
+    }
+  ],
+  "elapsed_seconds": 63.5
+}

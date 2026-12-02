@@ -1,15 +1,19 @@
-# Jupyter Notebooks
+# Notebooks
 
-This folder will contain the notebooks used to reproduce the intrustion-detection experiment
+The implemented experiment uses **MQTT-IoT-IDS2020 Bi-flow**, not UNSW-NB15.
+Its executable pipeline is in [`src/`](../src/) and the full recorded entry
+point is [`scripts/run_demo.py`](../scripts/run_demo.py). Five previously
+proposed analysis notebooks were never implemented and are not final deliverables.
 
-## Planned Notebooks
+[`verify_pr46_colab.ipynb`](verify_pr46_colab.ipynb) is the historical independent
+review notebook for **PR #46's exact head**, with **six tests**. It checks hashes
+and 95,120 train / 23,781 test / 27 features. It does not train RF or test today's
+integrated main, whose suite has **16 tests**. Enter the actual reviewer's name,
+run all cells in an institution-permitted runtime, and attach the resulting
+evidence ZIP and exact commit to #19. A blocked attempt is not a pass.
+AI/author execution is not independent teammate verification.
 
-1. `01_data_loading.ipynb`
-2. `02_exploratory_analysis.ipynb`
-3. `03_preprocessing.ipynb`
-4. `04_model_training.ipynb`
-5. `05_evaluation.ipynb`
-
-Before the proposal is submitted, the team will create the dataset-loading notebook to demonstrate that the UNSW-NB15 data loads successfully
-
-The remaining experiment notebooks will be completed after the proposal receives instructor approval.
+For current-main setup and data/RF/SHAP/LIME execution, follow
+[`environment setup`](../docs/environment-setup.md) and
+[`current demo instructions`](../docs/dataset-demo.md). No notebook is required
+for command-line reproduction.
