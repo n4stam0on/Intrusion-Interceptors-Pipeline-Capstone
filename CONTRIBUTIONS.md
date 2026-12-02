@@ -98,6 +98,23 @@ Yassin retains authorship of his original implementation.
 
 ## Final audit
 
+### Coordinator-requested checklist follow-up - December 2
+
+At Nastassja's request, Codex reviewed her supplied final to-do list against
+current main `3106421`. All 16 tests passed in 6.392 seconds and both committed
+result-bundle audits passed. Added docs/nastassja-final-checklist.md with task
+evidence, direct choices/Q&A and a personal-confirmation template. This is
+delegated preparation, not personal study, human verification or rehearsal.
+
+Coordinator follow-up also includes reviewed/merged #57, completed technical
+data-document review #39, Nastassja's explicit baseline/bundle acceptance in
+#8/#31, and README slide access in #58. The older ten-slide Spaces draft is
+saved at revision 10 with direct speaking text and an editable dataset diagram.
+The new checklist refers to a different thirteen-slide deck whose sign-in-gated
+artifact has not been approved or exported by this task. No email, access
+invitation, Canvas submission or personal attestation is asserted. Original
+credit and Mia's recent contribution entries remain unchanged.
+
 Authorship and review are separate: a PR author's saved results are not an independent teammate attestation. All four members have linked evidence above; historical rows describe their original work dates.
 
 - [ ] Each member verifies their own entry with a dated comment on #38.
