@@ -38,7 +38,14 @@ This document tracks individual contributions made by each member of the Intrusi
 |------|------|--------------|----------------------|
 | 11/16/26 | Verification attempt | Independently checked out PR #46, installed dependencies, and attempted unit tests and a direct pandas import. Windows Application Control blocked DLL loading before project code ran. This is review effort, not successful verification. | [PR #46 evidence](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/46#issuecomment-6939465756) |
 | 11/16/26 | Evaluation branch | Added class-balance dashboard, evaluation plan, and baseline evaluation documentation. PR #48 merged December 1 after preserving Kien's separate follow-up records. Its earlier missing-matrix finding is historical; #49 supplied the saved matrix. | [PR #48](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/pull/48) / Issues #24, #25, #26 / original head 6c884a068badc57ebe3ab02197a688f8188e818e |
-
+| 11/17/26 - 11/30/26 | Dataset analysis | Analyzed BI-Flow MQTT dataset class balance and data quality. Documented attack vs. benign traffic distribution and created supporting visualizations used in project evaluation documentation. | Issue #24 | 
+| 11/17/26 - 11/30/26 | Evaluation planning | Defined the Random Forest evaluation methodology, including performance metrics, validation criteria, comparison process, and reproducibility documentation. | Issue #25 | 
+| 11/18/26 - 11/30/26 | Baseline evaluation | Generated, documented, and reviewed baseline Random Forest evaluation metrics, including accuracy, precision, recall, F1-score, and confusion matrix results. | Issue #26 | 
+| 11/25/26 - 12/01/26 | Results analysis | Analyzed model performance results and explainability findings. Documented observations, limitations, and implications for intrusion detection effectiveness. | Issue #34 | 
+| 11/29/26 - 12/01/26 | Research comparison | Compared reproduced Random Forest performance against XMID-MQTT paper benchmarks and documented differences between reproduced and published results. | Issues #15, #33 | 
+| 11/30/26 - 12/01/26 | Final metrics documentation | Consolidated final evaluation metrics, figures, confusion matrix evidence, and paper comparison results for project deliverables and final reporting. | Issue #41 | 
+| 11/30/26 - 12/01/26 | Presentation materials | Prepared evaluation results summaries, metrics visualizations, supporting evidence, and presentation content for progress and final project presentations. | Issues #9, #12, #42 | 
+| 12/01/26 | Contribution tracking | Maintained individual contribution records and supporting evidence to satisfy project documentation and grading requirements. | Issue #13 |
 
 
 ## Yassin Khodir
