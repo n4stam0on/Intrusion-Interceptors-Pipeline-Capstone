@@ -1,3 +1,5 @@
+> **Nastassja final preparation:** [Task-by-task record and direct speaking facts/Q&A](nastassja-final-checklist.md) follow the supplied checklist without claiming missing personal actions complete.
+
 > **Current Kien technical sign-off work:** [Final delegated data/documentation review](kien-final-review-dec1.md), including #39 corrections, #31 hashes and #38 attribution.
 
 > **Kien Thursday preparation:** [Personal checklist](kien-thursday-checklist.md) and [UIW-PMD contribution evidence](../results/uiw-pmd-dec1/README.md) include the actual dashboard export, screenshots and an explanation of missing story points.
