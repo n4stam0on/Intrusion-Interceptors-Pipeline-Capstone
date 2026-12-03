@@ -1,15 +1,7 @@
-# Jupyter Notebooks
+# Notebooks
 
-This folder will contain the notebooks used to reproduce the intrustion-detection experiment
+The end-to-end preprocessing, training, evaluation, and explainability pipeline for **MQTT-IoT-IDS2020** lives in `src/` (runnable via `scripts/run_demo.py`).
 
-## Planned Notebooks
+## Available Notebooks
 
-1. `01_data_loading.ipynb`
-2. `02_exploratory_analysis.ipynb`
-3. `03_preprocessing.ipynb`
-4. `04_model_training.ipynb`
-5. `05_evaluation.ipynb`
-
-Before the proposal is submitted, the team will create the dataset-loading notebook to demonstrate that the UNSW-NB15 data loads successfully
-
-The remaining experiment notebooks will be completed after the proposal receives instructor approval.
+* `verify_pr46_colab.ipynb` — No-install Google Colab verification notebook that downloads the Kaggle dataset, runs the test suite, and reproduces the baseline Random Forest metrics (`Accuracy: 99.9411%`).
