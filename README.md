@@ -27,7 +27,10 @@ The 99.16% Bi-flow result in Table 3 belongs to Linear SVM and is not the primar
 - PR #48's evaluation documentation, dashboard and retrospective majority reference are merged
 - The recorded Random Forest accuracy is 99.9411%; this is the team result, not the paper's 99.99% result
 - Twelve tests, the full-data verifier, RF, SHAP and LIME passed on integrated main source on December 1 (AI-assisted execution)
-- Independent teammate evidence, final Wiki/report consistency, contribution confirmations and presentation rehearsal still need their final records
+- Sixteen tests pass on current `main` (December 2 re-check)
+- Independent teammate verification: Mia ran the PR #46 verification notebook (its tests and the full-data verifier) in Google Colab on December 2; Kien re-ran the full current pipeline from a fresh clone on December 2 (PR #60) ([#19](https://github.com/n4stam0on/Intrusion-Interceptors-Pipeline-Capstone/issues/19))
+- The 99.9411% result measures performance within this dataset's random 80/20 split, not on new networks; see [generalization limitations](docs/generalization-limitations.md)
+- Contribution confirmations (#38) and the timed rehearsal records still need their final entries
 
 ## Final delivery — December 3
 
@@ -35,10 +38,10 @@ Our slot is **Thursday December 3, 3:20 PM, G014**, with **20 minutes total** fo
 
 ## Presentation slides
 
-- [Open the current editable ten-slide draft](https://chatgpt.com/space/page_ee846e4f0d248191858111fd15fb7ccb).
-- Mia's main results section is slides 5–7: metrics, confusion matrix and paper comparison.
-- Speaker-role notes still need reconciliation with Nastassja's model takeover. The linked draft is not a final exported deck or rehearsal record.
-- Access to this ChatGPT draft is separate from GitHub access; ask the coordinator if it does not open. An offline `.pptx` copy has not yet been added to the repository. Export the reviewed deck through its menu and supply the file before marking the export requirement in #12 complete.
+- [Final 13-slide deck (PDF)](presentation/Intrusion-Interceptors-presentation.pdf), with the [live-run plan and speaking order](presentation/README.md)
+- [Editable deck](https://claude.ai/artifact/NEfhwdzSrMo8wrdmxiGMxW) (access is separate from GitHub; ask the coordinator if it does not open)
+- Speakers: Nastassja (slides 1–3, 12–13), Kien (4–6, including the live run), Mia (7–9), Yassin (10–11; Nastassja if absent)
+- The earlier ten-slide ChatGPT draft is superseded by this deck.
 
 ## Documentation
 
