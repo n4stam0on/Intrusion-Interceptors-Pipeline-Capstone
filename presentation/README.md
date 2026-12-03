@@ -23,7 +23,7 @@ python scripts/run_demo.py --input-dir ..\mqtt-data
 
 Expected output: `Accuracy: 99.9411%`.
 
-**Recorded run (backup):** [results/kien-dec1-verification/playback.html](../results/kien-dec1-verification/playback.html), a clean checkout that passed all commands in 97.969 seconds.
+**Recorded runs (backup):** [results/kien-dec2-verification/playback.html](../results/kien-dec2-verification/playback.html) (fresh clone of main, December 2, all eight commands passed) and the earlier [December 1 recording](../results/kien-dec1-verification/playback.html).
 
 ## Speaking order
 
