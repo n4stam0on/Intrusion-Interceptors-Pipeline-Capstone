@@ -12,6 +12,8 @@ integrated main, whose suite has **16 tests**. Enter the actual reviewer's name,
 run all cells in an institution-permitted runtime, and attach the resulting
 evidence ZIP and exact commit to #19. A blocked attempt is not a pass.
 AI/author execution is not independent teammate verification.
+Mia Gonzalez ran this notebook in Google Colab on December 2 and posted the
+output and commit evidence to #19.
 
 For current-main setup and data/RF/SHAP/LIME execution, follow
 [`environment setup`](../docs/environment-setup.md) and
