@@ -1,3 +1,5 @@
+> **December 2 current handoff:** [Both-group follow-up](discord-handoff-dec2.md), [Kien slides 4–6 cues](kien-presentation-current.md), and [new 16-test clean-clone execution](../results/kien-dec2-verification/README.md). #39/#8 are closed; both lead acceptances are supplied in #31. Personal rehearsal and independent setup remain separate.
+
 > **December 1 update:** PR #46 and the #48 follow-up are merged. The [current execution evidence](../results/kien-dec1-verification/README.md) records 12 tests and the full pipeline. Use [final audit](final-audit-dec1.md) for remaining independent review and human presentation gates. The older status below is historical.
 
 # Kien's contribution status — November 17, 2026

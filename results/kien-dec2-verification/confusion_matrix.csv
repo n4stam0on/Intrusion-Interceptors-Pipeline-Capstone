@@ -1,0 +1,6 @@
+true_class / predicted_class,normal,scan_A,scan_sU,sparta,mqtt_bruteforce
+normal,17197,0,0,0,5
+scan_A,0,400,0,0,0
+scan_sU,0,0,447,0,0
+sparta,0,0,0,2823,0
+mqtt_bruteforce,9,0,0,0,2900

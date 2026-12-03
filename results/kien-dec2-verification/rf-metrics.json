@@ -1,0 +1,166 @@
+{
+    "executed_at_utc": "2026-12-02T19:48:16.253991+00:00",
+    "accuracy": 0.9994112947310878,
+    "n_estimators": 100,
+    "random_state": 42,
+    "model_parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "train_rows": 95120,
+    "test_rows": 23781,
+    "feature_count": 27,
+    "correct_predictions": 23767,
+    "incorrect_predictions": 14,
+    "class_names": [
+        "normal",
+        "scan_A",
+        "scan_sU",
+        "sparta",
+        "mqtt_bruteforce"
+    ],
+    "feature_names": [
+        "prt_src",
+        "prt_dst",
+        "fwd_num_pkts",
+        "bwd_num_pkts",
+        "fwd_mean_iat",
+        "bwd_mean_iat",
+        "fwd_std_iat",
+        "bwd_std_iat",
+        "fwd_min_iat",
+        "bwd_min_iat",
+        "fwd_max_iat",
+        "bwd_max_iat",
+        "fwd_mean_pkt_len",
+        "bwd_mean_pkt_len",
+        "fwd_std_pkt_len",
+        "bwd_std_pkt_len",
+        "fwd_min_pkt_len",
+        "bwd_min_pkt_len",
+        "fwd_max_pkt_len",
+        "bwd_max_pkt_len",
+        "fwd_num_bytes",
+        "bwd_num_bytes",
+        "fwd_num_psh_flags",
+        "bwd_num_psh_flags",
+        "fwd_num_rst_flags",
+        "bwd_num_rst_flags",
+        "fwd_num_urg_flags"
+    ],
+    "classification_report": {
+        "normal": {
+            "precision": 0.999476926653493,
+            "recall": 0.9997093361237065,
+            "f1-score": 0.9995931178795628,
+            "support": 17202.0
+        },
+        "scan_A": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 400.0
+        },
+        "scan_sU": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 447.0
+        },
+        "sparta": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2823.0
+        },
+        "mqtt_bruteforce": {
+            "precision": 0.9982788296041308,
+            "recall": 0.9969061533172912,
+            "f1-score": 0.9975920192638459,
+            "support": 2909.0
+        },
+        "accuracy": 0.9994112947310878,
+        "macro avg": {
+            "precision": 0.9995511512515248,
+            "recall": 0.9993230978881995,
+            "f1-score": 0.9994370274286817,
+            "support": 23781.0
+        },
+        "weighted avg": {
+            "precision": 0.9994110932093605,
+            "recall": 0.9994112947310878,
+            "f1-score": 0.9994111264371881,
+            "support": 23781.0
+        }
+    },
+    "confusion_matrix_rows_true_columns_predicted": [
+        [
+            17197,
+            0,
+            0,
+            0,
+            5
+        ],
+        [
+            0,
+            400,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            447,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            2823,
+            0
+        ],
+        [
+            9,
+            0,
+            0,
+            0,
+            2900
+        ]
+    ],
+    "training_seconds": 1.706383900003857,
+    "python": "3.12.10",
+    "platform": "Windows",
+    "packages": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0",
+        "joblib": "1.5.3"
+    },
+    "git_commit": "bdcafb62a4135f84091ab351ea8dbd37391deba0",
+    "working_tree_dirty": false,
+    "training_script_sha256": "448ca95a0e919f6b2ee447cfc7cd597b1e901173350143cfdb99fbd1cae1d936",
+    "data_bundle_sha256": "3298777c896df748157d874625ffd29e52505940b02b3144df30c969ae5ee8e0",
+    "model_sha256": "9034cf9345782f5f7886df63dbe5b222a837fd85c860e1e501680a1c9410df20",
+    "predictions_sha256": "5fb79c5916a8a393da61716c84ad60552b8cbb1a15078cfa30ebbf8f6ec55ce0",
+    "scope": "Team RF baseline, random stratified holdout; not independent-session validation"
+}

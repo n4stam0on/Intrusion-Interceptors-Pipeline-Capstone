@@ -1,3 +1,5 @@
+> **December 2 current handoff:** [Both-group follow-up](discord-handoff-dec2.md), [Kien slides 4–6 cues](kien-presentation-current.md), and [new 16-test clean-clone execution](../results/kien-dec2-verification/README.md). #39/#8 are closed; both lead acceptances are supplied in #31. Personal rehearsal and independent setup remain separate.
+
 > **Nastassja final preparation:** [Task-by-task record and direct speaking facts/Q&A](nastassja-final-checklist.md) follow the supplied checklist without claiming missing personal actions complete.
 
 > **Current Kien technical sign-off work:** [Final delegated data/documentation review](kien-final-review-dec1.md), including #39 corrections, #31 hashes and #38 attribution.
